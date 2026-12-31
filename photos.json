@@ -1,5 +1,33 @@
 [
  {
+  "src": "shigar_31a",
+  "cap": "Tractor clearing the road, Shigar",
+  "date": "31 Dec",
+  "for": [
+   "Shigar Town to",
+   "Basha"
+  ]
+ },
+ {
+  "src": "shigar_31b",
+  "cap": "Road cleared for two-way traffic, Shigar",
+  "date": "31 Dec",
+  "for": [
+   "Shigar Town to",
+   "Thorgu Bridge"
+  ]
+ },
+ {
+  "src": "yasin_31b",
+  "cap": "Wheel loader clearing snow, Yasin, Ghizer",
+  "date": "31 Dec",
+  "for": [
+   "Yasin",
+   "Sandi",
+   "Barkulti"
+  ]
+ },
+ {
   "src": "avr_31",
   "cap": "Night work at upper Harcho, Astore Valley Road",
   "date": "31 Dec",

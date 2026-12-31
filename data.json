@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T20:43:00+05:00",
- "headline": "KKH is open. Jaglot–Skardu Road is open up to Roundu and blocked at Basho. Astore Valley Road is open up to Harcho.",
+ "updated": "2026-12-31T21:15:00+05:00",
+ "headline": "KKH is open. Jaglot–Skardu Road is open up to Roundu and blocked at Basho. Astore Valley Road is open up to Harcho. Gilgit–Shandur Road is open only for vehicles with snow chains.",
  "kpis": [
   [
    "3",
@@ -80,14 +80,16 @@
   {
    "district": "Major highways",
    "name": "Gilgit–Shandur Road, Gilgit to Phander",
-   "status": "open",
-   "detail": "Soil being spread on snow for smooth traffic.",
-   "asof": "30 Dec",
+   "status": "partial",
+   "detail": "Partly open, only for vehicles with snow chains. Slippery, with a risk of skidding for heavy vehicles. Machinery removing snow and spreading sand on icy stretches.",
+   "asof": "31 Dec, 9:05 PM",
    "line": "gsr",
    "over": [
     "Gilgit",
     "Ghizer"
-   ]
+   ],
+   "chg": "upd",
+   "was": "open"
   },
   {
    "district": "Major highways",
@@ -157,12 +159,24 @@
   {
    "district": "Gilgit",
    "name": "Kargah road",
-   "status": "partial",
-   "detail": "Open up to Phase VI. Machinery mobilized for the portion beyond.",
-   "asof": "30 Dec",
+   "status": "open",
+   "detail": "About 16 km completely cleared.",
+   "asof": "31 Dec, 9:05 PM",
    "lat": 35.92,
    "lon": 74.22,
-   "line": "kargah"
+   "line": "kargah",
+   "chg": "upd",
+   "was": "partial"
+  },
+  {
+   "district": "Gilgit",
+   "name": "Juglot roads",
+   "status": "open",
+   "detail": "All Juglot roads cleared.",
+   "asof": "31 Dec, 9:05 PM",
+   "lat": 35.6883,
+   "lon": 74.6258,
+   "chg": "new"
   },
   {
    "district": "Gilgit",
@@ -177,22 +191,36 @@
   {
    "district": "Gilgit",
    "name": "Haramosh Valley road",
-   "status": "working",
-   "detail": "Machinery mobilized.",
-   "asof": "30 Dec",
+   "status": "blocked",
+   "detail": "Haramosh B&R roads are blocked. Machinery being mobilized.",
+   "asof": "31 Dec, 9:05 PM",
    "lat": 35.839,
    "lon": 74.741,
-   "line": "haramosh"
+   "line": "haramosh",
+   "chg": "upd",
+   "was": "working"
+  },
+  {
+   "district": "Gilgit",
+   "name": "Danyor B&R roads",
+   "status": "blocked",
+   "detail": "Blocked. Machinery being mobilized.",
+   "asof": "31 Dec, 9:05 PM",
+   "lat": 35.9205,
+   "lon": 74.3783,
+   "chg": "new"
   },
   {
    "district": "Ghizer",
    "name": "Yasin main and link roads",
-   "status": "open",
-   "detail": "Main arteries and link roads cleared, up to Yasin Khad.",
-   "asof": "30 Dec",
+   "status": "partial",
+   "detail": "Clearance of the main road and link roads continuing. About 57 km cleared in Yasin Valley. Roads may be slippery.",
+   "asof": "31 Dec, 9:05 PM",
    "lat": 36.37,
    "lon": 73.33,
-   "line": "yasin"
+   "line": "yasin",
+   "chg": "upd",
+   "was": "open"
   },
   {
    "district": "Ghizer",
@@ -208,10 +236,41 @@
    "district": "Ghizer",
    "name": "Nazbar road, Yasin",
    "status": "open",
-   "detail": "Cleared by GBDMA dozer.",
-   "asof": "31 Dec, 4:33 PM",
+   "detail": "About 15 km from Yasin Khas to Nazbar cleared by GBDMA dozer.",
+   "asof": "31 Dec, 8:58 PM",
    "lat": 36.36,
-   "lon": 73.27
+   "lon": 73.27,
+   "chg": "upd"
+  },
+  {
+   "district": "Ghizer",
+   "name": "Sandi and Barkulti road, Yasin",
+   "status": "open",
+   "detail": "About 20 km cleared by GBDMA and C&W dozers.",
+   "asof": "31 Dec, 8:58 PM",
+   "lat": 36.4329,
+   "lon": 73.399,
+   "chg": "new"
+  },
+  {
+   "district": "Ghizer",
+   "name": "Barkulti to Korkulti road, Yasin",
+   "status": "open",
+   "detail": "About 22 km cleared by GBDMA tractor blade.",
+   "asof": "31 Dec, 8:58 PM",
+   "lat": 36.5057,
+   "lon": 73.3548,
+   "chg": "new"
+  },
+  {
+   "district": "Ghizer",
+   "name": "Phander link roads",
+   "status": "partial",
+   "detail": "4 of 6 link roads cleared. Work continuing on the others.",
+   "asof": "31 Dec, 9:05 PM",
+   "lat": 36.1663,
+   "lon": 72.9111,
+   "chg": "new"
   },
   {
    "district": "Ghizer",
@@ -247,10 +306,11 @@
    "district": "Hunza",
    "name": "All district roads",
    "status": "open",
-   "detail": "All roads open for traffic. Heavy vehicles are stopped. Snow chains are compulsory on snowy roads.",
-   "asof": "31 Dec, 1:12 PM",
+   "detail": "No main road blocked and no village cut off. Karimabad and Altit link roads open. Heavy vehicles are stopped. Snow chains are compulsory on snowy roads.",
+   "asof": "31 Dec, 9:05 PM",
    "lat": 36.3,
-   "lon": 74.66
+   "lon": 74.66,
+   "chg": "upd"
   },
   {
    "district": "Hunza",
@@ -285,42 +345,50 @@
   {
    "district": "Nagar",
    "name": "Hisper Valley road",
-   "status": "open",
-   "detail": "Open for traffic.",
-   "asof": "30 Dec, 7:24 PM",
+   "status": "partial",
+   "detail": "Open only for 4x4 vehicles.",
+   "asof": "31 Dec, 9:05 PM",
    "lat": 36.172,
    "lon": 74.994,
-   "line": "hisper"
+   "line": "hisper",
+   "chg": "upd",
+   "was": "open"
   },
   {
    "district": "Nagar",
    "name": "Hoper Valley road",
-   "status": "open",
-   "detail": "Open for traffic.",
-   "asof": "30 Dec, 7:24 PM",
+   "status": "partial",
+   "detail": "Open only for 4x4 vehicles.",
+   "asof": "31 Dec, 9:05 PM",
    "lat": 36.222,
    "lon": 74.78,
-   "line": "hoper"
+   "line": "hoper",
+   "chg": "upd",
+   "was": "open"
   },
   {
    "district": "Nagar",
    "name": "Miacher Valley road",
-   "status": "open",
-   "detail": "Open for traffic.",
-   "asof": "30 Dec, 7:24 PM",
+   "status": "working",
+   "detail": "C&W machinery working on the road.",
+   "asof": "31 Dec, 9:05 PM",
    "lat": 36.247,
    "lon": 74.57,
-   "line": "miacher"
+   "line": "miacher",
+   "chg": "upd",
+   "was": "open"
   },
   {
    "district": "Nagar",
    "name": "Nagar Khas road",
-   "status": "open",
-   "detail": "Open for traffic.",
-   "asof": "30 Dec, 7:24 PM",
+   "status": "partial",
+   "detail": "Upper Nagar Khas road is open only for 4x4 vehicles.",
+   "asof": "31 Dec, 9:05 PM",
    "lat": 36.262,
    "lon": 74.74,
-   "line": "nagark"
+   "line": "nagark",
+   "chg": "upd",
+   "was": "open"
   },
   {
    "district": "Nagar",
@@ -678,27 +746,48 @@
    "district": "Shigar",
    "name": "Thorgu Bridge to Shigar Town",
    "status": "open",
-   "detail": "Fully cleared, open for all vehicles.",
-   "asof": "30 Dec",
-   "line": "shigar"
+   "detail": "50 km open for two-way traffic.",
+   "asof": "31 Dec, 9:08 PM",
+   "line": "shigar",
+   "chg": "upd"
   },
   {
    "district": "Shigar",
-   "name": "Shigar Town to Chhurka, Alchori and Gulabpur",
-   "status": "working",
-   "detail": "Tractor blades and a GBDMA wheel dozer engaged.",
-   "asof": "30 Dec",
-   "line": "shigar_u"
+   "name": "Shigar Town to Haiderabad, 40 km",
+   "status": "open",
+   "detail": "Fully open for two-way traffic. Cleared on 31 December.",
+   "asof": "31 Dec, 9:08 PM",
+   "line": "shigar_u",
+   "chg": "new"
   },
   {
    "district": "Shigar",
-   "name": "Basha Valley, Tissar and Chutron to upper valleys",
-   "status": "working",
-   "detail": "Machinery on ground, C&W and GBDMA teams deployed.",
-   "asof": "30 Dec",
-   "lat": 35.666,
-   "lon": 75.45,
-   "line": "basha"
+   "name": "Shigar Town to Askole, 75 km",
+   "status": "blocked",
+   "detail": "Blocked. Shigar Town to Haiderabad is open.",
+   "asof": "31 Dec, 9:08 PM",
+   "lat": 35.6819,
+   "lon": 75.8179,
+   "line": "askole",
+   "chg": "new"
+  },
+  {
+   "district": "Shigar",
+   "name": "Khihong Bridge to Bundu, 25 km",
+   "status": "open",
+   "detail": "Cleared on 31 December.",
+   "asof": "31 Dec, 9:08 PM",
+   "line": "bundu",
+   "chg": "new"
+  },
+  {
+   "district": "Shigar",
+   "name": "Khihong Bridge to Basha Valley, 65 km",
+   "status": "blocked",
+   "detail": "Blocked. Khihong Bridge to Bundu, 25 km, is cleared.",
+   "asof": "31 Dec, 9:08 PM",
+   "line": "basha",
+   "chg": "new"
   },
   {
    "district": "Shigar",
@@ -962,6 +1051,34 @@
    "approx": true,
    "detail": "A foreign tourist was stranded by heavy snowfall.",
    "response": "Safely rescued by a joint team of Rescue 1122, Police and the district administration."
+  },
+  {
+   "title": "Avalanche on Niali road",
+   "district": "Shigar",
+   "type": "Avalanche",
+   "status": "Closed",
+   "when": "26 to 30 Dec",
+   "place": "Niali road",
+   "lat": 35.45,
+   "lon": 75.71,
+   "approx": true,
+   "detail": "About 2,000 feet of road affected.",
+   "response": "Road cleared by wheel loader and tractor bucket.",
+   "chg": "new"
+  },
+  {
+   "title": "Vehicle hit by snow slide",
+   "district": "Shigar",
+   "type": "Avalanche",
+   "status": "Closed",
+   "when": "26 to 30 Dec",
+   "place": "Mushan Pari, Braldu",
+   "lat": 35.7182,
+   "lon": 75.5202,
+   "approx": true,
+   "detail": "One vehicle damaged, with no passenger inside.",
+   "response": "No loss of life.",
+   "chg": "new"
   }
  ],
  "snow": [
@@ -1153,21 +1270,26 @@
   [
    "Ghizer",
    [
-    "GBDMA dozer cleared Nazbar road, Tehsil Yasin, on 31 December.",
+    "About 57 km cleared in Yasin Valley on 31 December: Sandi and Barkulti 20 km, Korkulti 22 km and Nazbar 15 km.",
+    "4 of 6 Phander link roads cleared.",
+    "Machinery removing snow and spreading sand on icy stretches of the main road.",
     "3 tractor blades and 2 dozers deployed in Yasin.",
-    "Minister for Education and DC Ghizer inspected the work in Yasin."
+    "Minister for Education and DC Ghizer inspected the work in Yasin.",
+    "Drive slowly, use snow chains and avoid unnecessary travel at night."
    ]
   ],
   [
    "Gilgit",
    [
-    "Machinery mobilized for Naltar, Haramosh and Kargah roads.",
+    "Machinery being mobilized for Haramosh and Danyor B&R roads.",
+    "All Juglot roads and about 16 km of Kargah road cleared.",
     "Power restored to Hopy and Sinakar villages."
    ]
   ],
   [
    "Hunza",
    [
+    "No main road blocked and no village cut off.",
     "FWO, GBDMA and C&W machinery clearing snow on 31 December, with labour and local volunteers on village roads.",
     "DDMA machinery clearing roads in Aliabad, Karimabad, Altit and Ganish.",
     "Traffic plan in place. Heavy vehicles stopped until snow removal is complete.",
@@ -1189,15 +1311,21 @@
    "Nagar",
    [
     "1 MW generator set moving to Sumayar on 31 December, with GBDMA crane, flat body and tractor blade.",
-    "All roads kept open by C&W and GBDMA teams.",
+    "KKH and most link roads open. Hisper, Hoper and upper Nagar Khas roads only for 4x4 vehicles.",
     "6 machines and about 150 road workers available."
    ]
   ],
   [
    "Shigar",
    [
-    "6 of 8 power stations working, 2 under restoration.",
-    "Free medical camp at Alchori on 31 December and Wazirpur on 1 January, 10:30 AM."
+    "Shigar Town to Haiderabad, 40 km, opened for two-way traffic on 31 December.",
+    "25 km from Khihong Bridge to Bundu cleared.",
+    "6 machines and 246 C&W workers engaged.",
+    "4 of 6 power stations fully restored for now, 2 partly restored.",
+    "Free medical camp at Alchori served 340 people on 31 December.",
+    "Next free medical camp at Wazirpur on 1 January, 10:30 AM.",
+    "Rescue 1122 safely rescued one person near Babe Shigar and recovered a stranded truck.",
+    "Water supply working and fuel available."
    ]
   ],
   [
@@ -1213,6 +1341,7 @@
  "advice": [
   "Avoid travel on Jaglot–Skardu Road until it is fully restored.",
   "Snow chains are a must on Jaglot–Skardu Road even after it opens, because of black ice.",
+  "Use snow chains on Gilgit–Shandur Road. Only vehicles with chains can pass.",
   "Heavy vehicles should not travel to Hunza until the restriction is lifted.",
   "Do not travel at night or early in the morning.",
   "Do not stop near slide areas or try to cross debris.",
@@ -1442,21 +1571,16 @@
    "district": "Shigar",
    "total": 6,
    "basis": "deployed on valley roads",
-   "asof": "30 Dec",
+   "asof": "31 Dec",
    "sites": [
     {
-     "place": "Shigar Town to Chhurka and Alchori",
-     "n": 3,
-     "kind": "Tractor blades: 1 C&W, 1 DDMA, 1 hired",
-     "road": "Shigar Town to Chhurka, Alchori and Gulabpur"
-    },
-    {
-     "place": "Gulabpur and upper valley",
-     "n": 3,
-     "kind": "2 tractor blades and 1 GBDMA wheel dozer",
-     "road": "Basha Valley, Tissar and Chutron to upper valleys"
+     "place": "Shigar valley roads",
+     "n": 6,
+     "kind": "5 GBDMA and C&W machines and 1 hired",
+     "road": "Shigar Town to Haiderabad, 40 km"
     }
-   ]
+   ],
+   "chg": "upd"
   },
   {
    "district": "Ghanche",
@@ -1573,30 +1697,63 @@
   },
   {
    "district": "Shigar",
-   "name": "Shigar power stations, 6 of 8 working",
-   "status": "working",
-   "detail": "6 stations fully working and 2 under restoration.",
-   "asof": "30 Dec",
+   "name": "Shigar Phase III station, 2 MW",
+   "status": "open",
+   "detail": "100% temporarily restored. 7 hours load shedding.",
+   "asof": "31 Dec, 9:08 PM",
    "lat": 35.423,
-   "lon": 75.737
+   "lon": 75.737,
+   "chg": "new"
   },
   {
    "district": "Shigar",
-   "name": "Hashupi station",
+   "name": "Hashupi Phase II station, 0.5 MW",
    "status": "open",
-   "detail": "Station restored.",
-   "asof": "28 Dec",
+   "detail": "100% temporarily restored. 5 hours load shedding.",
+   "asof": "31 Dec, 9:08 PM",
    "lat": 35.511,
-   "lon": 75.682
+   "lon": 75.682,
+   "chg": "new"
   },
   {
    "district": "Shigar",
-   "name": "Testey station",
+   "name": "Tistay station, 0.32 MW",
    "status": "open",
-   "detail": "Station restored.",
-   "asof": "28 Dec",
+   "detail": "100% temporarily restored. 12 hours load shedding.",
+   "asof": "31 Dec, 9:08 PM",
    "lat": 35.6616,
-   "lon": 75.8483
+   "lon": 75.8483,
+   "chg": "new"
+  },
+  {
+   "district": "Shigar",
+   "name": "Micro Kayo station, 100 kW",
+   "status": "open",
+   "detail": "100% temporarily restored. 4 hours load shedding.",
+   "asof": "31 Dec, 9:08 PM",
+   "lat": 35.5871,
+   "lon": 75.5313,
+   "chg": "new"
+  },
+  {
+   "district": "Shigar",
+   "name": "Hoo station, 0.58 MW",
+   "status": "working",
+   "detail": "40% temporarily restored. Remaining areas to be restored when the road opens.",
+   "asof": "31 Dec, 9:08 PM",
+   "lat": 35.7425,
+   "lon": 75.6142,
+   "chg": "new"
+  },
+  {
+   "district": "Shigar",
+   "name": "Niaslo Phase II station, 1 MW",
+   "status": "working",
+   "detail": "30% temporarily restored. 3 hours load shedding. Remaining areas to be restored when the road opens.",
+   "asof": "31 Dec, 9:08 PM",
+   "lat": 35.72,
+   "lon": 75.42,
+   "chg": "new"
   },
   {
    "district": "Kharmang",
