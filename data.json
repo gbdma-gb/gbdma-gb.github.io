@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:43:00+05:00",
+ "updated": "2026-12-31T20:18:00+05:00",
  "headline": "KKH is open. Jaglot–Skardu Road is open up to Roundu and blocked at Basho. Astore Valley Road is open up to Harcho.",
  "kpis": [
   [
@@ -59,8 +59,7 @@
    "over": [
     "Gilgit",
     "Skardu"
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Major highways",
@@ -76,8 +75,7 @@
    "block": [
     75.358,
     35.469
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Major highways",
@@ -95,7 +93,7 @@
    "district": "Major highways",
    "name": "Astore Valley Road, Juglot to Astore",
    "status": "partial",
-   "detail": "Opened up to Harcho. Work continuing at night in upper Harcho with 4 dozers and 3 excavators. 2 tractors and 1 dozer expected by 1 January. On the Astore side, work is near Khachik Hotel.",
+   "detail": "Opened up to Harcho. Work continuing at night in upper Harcho with 4 dozers and 3 excavators. 2 tractors and 1 dozer expected by 1 January. On the Astore side, work is continuing at Khachik avalanche, just before Khachik Hotel.",
    "asof": "31 Dec, 7:38 PM",
    "line": "avr",
    "over": [
@@ -115,7 +113,7 @@
    "district": "Astore",
    "name": "Astore HQ to Gorikot",
    "status": "open",
-   "detail": "Open up to Gorikot Bridge. Work continuing. GBDMA tractor cleaned the road and Gorikot Bazaar.",
+   "detail": "Open up to Gorikot Bridge. Work continuing. GBDMA tractor cleaned the road and Gorikot Bazaar. PWD excavator is on its way to Chugam to open the avalanche there.",
    "asof": "31 Dec, 7:38 PM",
    "line": "avr2",
    "chg": "upd"
@@ -126,14 +124,13 @@
    "status": "blocked",
    "detail": "Work suspended because of bad weather and risk of avalanche.",
    "asof": "31 Dec, 7:38 PM",
-   "line": "chilum",
-   "chg": "upd"
+   "line": "chilum"
   },
   {
    "district": "Astore",
    "name": "Rattu road",
    "status": "working",
-   "detail": "GBDMA dozer reached Chugam from Rattu after clearing several avalanches. Excavators working on the long avalanche at Chugam.",
+   "detail": "GBDMA dozer reached Chugam from Rattu after clearing several avalanches. GBDMA excavator working on the long Chugam avalanche from the Rattu side.",
    "asof": "31 Dec, 7:38 PM",
    "lat": 35.13,
    "lon": 74.8,
@@ -266,8 +263,7 @@
    "asof": "31 Dec, 6:58 PM",
    "lat": 36.83,
    "lon": 74.55,
-   "line": "chapursan",
-   "chg": "upd"
+   "line": "chapursan"
   },
   {
    "district": "Hunza",
@@ -825,8 +821,7 @@
    "lon": 74.77,
    "approx": true,
    "detail": "Astore Valley Road opened up to Harcho.",
-   "response": "Work continuing at night beyond Harcho, with 4 dozers and 3 excavators. 12 mobile towers working again.",
-   "chg": "upd"
+   "response": "Work continuing at night beyond Harcho, with 4 dozers and 3 excavators. 12 mobile towers working again."
   },
   {
    "title": "Resident stranded in snow, now under care",
@@ -1127,8 +1122,10 @@
    [
     "Astore Valley Road opened up to Harcho, with work continuing at night in upper Harcho.",
     "4 dozers and 3 excavators on the Gilgit side. 2 tractors and 1 dozer expected by 1 January.",
+    "On the Astore side, work is continuing at Khachik avalanche, just before Khachik Hotel.",
     "Tractors and GBDMA excavator clearing Astore HQ area and mohalla roads.",
-    "GBDMA dozer cleared several avalanches between Rattu and Chugam.",
+    "GBDMA dozer cleared several avalanches from Rattu and reached Chugam. GBDMA excavator is clearing the long Chugam avalanche, and a PWD excavator is on its way.",
+    "Work from Gorikot to Chilum suspended because of bad weather and risk of avalanche.",
     "Wheel loader blade, fuel and maintenance parts handed over at the Astore Valley Road block site on 31 December.",
     "12 mobile towers made functional again."
    ]
@@ -1394,8 +1391,7 @@
      "kind": "GBDMA dozer and excavator",
      "road": "Rattu road"
     }
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Skardu",
@@ -1769,6 +1765,5 @@
    "detail": "Friday 1 January, 10:30 AM.",
    "asof": "31 Dec"
   }
- ],
- "chg_weather": true
+ ]
 }
