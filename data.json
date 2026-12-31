@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:45:00+05:00",
+ "updated": "2027-01-01T00:02:00+05:00",
  "headline": "KKH is open. Jaglot–Skardu Road is open up to Roundu and blocked at Basho. Astore Valley Road is open up to Harcho. Gilgit–Shandur Road is open only for vehicles with snow chains.",
  "kpis": [
   [
@@ -87,9 +87,7 @@
    "over": [
     "Gilgit",
     "Ghizer"
-   ],
-   "chg": "upd",
-   "was": "partial"
+   ]
   },
   {
    "district": "Major highways",
@@ -212,9 +210,7 @@
    "asof": "31 Dec, 10:34 PM",
    "lat": 36.37,
    "lon": 73.33,
-   "line": "yasin",
-   "chg": "upd",
-   "was": "partial"
+   "line": "yasin"
   },
   {
    "district": "Ghizer",
@@ -270,9 +266,7 @@
    "asof": "31 Dec, 10:34 PM",
    "lat": 36.5,
    "lon": 73.87,
-   "line": "ishkoman",
-   "chg": "upd",
-   "was": "partial"
+   "line": "ishkoman"
   },
   {
    "district": "Ghizer",
@@ -299,16 +293,14 @@
    "name": "Thoi road, Yasin",
    "status": "open",
    "detail": "Open for traffic, cleared by C&W and DDMA.",
-   "asof": "31 Dec, 10:34 PM",
-   "chg": "new"
+   "asof": "31 Dec, 10:34 PM"
   },
   {
    "district": "Ghizer",
    "name": "Bathrait road",
    "status": "open",
    "detail": "Open for traffic, cleared by DDMA and C&W.",
-   "asof": "31 Dec, 10:34 PM",
-   "chg": "new"
+   "asof": "31 Dec, 10:34 PM"
   },
   {
    "district": "Hunza",
@@ -1325,8 +1317,8 @@
    "Skardu",
    [
     "Skardu Airport runway is fully cleared of snow. Flights cannot operate yet because of ice on the runway.",
+    "19 machines working in the district on 31 December: 4 GBDMA, 7 C&W, 6 hired and 2 of other departments.",
     "9 places in Roundu declared temporary shelters for stranded travellers, with stay and food under the Assistant Commissioner.",
-    "17 machines engaged, about 60 km cleared on 30 December.",
     "Food packs distributed to stranded travellers on Jaglot–Skardu Road.",
     "Free medical camp at Thorgu treated 65 patients on 29 December."
    ]
@@ -1516,50 +1508,46 @@
   },
   {
    "district": "Skardu",
-   "total": 17,
+   "total": 19,
    "basis": "engaged on the work",
-   "asof": "30 Dec",
+   "asof": "31 Dec",
    "sites": [
     {
      "place": "Skardu city and nearby areas",
      "n": 11,
-     "kind": "Loader, excavator, dumper, blades and trolleys",
+     "kind": "4 GBDMA, 4 C&W, 1 PHE and 2 hired machines",
      "road": "Skardu city, bazaar and link roads"
     },
     {
      "place": "Skardu Airport",
-     "n": 2,
-     "kind": "Wheel loader and grader",
+     "n": 3,
+     "kind": "2 hired wheel loaders and 1 hired grader",
      "lat": 35.3355,
      "lon": 75.536
     },
     {
-     "place": "Shigri Bala and Kalan",
+     "place": "Sadpara road",
      "n": 1,
-     "kind": "Wheel loader",
-     "road": "Shigri Bala and Shigri Kalan road"
-    },
-    {
-     "place": "Sermik",
-     "n": 1,
-     "kind": "GBDMA wheel loader",
-     "road": "Skardu to Sermik"
-    },
-    {
-     "place": "Kachura",
-     "n": 1,
-     "kind": "Truck",
-     "lat": 35.439,
-     "lon": 75.45
+     "kind": "Hired wheel loader",
+     "lat": 35.262,
+     "lon": 75.632
     },
     {
      "place": "Roundu",
-     "n": 1,
-     "kind": "Tractor with blade",
+     "n": 2,
+     "kind": "C&W tractor blade and tractor with trolley",
      "lat": 35.62,
      "lon": 75.2
+    },
+    {
+     "place": "Kachura and Shagarthang",
+     "n": 2,
+     "kind": "C&W truck and 1 heavy machine",
+     "lat": 35.439,
+     "lon": 75.45
     }
-   ]
+   ],
+   "chg": "upd"
   },
   {
    "district": "Shigar",
@@ -1613,7 +1601,7 @@
    "district": "Major highways",
    "total": 7,
    "basis": "on Jaglot–Skardu Road",
-   "asof": "29 Dec",
+   "asof": "31 Dec",
    "sites": [
     {
      "place": "Jaglot–Skardu Road",
@@ -1621,7 +1609,8 @@
      "kind": "FWO clearance machinery",
      "road": "Jaglot–Skardu Road, Dambudas to Skardu"
     }
-   ]
+   ],
+   "chg": "upd"
   }
  ],
  "power": [
