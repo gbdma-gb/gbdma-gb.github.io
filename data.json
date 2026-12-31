@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:22:00+05:00",
+ "updated": "2026-12-31T18:55:00+05:00",
  "headline": "KKH is open. Jaglot–Skardu Road is open up to Roundu and blocked at Basho. Astore Valley Road is open up to Harcho.",
  "kpis": [
   [
@@ -94,9 +94,7 @@
    "line": "avr",
    "over": [
     "Astore"
-   ],
-   "chg": "upd",
-   "was": "blocked"
+   ]
   },
   {
    "district": "Astore",
@@ -365,139 +363,183 @@
    "district": "Diamer",
    "name": "Khinner Valley road",
    "status": "partial",
-   "detail": "C&W staff working.",
-   "asof": "30 Dec, 7:45 PM",
-   "eta": "1 day from 30 Dec",
+   "detail": "13 km open up to Kino Kot, total length 24 km. C&W staff working.",
+   "asof": "31 Dec, 6:00 PM",
+   "eta": "2 days from 31 Dec",
    "lat": 35.5,
    "lon": 74.08,
-   "line": "khinner"
+   "line": "khinner",
+   "chg": "upd"
   },
   {
    "district": "Diamer",
    "name": "Botogah Valley road",
    "status": "partial",
-   "detail": "Hired wheel loader.",
-   "asof": "30 Dec, 7:45 PM",
-   "eta": "1 day from 30 Dec",
+   "detail": "6 km open up to Khay Botogah, total length 25 km. 2 hired wheel excavators working.",
+   "asof": "31 Dec, 6:00 PM",
+   "eta": "1 day from 31 Dec",
    "lat": 35.35,
    "lon": 74.13,
-   "line": "botogah"
+   "line": "botogah",
+   "chg": "upd"
   },
   {
    "district": "Diamer",
    "name": "Thak Valley road",
    "status": "partial",
-   "detail": "C&W wheel dozer.",
-   "asof": "30 Dec, 7:45 PM",
-   "eta": "2 days from 30 Dec",
+   "detail": "12 km open up to Dewary, total length 20 km. C&W wheel dozer with snow chains working.",
+   "asof": "31 Dec, 6:00 PM",
+   "eta": "2 days from 31 Dec",
    "lat": 35.32,
    "lon": 74.04,
-   "line": "thak"
+   "line": "thak",
+   "chg": "upd"
   },
   {
    "district": "Diamer",
    "name": "Thore Valley road",
    "status": "partial",
-   "detail": "Hired loader.",
-   "asof": "30 Dec, 7:45 PM",
-   "eta": "2 days from 30 Dec",
+   "detail": "16 km open from Sari to Narch Power House, total length 28 km. Hired loader working.",
+   "asof": "31 Dec, 6:00 PM",
+   "eta": "7 days from 31 Dec",
    "lat": 35.45,
    "lon": 73.84,
-   "line": "thore"
+   "line": "thore",
+   "chg": "upd"
   },
   {
    "district": "Diamer",
    "name": "Hudur Valley road",
    "status": "partial",
-   "detail": "Company tractor.",
-   "asof": "30 Dec, 7:45 PM",
-   "eta": "1 day from 30 Dec",
+   "detail": "13 km open up to Hamachal, total length 35 km. Hired excavator working.",
+   "asof": "31 Dec, 6:00 PM",
+   "eta": "3 days from 31 Dec",
    "lat": 35.51,
-   "lon": 73.93
+   "lon": 73.93,
+   "chg": "upd"
   },
   {
    "district": "Diamer",
    "name": "Gais Pain and Bala Valley road",
    "status": "partial",
-   "detail": "C&W staff working.",
-   "asof": "30 Dec, 7:45 PM",
-   "eta": "3 days from 30 Dec",
+   "detail": "1 km open, length 5 km each. C&W staff working.",
+   "asof": "31 Dec, 6:00 PM",
+   "eta": "3 days from 31 Dec",
    "lat": 35.43,
-   "lon": 74.21
+   "lon": 74.21,
+   "chg": "upd"
   },
   {
    "district": "Diamer",
    "name": "Darel Valley road",
    "status": "partial",
-   "detail": "NLC loader and C&W wheel loader.",
-   "asof": "30 Dec, 7:45 PM",
-   "eta": "2 days from 30 Dec",
+   "detail": "28 km open up to Lati Bazar, Manikal, total length 48 km. C&W wheel loader working.",
+   "asof": "31 Dec, 6:00 PM",
+   "eta": "2 days from 31 Dec",
    "lat": 35.662,
    "lon": 73.618,
-   "line": "darel"
+   "line": "darel",
+   "chg": "upd"
   },
   {
    "district": "Diamer",
    "name": "Tangir Valley road",
    "status": "partial",
-   "detail": "NLC loader and DDMA tractor.",
-   "asof": "30 Dec, 7:45 PM",
-   "eta": "2 days from 30 Dec",
+   "detail": "22 km open up to Juglot Bazar, total length 40 km. NLC loader and DDMA tractor working.",
+   "asof": "31 Dec, 6:00 PM",
+   "eta": "2 days from 31 Dec",
    "lat": 35.638,
    "lon": 73.454,
-   "line": "tangir"
+   "line": "tangir",
+   "chg": "upd"
   },
   {
    "district": "Diamer",
    "name": "Khanbari Valley road",
    "status": "partial",
-   "detail": "ICC wheel loader. Open up to Sair Khanbari.",
-   "asof": "30 Dec, 7:45 PM",
-   "eta": "1 day from 30 Dec",
+   "detail": "5 km open on Chitar Thana road, total length 25 km. C&W staff working.",
+   "asof": "31 Dec, 6:00 PM",
+   "eta": "3 days from 31 Dec",
    "lat": 35.6,
-   "lon": 73.75
+   "lon": 73.75,
+   "chg": "upd"
   },
   {
    "district": "Diamer",
    "name": "Dodishal Valley road",
    "status": "partial",
-   "detail": "C&W staff working.",
-   "asof": "30 Dec, 7:45 PM",
-   "eta": "3 days from 30 Dec",
+   "detail": "9 km open up to Hudokal, total length 15 km. C&W staff working.",
+   "asof": "31 Dec, 6:00 PM",
+   "eta": "4 days from 31 Dec",
    "lat": 35.72,
-   "lon": 73.76
+   "lon": 73.76,
+   "chg": "upd"
   },
   {
    "district": "Diamer",
    "name": "Goherabad Valley road",
    "status": "partial",
-   "detail": "Hired tractor.",
-   "asof": "30 Dec, 7:45 PM",
-   "eta": "1 day from 30 Dec",
+   "detail": "8 km open, total length 18 km. Hired tractor working.",
+   "asof": "31 Dec, 6:00 PM",
+   "eta": "1 day from 31 Dec",
    "lat": 35.55,
-   "lon": 74.42
+   "lon": 74.42,
+   "chg": "upd"
   },
   {
    "district": "Diamer",
    "name": "Bunar Valley road",
-   "status": "partial",
-   "detail": "Private tractor.",
-   "asof": "30 Dec, 7:45 PM",
-   "eta": "4 days from 30 Dec",
+   "status": "blocked",
+   "detail": "Blocked beyond RCC Bridge Headwork. 6 km open up to there, total length 18 km. C&W tractor working.",
+   "asof": "31 Dec, 6:00 PM",
+   "eta": "4 days from 31 Dec",
    "lat": 35.36,
    "lon": 74.33,
-   "line": "bunar"
+   "line": "bunar",
+   "chg": "upd",
+   "was": "partial"
   },
   {
    "district": "Diamer",
    "name": "Niat Valley road",
    "status": "partial",
-   "detail": "DDMA blade tractor.",
-   "asof": "30 Dec, 7:45 PM",
-   "eta": "2 days from 30 Dec",
+   "detail": "Open up to Thay Niat. DDMA blade tractor working.",
+   "asof": "31 Dec, 6:00 PM",
+   "eta": "2 days from 31 Dec",
    "lat": 35.26,
    "lon": 74.17,
-   "line": "niat"
+   "line": "niat",
+   "chg": "upd"
+  },
+  {
+   "district": "Diamer",
+   "name": "Gini road",
+   "status": "partial",
+   "detail": "6 km open and 1 km closed, total length 7 km.",
+   "asof": "31 Dec, 6:00 PM",
+   "lat": 35.378,
+   "lon": 74.2264,
+   "chg": "new"
+  },
+  {
+   "district": "Diamer",
+   "name": "Thorly Valley road",
+   "status": "blocked",
+   "detail": "Blocked, length 4 km.",
+   "asof": "31 Dec, 6:00 PM",
+   "lat": 35.4445,
+   "lon": 73.9256,
+   "chg": "new"
+  },
+  {
+   "district": "Diamer",
+   "name": "Gichi Valley road",
+   "status": "blocked",
+   "detail": "Blocked, length 8 km.",
+   "asof": "31 Dec, 6:00 PM",
+   "lat": 35.4409,
+   "lon": 74.0191,
+   "chg": "new"
   },
   {
    "district": "Skardu",
@@ -669,11 +711,10 @@
    "district": "Kharmang",
    "name": "Beyond Kharmang Khas",
    "status": "partial",
-   "detail": "Avalanche near Kharmang Khas removed and the main Kargil road reopened for traffic.",
-   "asof": "31 Dec, 6:16 PM",
+   "detail": "Main Kargil road restored from Mehdiabad to Baghicha. About 400 feet of debris cleared at Kharmang Khas. Clearance beyond Baghicha planned for 1 January. Avoid unnecessary travel.",
+   "asof": "31 Dec, 6:43 PM",
    "line": "khm2",
-   "chg": "upd",
-   "was": "blocked"
+   "chg": "upd"
   }
  ],
  "incidents": [
@@ -714,9 +755,7 @@
    "lon": 76.19,
    "approx": true,
    "detail": "About 400 feet of road blocked. Sliding repeated during the previous day and night.",
-   "response": "Avalanche removed and the main Kargil road reopened for traffic on 31 December.",
-   "chg": "upd",
-   "was": "Responding"
+   "response": "Avalanche removed and the main Kargil road reopened for traffic on 31 December."
   },
   {
    "title": "Upper areas cut off by snow",
@@ -729,8 +768,7 @@
    "lon": 74.77,
    "approx": true,
    "detail": "Astore Valley Road opened up to Harcho.",
-   "response": "Work in progress beyond Harcho. C&W and GBDMA machinery working from both sides. 12 mobile towers working again.",
-   "chg": "upd"
+   "response": "Work in progress beyond Harcho. C&W and GBDMA machinery working from both sides. 12 mobile towers working again."
   },
   {
    "title": "Resident stranded in snow, now under care",
@@ -821,7 +859,8 @@
    "lon": 74.096,
    "approx": false,
    "detail": "143 poles and 12 transformers reported damaged. Mobile and internet service disturbed.",
-   "response": "7 of 10 electricity complaints resolved by 30 December. Network restoration in process."
+   "response": "7 of 10 electricity complaints resolved by 31 December. Internet and mobile network restoration in process.",
+   "chg": "upd"
   },
   {
    "title": "Power restored in Bagrote",
@@ -1039,9 +1078,13 @@
   [
    "Diamer",
    [
-    "5 of 6 shelter requests resolved.",
-    "7 of 10 electricity complaints resolved.",
-    "KKH fully open in the district."
+    "KKH completely open in the district.",
+    "13 valley roads partly open and 3 blocked.",
+    "7 of 10 electricity complaints resolved, 3 under process.",
+    "6 of 7 shelter requests resolved, 1 under process.",
+    "Water supply complaint resolved.",
+    "Internet and mobile network disturbed, restoration in process.",
+    "Food and medical needs being assessed."
    ]
   ],
   [
@@ -1202,14 +1245,14 @@
   },
   {
    "district": "Diamer",
-   "total": 12,
+   "total": 11,
    "basis": "deployed on valley roads",
-   "asof": "30 Dec",
+   "asof": "31 Dec",
    "sites": [
     {
      "place": "Botogah Valley",
-     "n": 1,
-     "kind": "Hired wheel loader",
+     "n": 2,
+     "kind": "Hired wheel excavators",
      "road": "Botogah Valley road"
     },
     {
@@ -1227,13 +1270,13 @@
     {
      "place": "Hudur Valley",
      "n": 1,
-     "kind": "Company tractor",
+     "kind": "Hired excavator",
      "road": "Hudur Valley road"
     },
     {
      "place": "Darel Valley",
-     "n": 2,
-     "kind": "NLC loader and C&W wheel loader",
+     "n": 1,
+     "kind": "C&W wheel loader",
      "road": "Darel Valley road"
     },
     {
@@ -1241,12 +1284,6 @@
      "n": 2,
      "kind": "NLC loader and DDMA tractor",
      "road": "Tangir Valley road"
-    },
-    {
-     "place": "Khanbari Valley",
-     "n": 1,
-     "kind": "ICC wheel loader",
-     "road": "Khanbari Valley road"
     },
     {
      "place": "Goherabad Valley",
@@ -1257,7 +1294,7 @@
     {
      "place": "Bunar Valley",
      "n": 1,
-     "kind": "Private tractor",
+     "kind": "C&W tractor",
      "road": "Bunar Valley road"
     },
     {
@@ -1266,7 +1303,8 @@
      "kind": "DDMA blade tractor",
      "road": "Niat Valley road"
     }
-   ]
+   ],
+   "chg": "upd"
   },
   {
    "district": "Astore",
@@ -1431,10 +1469,11 @@
    "district": "Diamer",
    "name": "Chilas and valleys",
    "status": "working",
-   "detail": "143 poles and 12 transformers reported damaged on 28 December. 7 of 10 electricity complaints resolved by 30 December.",
-   "asof": "30 Dec, 7:45 PM",
+   "detail": "143 poles and 12 transformers reported damaged on 28 December. 7 of 10 electricity complaints resolved by 31 December.",
+   "asof": "31 Dec, 6:00 PM",
    "lat": 35.42,
-   "lon": 74.096
+   "lon": 74.096,
+   "chg": "upd"
   },
   {
    "district": "Nagar",
