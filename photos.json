@@ -1,5 +1,30 @@
 [
  {
+  "src": "avr_31",
+  "cap": "Night work at upper Harcho, Astore Valley Road",
+  "date": "31 Dec",
+  "for": [
+   "Astore Valley Road",
+   "Upper areas cut off"
+  ]
+ },
+ {
+  "src": "darel_31",
+  "cap": "Machine clearing Darel Valley road, Diamer",
+  "date": "31 Dec",
+  "for": [
+   "Darel"
+  ]
+ },
+ {
+  "src": "niat_31",
+  "cap": "Tractor clearing Niat Valley road, Diamer",
+  "date": "31 Dec",
+  "for": [
+   "Niat"
+  ]
+ },
+ {
   "src": "khm_31b",
   "cap": "Excavator clearing the main Kargil road, Kharmang",
   "date": "31 Dec",

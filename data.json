@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:55:00+05:00",
+ "updated": "2026-12-31T19:43:00+05:00",
  "headline": "KKH is open. Jaglot–Skardu Road is open up to Roundu and blocked at Basho. Astore Valley Road is open up to Harcho.",
  "kpis": [
   [
@@ -29,7 +29,7 @@
    "name": "Karakoram Highway, Shatial to Gilgit",
    "status": "open",
    "detail": "Open for all types of traffic.",
-   "asof": "31 Dec, 7:00 AM",
+   "asof": "31 Dec, 7:16 PM",
    "line": "kkh_l",
    "over": [
     "Diamer",
@@ -41,7 +41,7 @@
    "name": "Karakoram Highway, Gilgit to Khunjerab",
    "status": "open",
    "detail": "Open from Khunjerab Top to Nasirabad, but slippery. FWO snow cutters working. Heavy vehicles are stopped in Hunza. Use snow chains.",
-   "asof": "31 Dec, 1:12 PM",
+   "asof": "31 Dec, 7:16 PM",
    "line": "kkh_u",
    "over": [
     "Gilgit",
@@ -53,25 +53,27 @@
    "district": "Major highways",
    "name": "Jaglot–Skardu Road, Juglot to Dambudas",
    "status": "open",
-   "detail": "Open for traffic from Gilgit up to Roundu. Avalanches may fall at several places, so avoid travel until the road is fully restored.",
-   "asof": "31 Dec, 2:10 PM",
+   "detail": "Open up to Astak. One-way traffic from Astak to Dambudas. Avalanches may fall at several places, so avoid travel until the road is fully restored.",
+   "asof": "31 Dec, 7:16 PM",
    "line": "jsr_open",
    "over": [
     "Gilgit",
     "Skardu"
-   ]
+   ],
+   "chg": "upd"
   },
   {
    "district": "Major highways",
    "name": "Jaglot–Skardu Road, Dambudas to Skardu",
    "status": "blocked",
-   "detail": "Blocked near Basho by multiple avalanches. FWO teams working to reopen it as early as possible. Snow chains are a must because of black ice.",
-   "asof": "31 Dec, 3:37 PM",
+   "detail": "Blocked at Basho, with several machines clearing it. Dambudas to Basho is one-way and only with tyre chains. Basho to Kachura is icy and slippery.",
+   "asof": "31 Dec, 7:16 PM",
    "line": "jsr",
    "eta": "24 to 36 hours from 30 Dec afternoon, weather permitting",
    "over": [
     "Skardu"
-   ]
+   ],
+   "chg": "upd"
   },
   {
    "district": "Major highways",
@@ -89,38 +91,42 @@
    "district": "Major highways",
    "name": "Astore Valley Road, Juglot to Astore",
    "status": "partial",
-   "detail": "Opened up to Harcho. Work in progress beyond Harcho.",
-   "asof": "31 Dec, 6:15 PM",
+   "detail": "Opened up to Harcho. Work continuing at night in upper Harcho with 4 dozers and 3 excavators. 2 tractors and 1 dozer expected by 1 January. On the Astore side, work is near Khachik Hotel.",
+   "asof": "31 Dec, 7:38 PM",
    "line": "avr",
    "over": [
     "Astore"
-   ]
+   ],
+   "chg": "upd"
   },
   {
    "district": "Astore",
    "name": "Astore HQ to Gorikot",
    "status": "open",
-   "detail": "Main road restored for traffic.",
-   "asof": "30 Dec",
-   "line": "avr2"
+   "detail": "Open up to Gorikot Bridge. Work continuing. GBDMA tractor cleaned the road and Gorikot Bazaar.",
+   "asof": "31 Dec, 7:38 PM",
+   "line": "avr2",
+   "chg": "upd"
   },
   {
    "district": "Astore",
    "name": "Gorikot to Chilum",
    "status": "blocked",
-   "detail": "3 km cleared at Chilum. Work paused because of fresh snowfall.",
-   "asof": "30 Dec",
-   "line": "chilum"
+   "detail": "Work suspended because of bad weather and risk of avalanche.",
+   "asof": "31 Dec, 7:38 PM",
+   "line": "chilum",
+   "chg": "upd"
   },
   {
    "district": "Astore",
    "name": "Rattu road",
    "status": "working",
-   "detail": "Cleared up to Minhaj School.",
-   "asof": "29 Dec",
+   "detail": "GBDMA dozer reached Chugam from Rattu after clearing several avalanches. Excavators working on the long avalanche at Chugam.",
+   "asof": "31 Dec, 7:38 PM",
    "lat": 35.13,
    "lon": 74.8,
-   "line": "rattu"
+   "line": "rattu",
+   "chg": "upd"
   },
   {
    "district": "Gilgit",
@@ -244,11 +250,12 @@
    "district": "Hunza",
    "name": "Chapursan Valley road",
    "status": "open",
-   "detail": "Kept open by C&W team and machinery.",
-   "asof": "31 Dec, 12:46 PM",
+   "detail": "Open. Joint snow clearance carried out with GBDMA 4x4 tractor.",
+   "asof": "31 Dec, 6:58 PM",
    "lat": 36.83,
    "lon": 74.55,
-   "line": "chapursan"
+   "line": "chapursan",
+   "chg": "upd"
   },
   {
    "district": "Hunza",
@@ -372,8 +379,7 @@
    "km": [
     13,
     24
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -388,8 +394,7 @@
    "km": [
     6,
     25
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -404,8 +409,7 @@
    "km": [
     12,
     20
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -420,8 +424,7 @@
    "km": [
     16,
     28
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -435,8 +438,7 @@
    "km": [
     13,
     35
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -446,8 +448,7 @@
    "asof": "31 Dec, 6:00 PM",
    "eta": "3 days from 31 Dec",
    "lat": 35.43,
-   "lon": 74.21,
-   "chg": "upd"
+   "lon": 74.21
   },
   {
    "district": "Diamer",
@@ -462,8 +463,7 @@
    "km": [
     28,
     48
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -478,8 +478,7 @@
    "km": [
     22,
     40
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -493,8 +492,7 @@
    "km": [
     5,
     25
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -508,8 +506,7 @@
    "km": [
     9,
     15
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -523,8 +520,7 @@
    "km": [
     8,
     18
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -539,9 +535,7 @@
    "km": [
     6,
     18
-   ],
-   "chg": "upd",
-   "was": "partial"
+   ]
   },
   {
    "district": "Diamer",
@@ -552,8 +546,7 @@
    "eta": "2 days from 31 Dec",
    "lat": 35.26,
    "lon": 74.17,
-   "line": "niat",
-   "chg": "upd"
+   "line": "niat"
   },
   {
    "district": "Diamer",
@@ -566,8 +559,7 @@
    "km": [
     6,
     7
-   ],
-   "chg": "new"
+   ]
   },
   {
    "district": "Diamer",
@@ -580,8 +572,7 @@
    "km": [
     0,
     4
-   ],
-   "chg": "new"
+   ]
   },
   {
    "district": "Diamer",
@@ -594,8 +585,7 @@
    "km": [
     0,
     8
-   ],
-   "chg": "new"
+   ]
   },
   {
    "district": "Skardu",
@@ -769,8 +759,7 @@
    "status": "partial",
    "detail": "Main Kargil road restored from Mehdiabad to Baghicha. About 400 feet of debris cleared at Kharmang Khas. Clearance beyond Baghicha planned for 1 January. Avoid unnecessary travel.",
    "asof": "31 Dec, 6:43 PM",
-   "line": "khm2",
-   "chg": "upd"
+   "line": "khm2"
   }
  ],
  "incidents": [
@@ -824,7 +813,8 @@
    "lon": 74.77,
    "approx": true,
    "detail": "Astore Valley Road opened up to Harcho.",
-   "response": "Work in progress beyond Harcho. C&W and GBDMA machinery working from both sides. 12 mobile towers working again."
+   "response": "Work continuing at night beyond Harcho, with 4 dozers and 3 excavators. 12 mobile towers working again.",
+   "chg": "upd"
   },
   {
    "title": "Resident stranded in snow, now under care",
@@ -915,8 +905,7 @@
    "lon": 74.096,
    "approx": false,
    "detail": "143 poles and 12 transformers reported damaged. Mobile and internet service disturbed.",
-   "response": "7 of 10 electricity complaints resolved by 31 December. Internet and mobile network restoration in process.",
-   "chg": "upd"
+   "response": "7 of 10 electricity complaints resolved by 31 December. Internet and mobile network restoration in process."
   },
   {
    "title": "Power restored in Bagrote",
@@ -1045,8 +1034,8 @@
  ],
  "snow_note": "Depth reported up to 27 December. Bars show the upper figure of each range. On 31 December, Hunza reported 1 to 2 inches of new snow at Aliabad and 4 to 5 inches at Gulmit and upper areas.",
  "weather": {
-  "issued": "PMD, 31 December, 1:45 PM",
-  "text": "Very cold and partly cloudy on Friday. Rain and snow are expected at intervals from Saturday night, 2 January, to Monday afternoon, 4 January, in Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar. Slippery roads, road closures and landslides are possible. Advisories for the same dates issued for Ghanche, Kharmang and Ghizer.",
+  "issued": "PMD, 31 December, 5:30 PM",
+  "text": "Light rain or light snow is possible at isolated places on the night of 31 December. Very cold and partly cloudy on Friday. Rain and snow are expected at intervals from Saturday night, 2 January, to Monday afternoon, 4 January, in Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar. Slippery roads, road closures and landslides are possible. Advisories for the same dates issued for Ghanche, Kharmang and Ghizer.",
   "days": [
    "Fri 1",
    "Sat 2",
@@ -1124,11 +1113,12 @@
   [
    "Astore",
    [
-    "Astore Valley Road opened up to Harcho on 31 December, with work in progress beyond.",
+    "Astore Valley Road opened up to Harcho, with work continuing at night in upper Harcho.",
+    "4 dozers and 3 excavators on the Gilgit side. 2 tractors and 1 dozer expected by 1 January.",
+    "Tractors and GBDMA excavator clearing Astore HQ area and mohalla roads.",
+    "GBDMA dozer cleared several avalanches between Rattu and Chugam.",
     "Wheel loader blade, fuel and maintenance parts handed over at the Astore Valley Road block site on 31 December.",
-    "Fuel sent for clearance work on Astore Valley Road on 31 December. Snow chains fitted on machinery.",
-    "12 mobile towers made functional again.",
-    "Magistrates in the field to monitor clearance."
+    "12 mobile towers made functional again."
    ]
   ],
   [
@@ -1359,23 +1349,41 @@
      "kind": "DDMA blade tractor",
      "road": "Niat Valley road"
     }
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Astore",
-   "total": 10,
-   "basis": "in district, 4 GBDMA, 5 C&W and 1 MC",
-   "asof": "26 Dec",
+   "total": 12,
+   "basis": "working on roads",
+   "asof": "31 Dec",
    "sites": [
     {
-     "place": "Astore district",
-     "n": 10,
-     "kind": "4 GBDMA, 5 C&W and 1 MC machine",
+     "place": "Astore Valley Road, Gilgit side",
+     "n": 7,
+     "kind": "4 dozers and 3 excavators",
+     "road": "Astore Valley Road, Juglot to Astore"
+    },
+    {
+     "place": "Astore HQ area",
+     "n": 1,
+     "kind": "GBDMA excavator, with tractors",
      "lat": 35.357,
      "lon": 74.857
+    },
+    {
+     "place": "Astore to Gorikot",
+     "n": 2,
+     "kind": "PWD excavator and GBDMA tractor",
+     "road": "Astore HQ to Gorikot"
+    },
+    {
+     "place": "Chugam, Rattu side",
+     "n": 2,
+     "kind": "GBDMA dozer and excavator",
+     "road": "Rattu road"
     }
-   ]
+   ],
+   "chg": "upd"
   },
   {
    "district": "Skardu",
@@ -1528,8 +1536,7 @@
    "detail": "143 poles and 12 transformers reported damaged on 28 December. 7 of 10 electricity complaints resolved by 31 December.",
    "asof": "31 Dec, 6:00 PM",
    "lat": 35.42,
-   "lon": 74.096,
-   "chg": "upd"
+   "lon": 74.096
   },
   {
    "district": "Nagar",
@@ -1750,5 +1757,6 @@
    "detail": "Friday 1 January, 10:30 AM.",
    "asof": "31 Dec"
   }
- ]
+ ],
+ "chg_weather": true
 }
