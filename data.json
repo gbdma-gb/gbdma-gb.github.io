@@ -71,7 +71,8 @@
    "eta": "24 to 36 hours from 30 Dec afternoon, weather permitting",
    "over": [
     "Skardu"
-   ]
+   ],
+   "chg": "upd"
   },
   {
    "district": "Major highways",
@@ -199,7 +200,8 @@
    "detail": "Cleared by GBDMA dozer.",
    "asof": "31 Dec, 4:33 PM",
    "lat": 36.36,
-   "lon": 73.27
+   "lon": 73.27,
+   "chg": "new"
   },
   {
    "district": "Ghizer",
@@ -684,7 +686,8 @@
    "lon": 75.358,
    "approx": true,
    "detail": "Multiple avalanches near Basho, with debris on the road.",
-   "response": "FWO clearing the snow with heavy machinery. 9 places in Roundu declared temporary shelters for stranded travellers, with stay and food under the Assistant Commissioner."
+   "response": "FWO clearing the snow with heavy machinery. 9 places in Roundu declared temporary shelters for stranded travellers, with stay and food under the Assistant Commissioner.",
+   "chg": "upd"
   },
   {
    "title": "Slide on Jaglot–Skardu Road",
@@ -1444,7 +1447,8 @@
    "detail": "1 MW generator set on the way to Sumayar. Convoy at Murtazabad at 3:42 PM, with a GBDMA tractor blade clearing the way.",
    "asof": "31 Dec, 3:42 PM",
    "lat": 36.305,
-   "lon": 74.655
+   "lon": 74.655,
+   "chg": "upd"
   },
   {
    "district": "Skardu",
@@ -1599,5 +1603,6 @@
     ]
    }
   ]
- }
+ },
+ "chg_weather": true
 }
