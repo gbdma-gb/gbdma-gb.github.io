@@ -1895,6 +1895,15 @@
  },
  "shelters": [
   {
+   "district": "Hunza",
+   "place": "Chapursan valley",
+   "lat": 36.826,
+   "lon": 74.47,
+   "kind": "Prefabricated shelters",
+   "detail": "15 units completed and families shifted. More units are under construction. These are for earthquake-affected families, not for travellers.",
+   "asof": "1 Jan, 12:31 AM"
+  },
+  {
    "district": "Skardu",
    "place": "Roundu, Dambudas and nearby",
    "lat": 35.599,
