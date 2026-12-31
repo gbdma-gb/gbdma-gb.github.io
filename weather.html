@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Weather, GB snow emergency</title>
+<meta name="description" content="PMD forecast, live temperatures and snow depth for Gilgit-Baltistan.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0a4a30">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<meta property="og:title" content="Weather in Gilgit-Baltistan"><meta property="og:description" content="PMD forecast, live temperatures and snow depth for Gilgit-Baltistan."><meta property="og:image" content="https://gbdma-gb.github.io/share.png"><meta property="og:url" content="https://gbdma-gb.github.io/weather.html"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="site.css">
+</head><body>
+<noscript><p style="padding:16px">This page needs JavaScript. In an emergency call Rescue <a href="tel:1122">1122</a> or the provincial control room <a href="tel:05811920208">05811-920208</a>.</p></noscript>
+<script src="common.js"></script><script src="site.js" data-page="weather"></script>
+<main id="main"><div class="wrap">
+<div class="ph1"><h1>Weather</h1></div>
+<section class="blk"><h2>Weather forecast</h2>
+  <p id="wt" style="max-width:75ch;margin-bottom:14px"></p>
+  <table class="fc" id="fx"></table>
+  <p class="m" id="wi" style="margin-top:10px"></p>
+</section>
+<section class="blk"><div class="hd"><h2>Weather now</h2><span class="m" id="wnt"></span></div>
+  <div class="wn" id="wn"><p class="m">Loading</p></div>
+  <p class="m" style="margin-top:10px">Model estimate from Open-Meteo.com. PMD is the official forecast.</p>
+</section>
+<section class="blk" style="max-width:900px"><div class="hd"><h2>Snow depth</h2><span class="m">Up to 27 Dec</span></div>
+  <div id="snow"></div>
+  <p class="m" id="sn" style="margin-top:10px"></p>
+</section>
+</div></main>
+<script>
+start(() => {
+  const w = D.weather;
+  $('wt').textContent = w.text;
+  $('wi').textContent = 'Source: ' + w.issued + '.';
+  $('fx').innerHTML = `<thead><tr><th>Place</th><th>Lowest °C</th>${w.days.map(d => `<th>${E(d)}</th>`).join('')}</tr></thead><tbody>${w.rows.map(r => `<tr><th>${E(r[0])}</th><td><b>${E(r[1]).replace('-', '−')}</b></td>${w.days.map((d, i) => `<td>${sky(r[i + 2])}</td>`).join('')}</tr>`).join('')}</tbody>`;
+  const mx = Math.max(1, ...D.snow.map(s => +s[1] || 0));
+  $('snow').innerHTML = D.snow.map(s => `<div class="sb"><span>${E(s[0])}</span><i style="width:${(100 * (+s[1] || 0)) / mx}%"></i><b>${E(s[2])}</b></div>`).join('');
+  $('sn').textContent = D.snow_note;
+});
+const live = () => liveWeather(() => { $('wn').innerHTML = weatherNow(W); $('wnt').textContent = W?.length ? 'As of ' + W[0].h.slice(-5) + ' PKT' : ''; });
+live();
+setInterval(live, 900000);
+</script>
+</body></html>

@@ -1,14 +1,94 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>GB snow emergency, light version</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Road status, warnings and contact numbers for Gilgit-Baltistan. Works on slow internet."><link rel="icon" href="favicon.ico">
-<style>body{margin:0;font:17px/1.5 system-ui,sans-serif;color:#14241d;background:#fff}[lang=ur] body{line-height:1.8}header{background:#0a4a30;color:#fff;padding:12px 16px}h1{font-size:21px;margin:0}header a,header button{display:inline-block;color:#fff;background:none;border:1px solid #fff8;border-radius:7px;padding:8px 12px;margin:10px 0 0;margin-inline-end:8px;font:inherit;font-size:15px;text-decoration:none}main{padding:0 16px 30px;max-width:760px;margin:auto}h2{font-size:20px;margin:26px 0 6px}p{margin:4px 0}ul{list-style:none;margin:0;padding:0}li{border-bottom:1px solid #d8e0dc;padding:9px 0}small{color:#566960}main a{color:#0a5c38;font-weight:700;direction:ltr;unicode-bidi:isolate;white-space:nowrap}select{font:inherit;width:100%;min-height:46px;border:1px solid #8a9a92;border-radius:7px;background:#fff}.st{font-weight:700}.blocked .st,.blocked>b:first-child{color:#b81d22}.working .st{color:#8f4a00}.open .st{color:#0a6b3c}.tv{padding:10px 12px;border-radius:7px;margin:10px 0;background:#e3f4ea}.tv.blocked{background:#fde6e6}.tv.working{background:#fff0dc}.tv b{font-size:20px;display:block}.od{font-style:normal;font-size:14px;background:#ffe3b8;color:#5c3300;border-radius:4px;padding:1px 6px;white-space:nowrap}.g{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}#off{background:#ffe3b8;padding:8px 12px}</style></head><body>
-<header><h1>Gilgit-Baltistan snow emergency</h1><p><span>Last updated</span> <b id="u">loading</b></p><button id="lang" data-en></button><a href="./">Full version with map</a></header>
-<main><p id="off" hidden>No connection. This is the copy saved on your phone.</p><h2>Can I travel?</h2><select id="rs" aria-label="Choose a route"></select><div id="ro"></div><div id="c"><p>Loading the latest position</p></div></main>
+<html lang="en"><head><meta charset="utf-8"><title>GB snow emergency, light version</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Road status, warnings and contact numbers for Gilgit-Baltistan. Works on slow internet."><meta name="theme-color" content="#0a4a30"><link rel="icon" href="favicon.ico">
+<style>
+/* No pictures, maps or fonts to download on this page. Keep it that way, it is for slow internet. */
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.5 system-ui,sans-serif;color:#14241d;background:#fff}
+[lang=ur] body{line-height:1.8}
+h1{font-size:21px;line-height:1.25;margin:0}h2{font-size:20px;margin:0 0 10px}p{margin:5px 0}ul{list-style:none;margin:0;padding:0}
+small{color:#566960;font-size:15px}
+header{background:#0a4a30;color:#fff;padding:16px}
+header>div,main{max-width:720px;margin:auto}
+header a,header button{display:inline-block;color:#fff;background:none;border:1px solid #fff8;border-radius:8px;padding:9px 14px;margin:10px 0 0;margin-inline-end:8px;font:inherit;font-size:16px;text-decoration:none;cursor:pointer}
+main{padding:0 16px 40px}
+section{padding:26px 0 0}
+main a{color:#0a5c38;font-weight:700}
+a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+select{font:inherit;width:100%;min-height:50px;padding:0 10px;border:1px solid #8a9a92;border-radius:8px;background:#fff;color:inherit}
+.note{background:#ffe3b8;color:#4a2900;padding:11px 14px;margin:14px 0 0;border-radius:8px}
+.now{font-size:20px;line-height:1.35;font-weight:700}
+.st{font-weight:700}
+.blocked .st{color:#b81d22}.working .st{color:#8f4a00}.open .st{color:#0a6b3c}
+.tv{padding:13px 15px;border-radius:8px;margin:12px 0 4px;background:#e3f4ea}
+.tv.blocked{background:#fde6e6}.tv.working{background:#fff0dc}
+.tv b{font-size:22px;display:block}.tv.blocked b{color:#b81d22}.tv.working b{color:#8f4a00}.tv.open b{color:#0a6b3c}
+.od{font-style:normal;font-size:14px;background:#ffe3b8;color:#5c3300;border-radius:4px;padding:1px 6px;white-space:nowrap}
+li{border-bottom:1px solid #d8e0dc;padding:13px 0}
+li:last-child{border:0}
+.g{display:flex;justify-content:space-between;align-items:center;gap:2px 14px;flex-wrap:wrap;min-height:44px}
+.g a{padding:7px 0;font-size:18px}
+/* Sections that open when touched */
+details{border:1px solid #c6d2cb;border-radius:8px;margin-top:10px}
+summary{display:flex;align-items:center;gap:10px;min-height:56px;padding:8px 16px;font-size:18px;font-weight:700;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary span{flex:1}
+summary b{font-weight:400;color:#566960}
+summary::after{content:"";width:9px;height:9px;border:solid #566960;border-width:0 2px 2px 0;transform:rotate(45deg);margin-bottom:5px}
+[open]>summary::after{transform:rotate(225deg);margin-bottom:-4px}
+[open]>summary{border-bottom:1px solid #d8e0dc}
+details>div{padding:4px 16px 12px}
+h3{font-size:17px;margin:18px 0 2px}
+:focus-visible{outline:3px solid #a86f00;outline-offset:2px}
+</style></head><body>
+<header><div><h1>Gilgit-Baltistan snow emergency</h1><p><span>Last updated</span> <b id="u">loading</b></p><button id="lang" data-en></button><a href="./">Full version with map</a></div></header>
+<main>
+<p class="note" id="off" hidden>No connection. This is the copy saved on your phone.</p>
+<p class="note" id="late" hidden><span>This information was last updated more than 24 hours ago. Call the control room to confirm:</span> <a id="latetel"></a></p>
+<section><p class="now" id="head">Loading the latest position</p></section>
+<div id="all" hidden>
+<section><h2>Can I travel?</h2><select id="rs" aria-label="Choose a route"></select><div id="ro"></div></section>
+<section><h2>Emergency contacts</h2><ul id="em"></ul></section>
+<section><h2>More information</h2><select id="ds" aria-label="Select district"><option value="">All districts</option></select><div id="c"></div></section>
+</div>
+</main>
+<noscript><p style="padding:16px">This page needs JavaScript. In an emergency call Rescue <a href="tel:1122">1122</a> or the provincial control room <a href="tel:05811920208">05811-920208</a>.</p></noscript>
 <script src="common.js"></script><script>{
-const $=i=>document.getElementById(i),E=GB.E;let last='';
-const road=r=>`<li class="${GB.st(r)}"><b>${E(r.name)}</b> <span class="st">${GB.lb(r)}</span><p>${E(r.detail)}</p>${r.eta?`<p>Expected time: ${E(r.eta)}</p>`:''}<small>${E(r.district)}. ${E(r.asof)}</small> ${GB.old(r.asof)}</li>`,tel=n=>`<a href="tel:${E(String(n).replace(/[^\d+]/g,''))}">${E(n)}</a>`,li=(a,f)=>`<ul>${a.map(f).join('')}</ul>`;
-function show(D){$('u').textContent=new Date(D.updated).toLocaleString('en-GB',{timeZone:'Asia/Karachi',day:'numeric',month:'short',hour:'numeric',minute:'2-digit',hour12:true})+' PKT';GB.route(D,$('rs'),$('ro'));const by=s=>D.roads.filter(r=>GB.st(r)===s),q=D.directory;
-$('c').innerHTML=`<h2>Current position</h2><p><b>${E(D.headline)}</b></p><h2>Travel advice</h2>${li(D.advice,x=>`<li>${E(x)}</li>`)}<h2>Closed roads</h2>${li(by('blocked'),road)}<h2>Roads with work in progress</h2>${li(by('working'),road)}<h2>Open roads</h2>${li(by('open'),r=>`<li class="open">${E(r.name)} <small>${E(r.asof)}</small> ${GB.old(r.asof)}</li>`)}<h2>Active incidents</h2>${li(D.incidents.filter(x=>x.status!=='Closed'),x=>`<li><b>${E(x.title)}</b><p>${E(x.detail)}</p><p>${E(x.response)}</p><small>${E(x.place)}, ${E(x.district)}. ${E(x.when)}</small></li>`)}<h2>Weather forecast</h2><p>${E(D.weather.text)}</p><small>${E(D.weather.issued)}</small><h2>Control rooms and offices</h2>${li(q.provincial,p=>`<li class="g"><span>${E(p[0])}</span><span>${p[1].map(tel).join(' &nbsp; ')}</span></li>`)}${q.divisions.map(v=>`<h2>${E(v.name)}</h2>${(v.control||[]).length?`<p><span>Divisional control room:</span> ${v.control.map(tel).join(' &nbsp; ')}</p>`:''}${li(v.districts,x=>`<li><b>${E(x.district)}</b><div class="g"><span>DC office</span>${tel(x.dc)}</div>${x.control?`<div class="g"><span>District control room</span>${tel(x.control)}</div>`:''}${x.police?`<div class="g"><span>Police control room</span>${tel(x.police)}</div>`:''}</li>`)}`).join('')}`}
-async function load(){let t,off=false;try{const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;t=await r.text();JSON.parse(t);GB.put('gbdata',t)}catch(e){t=GB.get('gbdata');off=true}$('off').hidden=!(off&&t);if(!t){$('c').innerHTML='<p>The latest position could not be loaded. Please refresh the page.</p>';return}if(t!==last){last=t;show(JSON.parse(t))}}
-async function count(){const A='https://abacus.jasoncameron.dev/',N='/gbdma-gb.github.io/',d=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Karachi'}),h=k=>fetch(A+'hit'+N+k).catch(()=>{}),b=Math.floor(Date.now()/3e5);if(GB.get('gbw')!==String(b)){GB.put('gbw',b);h('w-'+b)}if(GB.get('gbsk')==='1'){GB.put('gbsk','0');return}h('v-'+d);h('total');if(GB.get('gbu')!==d){GB.put('gbu',d);h('u-'+d)}}
+const $=i=>document.getElementById(i),E=GB.E;let last='',D,dis=GB.get('gbdis')||'';
+/* Sections that are open. Closed roads are open at the start. */
+const opened=new Set(['Closed roads']);
+const href=n=>'tel:'+E(String(n).replace(/[^\d+]/g,'')),tel=n=>`<a href="${href(n)}">${E(n)}</a>`;
+const list=a=>`<ul>${a.join('')}</ul>`,row=(name,n)=>n?`<div class="g"><span>${name}</span>${tel(n)}</div>`:'';
+const inD=x=>!dis||x.district===dis||(Array.isArray(x.over)&&x.over.includes(dis));
+const road=r=>`<li class="${GB.st(r)}"><b>${E(r.name)}</b><br><span class="st">${GB.lb(r)}</span><p>${E(r.detail)}</p>${r.eta?`<p>Expected time: ${E(r.eta)}</p>`:''}<small>${E(r.district)}. ${E(r.asof)}</small> ${GB.old(r.asof)}</li>`;
+const part=(name,html,n)=>html?`<details data-k="${name}"${opened.has(name)?' open':''}><summary><span>${name}</span>${n==null?'':`<b>${n}</b>`}</summary><div>${html}</div></details>`:'';
+
+function sections(){
+  const by=s=>D.roads.filter(r=>GB.st(r)===s&&inD(r)),act=D.incidents.filter(x=>x.status!=='Closed'&&inD(x)),q=D.directory;
+  const roads=(name,s,f)=>part(name,by(s).length?list(by(s).map(f)):'<p>Nothing reported here.</p>',by(s).length);
+  const office=x=>`<h3>${E(x.district)}</h3>${row('DC office',x.dc)}${row('District control room',x.control)}${row('Police control room',x.police)}`;
+  $('c').innerHTML=roads('Closed roads','blocked',road)+roads('Roads with work in progress','working',road)
+    +roads('Open roads','open',r=>`<li>${E(r.name)}<br><small>${E(r.district)}. ${E(r.asof)}</small> ${GB.old(r.asof)}</li>`)
+    +part('Active incidents',act.length?list(act.map(x=>`<li><b>${E(x.title)}</b><p>${E(x.detail)}</p><p>${E(x.response)}</p><small>${E(x.place)}, ${E(x.district)}. ${E(x.when)}</small></li>`)):'<p>No active incidents.</p>',act.length)
+    +part('Travel advice',list(D.advice.map(x=>`<li>${E(x)}</li>`)))
+    +part('Weather forecast',`<p>${E(D.weather.text)}</p><small>${E(D.weather.issued)}</small>`)
+    +(q?part('Control rooms and offices',dis?q.divisions.flatMap(v=>v.districts).filter(x=>x.district===dis).map(office).join('')
+      :q.provincial.map(p=>`<div class="g"><span>${E(p[0])}</span><span>${p[1].map(tel).join(' &nbsp; ')}</span></div>`).join('')+q.divisions.map(v=>((v.control||[]).length?`<h3>${E(v.name)}</h3><div class="g"><span>Divisional control room</span><span>${v.control.map(tel).join(' &nbsp; ')}</span></div>`:'')+v.districts.map(office).join('')).join('')):'');
+  $('c').querySelectorAll('details').forEach(d=>d.ontoggle=()=>opened[d.open?'add':'delete'](d.dataset.k));
+}
+function show(){
+  $('all').hidden=false;$('head').textContent=D.headline;
+  $('u').textContent=new Date(D.updated).toLocaleString('en-GB',{timeZone:'Asia/Karachi',day:'numeric',month:'short',hour:'numeric',minute:'2-digit',hour12:true})+' PKT';
+  GB.route(D,$('rs'),$('ro'));
+  $('em').innerHTML=D.contacts.map(c=>`<li class="g"><span>${E(c[0])}</span>${tel(c[1])}</li>`).join('');
+  const all=[...new Set(D.roads.map(r=>r.district))].filter(d=>d!=='Major highways').sort();
+  $('ds').length=1;for(const d of all)$('ds').add(new Option(GB.T(d),d));
+  if(!all.includes(dis))dis='';$('ds').value=dis;
+  sections();late();
+}
+function late(){if(!D)return;$('late').hidden=Date.now()-new Date(D.updated)<864e5;$('latetel').href=href(D.contacts[1][1]);$('latetel').textContent=D.contacts[1][1]}
+$('ds').onchange=()=>{dis=$('ds').value;GB.put('gbdis',dis);sections()};
+
+async function load(){let t,off=false;try{const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;t=await r.text();JSON.parse(t);GB.put('gbdata',t)}catch(e){t=GB.get('gbdata');off=true}$('off').hidden=!(off&&t);late();if(!t){$('head').textContent='The latest position could not be loaded. Please refresh the page.';return}if(t!==last){last=t;D=JSON.parse(t);show()}}
+async function count(){const A='https://abacus.jasoncameron.dev/',N='/gbdma-gb.github.io/',d=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Karachi'}),h=k=>fetch(A+'hit'+N+k).catch(()=>{}),b=Math.floor(Date.now()/3e5);if(GB.get('gbw')!==String(b)){GB.put('gbw',b);h('w-'+b)}const inside=document.referrer.startsWith(location.origin+'/');if(inside||GB.get('gbsk')==='1'){GB.put('gbsk','0');return}h('v-'+d);h('total');if(GB.get('gbu')!==d){GB.put('gbu',d);h('u-'+d)}}
 GB.start().then(load);setInterval(load,300000);if(location.hostname==='gbdma-gb.github.io')count();
 }</script></body></html>

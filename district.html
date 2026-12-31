@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Your district, GB snow emergency</title>
+<meta name="description" content="Roads, incidents, power, weather and contact numbers for one district of Gilgit-Baltistan.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0a4a30">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<meta property="og:title" content="Snow emergency by district, Gilgit-Baltistan"><meta property="og:description" content="Roads, incidents, power, weather and contact numbers for one district of Gilgit-Baltistan."><meta property="og:image" content="https://gbdma-gb.github.io/share.png"><meta property="og:url" content="https://gbdma-gb.github.io/district.html"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="site.css">
+</head><body>
+<noscript><p style="padding:16px">This page needs JavaScript. In an emergency call Rescue <a href="tel:1122">1122</a> or the provincial control room <a href="tel:05811920208">05811-920208</a>.</p></noscript>
+<script src="common.js"></script><script src="site.js" data-page="district"></script>
+<main id="main"><div class="wrap">
+<div class="ph1"><h1 id="name">Your district</h1><p id="sum">Choose a district to see its roads, incidents, power, weather and contact numbers.</p></div>
+<div class="tb"><select id="dist" aria-label="Select district"><option value="">Select a district</option></select><a class="btn" id="dmap" href="map.html" hidden>Show on map</a><nav class="chips" id="jump" aria-label="On this page" hidden></nav></div>
+<div id="body"></div>
+</div></main>
+<script>
+let d = PARAMS.get('d') || '';
+/* Places in the PMD forecast that lie in another-named district. */
+const NEAR = { Ghizer: ['Gupis'], Diamer: ['Chilas', 'Babusar'], Astore: ['Astore', 'Bunji'] };
+const part = (title, html, link = '') => (html ? `<section class="blk" id="${title.toLowerCase().replace(' ', '-')}"><div class="hd"><h2>${title}</h2>${link}</div>${html}</section>` : '');
+const grid = a => (a.length ? `<div class="rg">${a.join('')}</div>` : '');
+
+function show() {
+  $('dmap').hidden = $('jump').hidden = !d;
+  $('name').textContent = d ? 'District ' + d : 'Your district';
+  document.title = $('name').textContent;
+  if (!d) return ($('body').innerHTML = `<ul class="rows cols">${districtRows()}</ul>`);
+  $('dmap').href = to('map.html', { d });
+  const roads = D.roads.filter(r => inD(r, d)).sort((a, b) => ORDER.indexOf(rs(a)) - ORDER.indexOf(rs(b))), inc = D.incidents.filter(x => inD(x, d));
+  $('sum').textContent = `${many(inc.filter(active).length, 'active incident')}, ${roads.filter(r => rs(r) === 'open').length} of ${roads.length} roads open, including highways`;
+  const office = D.directory?.divisions.flatMap(v => v.districts).find(x => x.district === d), resp = D.response.find(r => r[0] === d), m = machinery().find(x => x.district === d);
+  const rows = D.weather.rows.filter(r => (NEAR[d] || [d]).includes(r[0])), days = D.weather.days;
+  $('body').innerHTML = part('Roads', roads.map(roadCard).join(''))
+    + part('Incidents', grid(inc.map(incidentCard)))
+    + part('Contact numbers', office ? grid([officeCard(office, false)]) : '', '<a class="more" href="contacts.html">See all contact numbers</a>')
+    + part('Weather', `<div class="wn" id="wn"></div>` + (rows.length ? `<table class="fc" style="margin-top:16px"><thead><tr><th>Place</th><th>Lowest °C</th>${days.map(x => `<th>${E(x)}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr><th>${E(r[0])}</th><td><b>${E(r[1]).replace('-', '−')}</b></td>${days.map((x, i) => `<td>${sky(r[i + 2])}</td>`).join('')}</tr>`).join('')}</tbody></table>` : ''), '<a class="more" href="weather.html">See the forecast for each place</a>')
+    + part('Response', resp || m ? `<div class="rg">${resp ? `<div class="card"><ul>${resp[1].map(x => `<li>${E(x)}</li>`).join('')}</ul></div>` : ''}${m ? `<div class="card"><h3>Machinery: ${+m.total || 0}</h3><p>${E(m.basis)}</p><ul>${(m.sites || []).map(s => `<li>${E(s.place)}: ${+s.n || 0}</li>`).join('')}</ul><div class="by"><span>${E(m.asof)}</span> ${old(m.asof)}</div></div>` : ''}</div>` : '')
+    + part('Power supply', grid(power().filter(p => p.district === d).map(powerCard)));
+  /* Buttons that jump to each part of the page */
+  $('jump').innerHTML = [...$('body').querySelectorAll('section')].map(s => `<a class="btn" href="#${s.id}">${E(s.querySelector('h2').textContent)}</a>`).join('');
+  now();
+}
+function now() {
+  if ($('wn')) $('wn').innerHTML = W ? weatherNow(W.filter(w => (WP[w.i][3] || WP[w.i][0]) === d)) : '<p class="m">Loading</p>';
+}
+start(() => { fillDistricts($('dist'), d); d = $('dist').value; show(); }, { photos: true });
+$('dist').onchange = e => { d = e.target.value; keep({ d }); show(); };
+liveWeather(() => { W ??= []; now(); });
+</script>
+</body></html>

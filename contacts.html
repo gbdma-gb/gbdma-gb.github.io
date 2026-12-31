@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Contact numbers, GB snow emergency</title>
+<meta name="description" content="Phone numbers of Rescue 1122, control rooms, DC offices and police in Gilgit-Baltistan.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0a4a30">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<meta property="og:title" content="Emergency contact numbers, Gilgit-Baltistan"><meta property="og:description" content="Phone numbers of Rescue 1122, control rooms, DC offices and police in Gilgit-Baltistan."><meta property="og:image" content="https://gbdma-gb.github.io/share.png"><meta property="og:url" content="https://gbdma-gb.github.io/contacts.html"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="site.css">
+</head><body>
+<noscript><p style="padding:16px">This page needs JavaScript. In an emergency call Rescue <a href="tel:1122">1122</a> or the provincial control room <a href="tel:05811920208">05811-920208</a>.</p></noscript>
+<script src="common.js"></script><script src="site.js" data-page="contacts"></script>
+<main id="main"><div class="wrap">
+<div class="ph1"><h1>Contact numbers</h1><p>Touch a number to call it.</p></div>
+<section class="blk"><h2>Emergency contacts</h2><ul class="call" id="con"></ul></section>
+<section class="blk"><h2>Provincial control rooms</h2><div class="nums" id="pv"></div></section>
+<div id="dir"></div>
+</div></main>
+<script>
+start(() => {
+  const q = D.directory;
+  $('con').innerHTML = callList();
+  if (!q) return ($('pv').parentElement.hidden = true);
+  $('pv').innerHTML = q.provincial.map(p => `<div><span>${E(p[0])}</span><p>${p[1].map(tel).join('')}</p></div>`).join('');
+  $('dir').innerHTML = q.divisions.map(v => `<section class="blk"><h2>${E(v.name)}</h2>
+${v.commissioner ? `<div class="nums"><div><span>Commissioner office</span>${tel(v.commissioner)}</div></div>` : ''}${(v.control || []).length ? `<div class="nums"><div><span>Divisional control room</span><p>${v.control.map(tel).join('')}</p></div></div>` : ''}
+<div class="rg">${v.districts.map(x => officeCard(x)).join('')}</div></section>`).join('');
+});
+</script>
+</body></html>

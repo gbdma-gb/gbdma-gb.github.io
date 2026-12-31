@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Incidents, GB snow emergency</title>
+<meta name="description" content="Avalanches, landslides, power cuts and rescues in Gilgit-Baltistan and what is being done about each.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0a4a30">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<meta property="og:title" content="Incidents in Gilgit-Baltistan"><meta property="og:description" content="Avalanches, landslides, power cuts and rescues in Gilgit-Baltistan and what is being done about each."><meta property="og:image" content="https://gbdma-gb.github.io/share.png"><meta property="og:url" content="https://gbdma-gb.github.io/incidents.html"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="site.css">
+</head><body>
+<noscript><p style="padding:16px">This page needs JavaScript. In an emergency call Rescue <a href="tel:1122">1122</a> or the provincial control room <a href="tel:05811920208">05811-920208</a>.</p></noscript>
+<script src="common.js"></script><script src="site.js" data-page="incidents"></script>
+<main id="main"><div class="wrap">
+<div class="ph1"><h1>Incidents</h1><p>What happened, where, and what is being done.</p></div>
+<div class="split">
+  <aside class="wideonly"><section><h2>Incidents by type</h2><div class="rows" id="ty"></div><p class="key"><span class="st working">Active</span><span class="st open">Resolved</span></p></section></aside>
+  <div>
+    <div class="tb">
+      <div class="chips" id="chips" role="group" aria-label="Incidents"></div>
+      <select id="dist" aria-label="Select district"><option value="">All districts</option></select>
+    </div>
+    <p class="vh" id="n" role="status"></p>
+    <div class="rg" id="inc"></div>
+  </div>
+</div>
+</div></main>
+<script>
+const f = { status: ['active', 'resolved'].includes(PARAMS.get('status')) ? PARAMS.get('status') : '', d: PARAMS.get('d') || '', type: PARAMS.get('type') || '' };
+const hit = (x, s) => !s || active(x) === (s === 'active');
+function list() {
+  const base = D.incidents.filter(x => inD(x, f.d) && (!f.type || x.type === f.type)), a = base.filter(x => hit(x, f.status));
+  $('chips').innerHTML = [['', 'All', ''], ['active', 'Active', 'working'], ['resolved', 'Resolved', 'open']].map(([s, t, c]) => `<button class="${c}" data-s="${s}" aria-pressed="${s === f.status}">${t} <b>${base.filter(x => hit(x, s)).length}</b></button>`).join('');
+  $('n').textContent = many(a.length, 'incident');
+  $('inc').innerHTML = a.map(incidentCard).join('') || '<div class="empty"><p>No incidents here for this filter.</p><button id="clr">Show all incidents</button></div>';
+  $('ty').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === f.type));
+  keep(f);
+}
+start(() => {
+  fillDistricts($('dist'), f.d);
+  f.d = $('dist').value;
+  const g = {};
+  for (const x of D.incidents) (g[x.type] ??= [0, 0])[active(x) ? 0 : 1]++;
+  const mx = Math.max(1, ...Object.values(g).map(o => o[0] + o[1]));
+  if (!Object.hasOwn(g, f.type)) f.type = '';
+  $('ty').innerHTML = Object.entries(g).sort((p, q) => q[1][0] + q[1][1] - p[1][0] - p[1][1]).map(([k, o]) => `<button data-t="${E(k)}"><span>${E(k)}</span><span class="sg" aria-hidden="true">${o[0] ? `<i class="working" style="width:${(100 * o[0]) / mx}%"></i>` : ''}${o[1] ? `<i class="open" style="width:${(100 * o[1]) / mx}%"></i>` : ''}</span><span class="n">${o[0] + o[1]}</span></button>`).join('');
+  list();
+}, { photos: true });
+$('dist').onchange = e => { f.d = e.target.value; list(); };
+$('chips').onclick = e => { const b = e.target.closest('button'); if (b) { f.status = b.dataset.s; list(); } };
+$('ty').onclick = e => { const b = e.target.closest('button'); if (b) { f.type = b.dataset.t === f.type ? '' : b.dataset.t; list(); } };
+$('inc').onclick = e => { if (e.target.id === 'clr') { f.status = f.d = f.type = $('dist').value = ''; list(); } };
+</script>
+</body></html>

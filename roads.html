@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Roads, GB snow emergency</title>
+<meta name="description" content="Which roads are open, closed or being cleared in Gilgit-Baltistan, with search by road, valley and district.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0a4a30">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<meta property="og:title" content="Road status in Gilgit-Baltistan"><meta property="og:description" content="Which roads are open, closed or being cleared in Gilgit-Baltistan, with search by road, valley and district."><meta property="og:image" content="https://gbdma-gb.github.io/share.png"><meta property="og:url" content="https://gbdma-gb.github.io/roads.html"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="site.css">
+</head><body>
+<noscript><p style="padding:16px">This page needs JavaScript. In an emergency call Rescue <a href="tel:1122">1122</a> or the provincial control room <a href="tel:05811920208">05811-920208</a>.</p></noscript>
+<script src="common.js"></script><script src="site.js" data-page="roads"></script>
+<main id="main"><div class="wrap">
+<div class="ph1"><h1>Roads</h1><p>Closed roads come first. Each road shows when it was last reported.</p></div>
+<div class="split">
+  <aside class="wideonly">
+    <section><h2>Road status</h2><div class="do" id="donut"></div></section>
+    <section><h2>Roads by district</h2><div class="rows" id="bd"></div></section>
+  </aside>
+  <div>
+    <div class="tb">
+      <input id="q" type="search" placeholder="Search a road or valley" aria-label="Search roads">
+      <select id="dist" aria-label="Select district"><option value="">All districts</option></select>
+      <div class="chips" id="chips" role="group" aria-label="Road status"></div>
+    </div>
+    <p class="vh" id="rn" role="status"></p>
+    <div id="roads"></div>
+  </div>
+</div>
+</div></main>
+<script>
+const f = { q: PARAMS.get('q') || '', d: PARAMS.get('d') || '', status: ORDER.includes(PARAMS.get('status')) ? PARAMS.get('status') : '' };
+/* On phones a long group starts short, with a button to show the rest. Closed roads are never cut. */
+const full = new Set();
+const cut = (s, g) => (innerWidth < 641 && s !== 'blocked' && !f.q && !f.d && !f.status && !full.has(s) && g.length > 8 ? g.slice(0, 5) : g);
+const count = (a, s) => a.filter(r => rs(r) === s).length;
+
+function list() {
+  const q = f.q.trim().toLowerCase();
+  const base = D.roads.filter(r => inD(r, f.d) && (!q || [r.name, r.district, r.detail].some(x => (x + ' ' + T(x)).toLowerCase().includes(q))));
+  const a = base.filter(r => !f.status || rs(r) === f.status);
+  $('chips').innerHTML = [['', 'All'], ...Object.entries(N)].map(([s, t]) => `<button class="${s}" data-s="${s}" aria-pressed="${s === f.status}">${t} <b>${s ? count(base, s) : base.length}</b></button>`).join('');
+  $('rn').textContent = many(a.length, 'road');
+  $('roads').innerHTML = [['blocked', 'Closed roads'], ['working', 'Roads with work in progress'], ['open', 'Open roads']].map(([s, t]) => {
+    const g = a.filter(r => rs(r) === s);
+    return g.length ? `<section class="blk"><div class="hd"><h2>${t}</h2><span class="m">${many(g.length, 'road')}</span></div>${cut(s, g).map(roadCard).join('')}${cut(s, g).length < g.length ? `<button class="all" data-all="${s}">Show all ${g.length}</button>` : ''}</section>` : '';
+  }).join('') || '<div class="empty"><p>No road matches.</p><button id="clr">Show all roads</button></div>';
+  $('bd').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.d === f.d));
+  keep(f);
+}
+function charts() {
+  const t = D.roads.length, c = ORDER.map(s => count(D.roads, s)), q = 2 * Math.PI * 50;
+  let o = 0;
+  $('donut').innerHTML = `<svg viewBox="0 0 130 130" role="img" aria-label="${c[2]} of ${t} roads open"><circle cx="65" cy="65" r="50" fill="none" stroke="#d8e0dc" stroke-width="16"/>${ORDER.map((s, i) => {
+    if (!c[i]) return '';
+    const w = (q * c[i]) / t, p = o;
+    o += w;
+    return `<circle cx="65" cy="65" r="50" fill="none" stroke="${COLOR[s]}" stroke-width="16" stroke-dasharray="${Math.max(1, w - (w < q ? 2 : 0))} ${q}" stroke-dashoffset="${-p}" transform="rotate(-90 65 65)"/>`;
+  }).join('')}<text x="65" y="70">${c[2]}</text><text class="s" x="65" y="86">of ${t} open</text></svg><div>${ORDER.map((s, i) => `<p><span class="st ${s}" style="font-weight:400">${N[s]}</span><b>${c[i]}</b></p>`).join('')}</div>`;
+  const g = {};
+  for (const r of D.roads) (g[r.district] ??= []).push(r);
+  const mx = Math.max(...Object.values(g).map(v => v.length));
+  $('bd').innerHTML = Object.entries(g).map(([k, v]) => `<button data-d="${E(k)}"><span>${k === HW ? 'Highways' : E(k)}</span>${bar(v, mx)}<span class="n">${v.length}</span></button>`).join('');
+}
+start(() => {
+  fillDistricts($('dist'), f.d);
+  $('dist').add(new Option(T(HW), HW), 1);
+  $('dist').value = f.d;
+  if ($('dist').selectedIndex < 0) $('dist').value = f.d = '';
+  $('q').value = f.q;
+  charts();
+  list();
+}, { photos: true });
+$('q').oninput = e => { f.q = e.target.value; if (D) list(); };
+$('dist').onchange = e => { f.d = e.target.value; list(); };
+$('chips').onclick = e => { const b = e.target.closest('button'); if (b) { f.status = b.dataset.s; list(); } };
+$('bd').onclick = e => { const b = e.target.closest('button'); if (b) { f.d = $('dist').value = b.dataset.d === f.d ? '' : b.dataset.d; list(); } };
+$('roads').onclick = e => { if (e.target.dataset.all) { full.add(e.target.dataset.all); list(); } if (e.target.id === 'clr') { f.q = f.d = f.status = $('q').value = $('dist').value = ''; list(); } };
+</script>
+</body></html>

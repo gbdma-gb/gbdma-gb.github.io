@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Map, GB snow emergency</title>
+<meta name="description" content="Interactive map of roads, incidents, machinery, power sites and weather in Gilgit-Baltistan.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0a4a30">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<meta property="og:title" content="Map of roads and incidents, Gilgit-Baltistan"><meta property="og:description" content="Interactive map of roads, incidents, machinery, power sites and weather in Gilgit-Baltistan."><meta property="og:image" content="https://gbdma-gb.github.io/share.png"><meta property="og:url" content="https://gbdma-gb.github.io/map.html"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"><link rel="stylesheet" href="map.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="site.css">
+</head><body>
+<noscript><p style="padding:16px">This page needs JavaScript. In an emergency call Rescue <a href="tel:1122">1122</a> or the provincial control room <a href="tel:05811920208">05811-920208</a>.</p></noscript>
+<script src="common.js"></script><script src="site.js" data-page="map"></script>
+<main id="main" class="room">
+<aside class="side">
+  <div class="f"><h1>Map and incidents</h1><div class="chips" id="chips" role="group" aria-label="Incidents"><button aria-pressed="true" data-s="a">Active</button><button aria-pressed="false" data-s="">All</button><button aria-pressed="false" data-s="Closed">Resolved</button></div><select id="dist" aria-label="Select district"><option value="">All districts</option></select></div>
+  <div id="dc" hidden></div>
+  <p class="m cnt" id="n" role="status"></p>
+  <ul id="inc"></ul>
+</aside>
+<div class="mapw">
+  <div id="map" role="region" aria-label="Interactive map of roads and incidents"></div><canvas id="ms" aria-hidden="true"></canvas>
+  <div class="ctl"><button id="reset">Whole GB</button><button id="loc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM12 2v3M12 19v3M2 12h3M19 12h3"/></svg><span id="locs">My location</span></button></div>
+  <p class="ov key" id="key"><span class="st blocked">Closed</span><span class="st working">In progress</span><span class="st open">Open</span></p>
+  <details class="ov" id="lg"><summary>Show more</summary>
+    <div id="base" role="group" aria-label="Map type"><button aria-pressed="true" data-b="sat">Satellite</button><button aria-pressed="false" data-b="st">Street</button><button aria-pressed="false" data-b="ter">Terrain</button><button aria-pressed="false" data-b="pl">Plain</button></div>
+    <div id="lay">
+      <label><input type="checkbox" data-l="dist" checked><i class="sq"></i>Districts</label>
+      <label><input type="checkbox" data-l="roads" checked><i class="ln"></i>Roads</label>
+      <label><input type="checkbox" data-l="link"><i class="ln" style="--c:#c9a75a"></i>Link roads</label>
+      <label><input type="checkbox" data-l="riv"><i class="ln" style="--c:#2b9be0"></i>Rivers</label>
+      <label><input type="checkbox" data-l="mach"><svg viewBox="0 0 24 16"><use href="#dz"/></svg>Machinery</label>
+      <label><input type="checkbox" data-l="pow"><svg viewBox="0 0 24 24"><path d="M13 2 5 14h6l-1 8 8-12h-6z"/></svg>Power</label>
+      <label><input type="checkbox" data-l="inc" checked><svg viewBox="0 0 24 24"><path d="M12 4 2.500 20h19z"/></svg>Incidents</label>
+      <label><input type="checkbox" data-l="wx"><svg class="wi" viewBox="0 0 24 24"><path d="M12 3v18M4.200 7.500l15.600 9M19.800 7.500l-15.600 9"/></svg>Weather</label>
+      <label><input type="checkbox" data-l="snow"><i class="dot"></i>Snow depth</label>
+    </div>
+    <small>District boundaries are approximate. Touch any road or symbol for details and photos. Moving symbols are not live positions. Falling snow means it is snowing now.</small>
+  </details>
+</div>
+</main>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="dz" viewBox="0 0 24 16"><path d="M4 9h11v3H4z" fill="#f2a100"/><path d="M6 2h6l1 7H6z" fill="#f2a100"/><path d="M7.500 3.500h3.600l.6 4H7.500z" fill="#12211b"/><rect x="3" y="11" width="13" height="4.500" rx="2.200" fill="#2c3b34"/><circle cx="5.500" cy="13.200" r="1.100" fill="#fff"/><circle cx="9.500" cy="13.200" r="1.100" fill="#fff"/><circle cx="13.500" cy="13.200" r="1.100" fill="#fff"/><path d="M15 10h3V6.500c2 1.500 3.500 4 4 8.500h-4v-3.500h-3z" fill="#c77700"/></symbol></svg>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="map.js"></script>
+</body></html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Response, GB snow emergency</title>
+<meta name="description" content="Work of each district, machinery on the roads and power supply repairs in Gilgit-Baltistan.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0a4a30">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<meta property="og:title" content="Response in Gilgit-Baltistan"><meta property="og:description" content="Work of each district, machinery on the roads and power supply repairs in Gilgit-Baltistan."><meta property="og:image" content="https://gbdma-gb.github.io/share.png"><meta property="og:url" content="https://gbdma-gb.github.io/response.html"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="site.css">
+</head><body>
+<noscript><p style="padding:16px">This page needs JavaScript. In an emergency call Rescue <a href="tel:1122">1122</a> or the provincial control room <a href="tel:05811920208">05811-920208</a>.</p></noscript>
+<script src="common.js"></script><script src="site.js" data-page="response"></script>
+<main id="main"><div class="wrap">
+<div class="ph1"><h1>Response</h1><p>Work of each district, machinery on the roads and repair of the power supply.</p></div>
+<div class="tb"><select id="dist" aria-label="Select district"><option value="">All districts</option></select>
+<nav class="chips" aria-label="On this page"><a class="btn" href="#districts">By district</a><a class="btn" href="#machinery">Machinery</a><a class="btn" href="#power">Power supply</a></nav></div>
+<section class="blk" id="districts"><h2>Response by district</h2><div class="rg" id="resp"></div></section>
+<section class="blk" id="machinery" style="max-width:900px"><div class="hd"><h2>Machinery by district</h2><span class="m">As reported</span></div><div class="mch" id="mc"></div></section>
+<section class="blk" id="power"><h2>Power supply</h2><div class="rg" id="pl"></div></section>
+</div></main>
+<script>
+let d = PARAMS.get('d') || '', first = true;
+function list() {
+  const none = '<p class="m">Nothing reported here.</p>';
+  $('resp').innerHTML = D.response.filter(r => !d || r[0] === d).map(r => `<article class="card"><h3>${districtLink(r[0])}</h3><ul>${r[1].map(x => `<li>${E(x)}</li>`).join('')}</ul></article>`).join('') || none;
+  const mx = Math.max(1, ...machinery().map(m => +m.total || 0));
+  $('mc').innerHTML = machinery().filter(m => !d || m.district === d).map(m => `<details${d ? ' open' : ''}><summary><span>${m.district === HW ? 'Highways' : E(m.district)}</span><i style="width:${(100 * (+m.total || 0)) / mx}%"></i><b>${+m.total || 0}</b></summary><ul><li>${E(m.basis)}</li>${(m.sites || []).map(s => `<li><b>${E(s.place)}: ${+s.n || 0}</b>. <span>${E(s.kind)}</span></li>`).join('')}<li class="m">${E(m.asof)} ${old(m.asof)}</li></ul></details>`).join('') || none;
+  $('pl').innerHTML = power().filter(p => !d || p.district === d).sort((a, b) => ORDER.indexOf(rs(a)) - ORDER.indexOf(rs(b))).map(powerCard).join('') || '<p class="m">No power site reported here.</p>';
+  if (location.hash && first) document.querySelector(location.hash)?.scrollIntoView();
+  first = false;
+}
+start(() => { fillDistricts($('dist'), d); d = $('dist').value; list(); }, { photos: true });
+$('dist').onchange = e => { d = e.target.value; keep({ d }); list(); };
+</script>
+</body></html>
