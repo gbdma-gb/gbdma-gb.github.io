@@ -87,7 +87,9 @@
    "over": [
     "Gilgit",
     "Ghizer"
-   ]
+   ],
+   "chg": "upd",
+   "was": "partial"
   },
   {
    "district": "Major highways",
@@ -210,7 +212,9 @@
    "asof": "31 Dec, 10:34 PM",
    "lat": 36.37,
    "lon": 73.33,
-   "line": "yasin"
+   "line": "yasin",
+   "chg": "upd",
+   "was": "partial"
   },
   {
    "district": "Ghizer",
@@ -266,7 +270,9 @@
    "asof": "31 Dec, 10:34 PM",
    "lat": 36.5,
    "lon": 73.87,
-   "line": "ishkoman"
+   "line": "ishkoman",
+   "chg": "upd",
+   "was": "partial"
   },
   {
    "district": "Ghizer",
@@ -293,14 +299,16 @@
    "name": "Thoi road, Yasin",
    "status": "open",
    "detail": "Open for traffic, cleared by C&W and DDMA.",
-   "asof": "31 Dec, 10:34 PM"
+   "asof": "31 Dec, 10:34 PM",
+   "chg": "new"
   },
   {
    "district": "Ghizer",
    "name": "Bathrait road",
    "status": "open",
    "detail": "Open for traffic, cleared by DDMA and C&W.",
-   "asof": "31 Dec, 10:34 PM"
+   "asof": "31 Dec, 10:34 PM",
+   "chg": "new"
   },
   {
    "district": "Hunza",
@@ -319,7 +327,8 @@
    "asof": "1 Jan, 12:31 AM",
    "lat": 36.83,
    "lon": 74.55,
-   "line": "chapursan"
+   "line": "chapursan",
+   "chg": "upd"
   },
   {
    "district": "Hunza",
@@ -755,7 +764,8 @@
    "status": "open",
    "detail": "Open for two-way traffic. No traffic from 5:00 PM to 10:00 AM.",
    "asof": "1 Jan, 1:24 AM",
-   "line": "shigar"
+   "line": "shigar",
+   "chg": "upd"
   },
   {
    "district": "Shigar",
@@ -763,7 +773,8 @@
    "status": "open",
    "detail": "Fully open for two-way traffic. No traffic from 5:00 PM to 10:00 AM.",
    "asof": "1 Jan, 1:24 AM",
-   "line": "shigar_u"
+   "line": "shigar_u",
+   "chg": "upd"
   },
   {
    "district": "Shigar",
@@ -773,7 +784,8 @@
    "asof": "1 Jan, 1:24 AM",
    "lat": 35.6819,
    "lon": 75.8179,
-   "line": "askole"
+   "line": "askole",
+   "chg": "upd"
   },
   {
    "district": "Shigar",
@@ -839,7 +851,8 @@
    "status": "working",
    "detail": "GBDMA tractor blade and C&W tractor trolley clearing the road from Surmo towards Mashabrum. Soil is being spread to reduce slipperiness. Machinery reached Dumsum on 31 December.",
    "asof": "1 Jan, 12:11 AM",
-   "line": "mash2"
+   "line": "mash2",
+   "chg": "upd"
   },
   {
    "district": "Kharmang",
@@ -847,7 +860,8 @@
    "status": "open",
    "detail": "Both avalanches, at Bong Bong Pari and Kharmang Khas, cleared by GBDMA machinery. Road restored for traffic.",
    "asof": "1 Jan, 12:20 AM",
-   "line": "khm1"
+   "line": "khm1",
+   "chg": "upd"
   },
   {
    "district": "Kharmang",
@@ -1629,7 +1643,8 @@
      "kind": "FWO clearance machinery",
      "road": "Jaglot–Skardu Road, Dambudas to Skardu"
     }
-   ]
+   ],
+   "chg": "upd"
   }
  ],
  "power": [
