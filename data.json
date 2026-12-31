@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:39:00+05:00",
+ "updated": "2026-12-31T20:43:00+05:00",
  "headline": "KKH is open. Jaglot–Skardu Road is open up to Roundu and blocked at Basho. Astore Valley Road is open up to Harcho.",
  "kpis": [
   [
@@ -1763,6 +1763,5 @@
    "detail": "Friday 1 January, 10:30 AM.",
    "asof": "31 Dec"
   }
- ],
- "chg_weather": true
+ ]
 }
