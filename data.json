@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:28:00+05:00",
+ "updated": "2026-12-31T21:43:00+05:00",
  "headline": "KKH is open. Jaglot–Skardu Road is open up to Roundu and blocked at Basho. Astore Valley Road is open up to Harcho. Gilgit–Shandur Road is open only for vehicles with snow chains.",
  "kpis": [
   [
@@ -809,8 +809,7 @@
    "status": "working",
    "detail": "GBDMA tractor blade working with C&W teams since 30 December. Machinery reached Dumsum on 31 December.",
    "asof": "31 Dec, 9:21 PM",
-   "line": "mash2",
-   "chg": "upd"
+   "line": "mash2"
   },
   {
    "district": "Kharmang",
@@ -1272,6 +1271,7 @@
    "Kharmang",
    [
     "Avalanche removed and the main Kargil road reopened for traffic on 31 December.",
+    "GBDMA tractor bucket working at Ahmedabad on the main Kargil road for the last 4 days.",
     "150 personnel deployed with machinery for snow clearance.",
     "Additional medicines sent by special ambulance to upper areas.",
     "Advisory for 2 to 4 January: avoid night travel, snow-bound areas and high pastures.",
