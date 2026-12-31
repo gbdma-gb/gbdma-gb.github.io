@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T17:31:00+05:00",
- "headline": "KKH is open. Jaglot–Skardu Road is open up to Roundu and blocked at Basho.",
+ "updated": "2026-12-31T18:22:00+05:00",
+ "headline": "KKH is open. Jaglot–Skardu Road is open up to Roundu and blocked at Basho. Astore Valley Road is open up to Harcho.",
  "kpis": [
   [
    "3",
@@ -71,8 +71,7 @@
    "eta": "24 to 36 hours from 30 Dec afternoon, weather permitting",
    "over": [
     "Skardu"
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Major highways",
@@ -89,13 +88,15 @@
   {
    "district": "Major highways",
    "name": "Astore Valley Road, Juglot to Astore",
-   "status": "blocked",
-   "detail": "Closed by snow at multiple points. Machinery working from both sides.",
-   "asof": "31 Dec, 7:00 AM",
+   "status": "partial",
+   "detail": "Opened up to Harcho. Work in progress beyond Harcho.",
+   "asof": "31 Dec, 6:15 PM",
    "line": "avr",
    "over": [
     "Astore"
-   ]
+   ],
+   "chg": "upd",
+   "was": "blocked"
   },
   {
    "district": "Astore",
@@ -200,8 +201,7 @@
    "detail": "Cleared by GBDMA dozer.",
    "asof": "31 Dec, 4:33 PM",
    "lat": 36.36,
-   "lon": 73.27,
-   "chg": "new"
+   "lon": 73.27
   },
   {
    "district": "Ghizer",
@@ -668,10 +668,12 @@
   {
    "district": "Kharmang",
    "name": "Beyond Kharmang Khas",
-   "status": "blocked",
-   "detail": "Avalanche clearance in progress at Ghundus Pari on the main Kargil road by GBDMA wheel excavator.",
-   "asof": "31 Dec, 2:32 PM",
-   "line": "khm2"
+   "status": "partial",
+   "detail": "Avalanche near Kharmang Khas removed and the main Kargil road reopened for traffic.",
+   "asof": "31 Dec, 6:16 PM",
+   "line": "khm2",
+   "chg": "upd",
+   "was": "blocked"
   }
  ],
  "incidents": [
@@ -686,8 +688,7 @@
    "lon": 75.358,
    "approx": true,
    "detail": "Multiple avalanches near Basho, with debris on the road.",
-   "response": "FWO clearing the snow with heavy machinery. 9 places in Roundu declared temporary shelters for stranded travellers, with stay and food under the Assistant Commissioner.",
-   "chg": "upd"
+   "response": "FWO clearing the snow with heavy machinery. 9 places in Roundu declared temporary shelters for stranded travellers, with stay and food under the Assistant Commissioner."
   },
   {
    "title": "Slide on Jaglot–Skardu Road",
@@ -706,14 +707,16 @@
    "title": "Sliding beyond Kharmang Khas",
    "district": "Kharmang",
    "type": "Landslide",
-   "status": "Responding",
+   "status": "Closed",
    "when": "31 Dec",
    "place": "Kharmang Khas",
    "lat": 34.935,
    "lon": 76.19,
    "approx": true,
    "detail": "About 400 feet of road blocked. Sliding repeated during the previous day and night.",
-   "response": "GBDMA wheel excavator clearing the avalanche at Ghundus Pari on the main Kargil road on 31 December."
+   "response": "Avalanche removed and the main Kargil road reopened for traffic on 31 December.",
+   "chg": "upd",
+   "was": "Responding"
   },
   {
    "title": "Upper areas cut off by snow",
@@ -725,8 +728,9 @@
    "lat": 35.45,
    "lon": 74.77,
    "approx": true,
-   "detail": "Astore Valley Road closed at multiple points.",
-   "response": "C&W and GBDMA machinery working from both sides. 12 mobile towers working again."
+   "detail": "Astore Valley Road opened up to Harcho.",
+   "response": "Work in progress beyond Harcho. C&W and GBDMA machinery working from both sides. 12 mobile towers working again.",
+   "chg": "upd"
   },
   {
    "title": "Resident stranded in snow, now under care",
@@ -1025,6 +1029,7 @@
   [
    "Astore",
    [
+    "Astore Valley Road opened up to Harcho on 31 December, with work in progress beyond.",
     "Wheel loader blade, fuel and maintenance parts handed over at the Astore Valley Road block site on 31 December.",
     "Fuel sent for clearance work on Astore Valley Road on 31 December. Snow chains fitted on machinery.",
     "12 mobile towers made functional again.",
@@ -1077,7 +1082,7 @@
   [
    "Kharmang",
    [
-    "GBDMA wheel excavator clearing the avalanche at Ghundus Pari on the main Kargil road on 31 December.",
+    "Avalanche removed and the main Kargil road reopened for traffic on 31 December.",
     "150 personnel deployed with machinery for snow clearance.",
     "Additional medicines sent by special ambulance to upper areas.",
     "Advisory for 2 to 4 January: avoid night travel, snow-bound areas and high pastures.",
@@ -1447,8 +1452,7 @@
    "detail": "1 MW generator set on the way to Sumayar. Convoy at Murtazabad at 3:42 PM, with a GBDMA tractor blade clearing the way.",
    "asof": "31 Dec, 3:42 PM",
    "lat": 36.305,
-   "lon": 74.655,
-   "chg": "upd"
+   "lon": 74.655
   },
   {
    "district": "Skardu",
@@ -1603,6 +1607,5 @@
     ]
    }
   ]
- },
- "chg_weather": true
+ }
 }
