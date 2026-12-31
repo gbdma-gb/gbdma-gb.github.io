@@ -1,5 +1,22 @@
 [
  {
+  "src": "yasin_31",
+  "cap": "GBDMA dozer clearing Nazbar road, Yasin, Ghizer",
+  "date": "31 Dec",
+  "for": [
+   "Nazbar",
+   "Yasin"
+  ]
+ },
+ {
+  "src": "nagar_31",
+  "cap": "GBDMA tractor blade clearing the way for the generator convoy, Nagar",
+  "date": "31 Dec",
+  "for": [
+   "Sumayar"
+  ]
+ },
+ {
   "src": "khm_31",
   "cap": "GBDMA excavator clearing the avalanche, Ghundus Pari, Kharmang",
   "date": "31 Dec",

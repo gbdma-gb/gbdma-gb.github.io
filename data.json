@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:44:00+05:00",
+ "updated": "2026-12-31T17:31:00+05:00",
  "headline": "KKH is open. Jaglot–Skardu Road is open up to Roundu and blocked at Basho.",
  "kpis": [
   [
@@ -65,8 +65,8 @@
    "district": "Major highways",
    "name": "Jaglot–Skardu Road, Dambudas to Skardu",
    "status": "blocked",
-   "detail": "Blocked at Basho by a heavy snow avalanche. FWO clearing the snow with heavy machinery.",
-   "asof": "31 Dec, 2:10 PM",
+   "detail": "Blocked near Basho by multiple avalanches. FWO teams working to reopen it as early as possible. Snow chains are a must because of black ice.",
+   "asof": "31 Dec, 3:37 PM",
    "line": "jsr",
    "eta": "24 to 36 hours from 30 Dec afternoon, weather permitting",
    "over": [
@@ -191,6 +191,15 @@
    "lat": 36.62,
    "lon": 73.42,
    "line": "darkut"
+  },
+  {
+   "district": "Ghizer",
+   "name": "Nazbar road, Yasin",
+   "status": "open",
+   "detail": "Cleared by GBDMA dozer.",
+   "asof": "31 Dec, 4:33 PM",
+   "lat": 36.36,
+   "lon": 73.27
   },
   {
    "district": "Ghizer",
@@ -674,7 +683,7 @@
    "lat": 35.469,
    "lon": 75.358,
    "approx": true,
-   "detail": "Snow avalanche with debris on about 1.5 km of road.",
+   "detail": "Multiple avalanches near Basho, with debris on the road.",
    "response": "FWO clearing the snow with heavy machinery. 9 places in Roundu declared temporary shelters for stranded travellers, with stay and food under the Assistant Commissioner."
   },
   {
@@ -935,7 +944,7 @@
  "snow_note": "Depth reported up to 27 December. Bars show the upper figure of each range. On 31 December, Hunza reported 1 to 2 inches of new snow at Aliabad and 4 to 5 inches at Gulmit and upper areas.",
  "weather": {
   "issued": "PMD, 31 December, 1:45 PM",
-  "text": "Very cold and partly cloudy on Friday. Rain and snow are expected at intervals from Saturday night, 2 January, to Monday afternoon, 4 January, in Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar. Slippery roads, road closures and landslides are possible.",
+  "text": "Very cold and partly cloudy on Friday. Rain and snow are expected at intervals from Saturday night, 2 January, to Monday afternoon, 4 January, in Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar. Slippery roads, road closures and landslides are possible. Advisories for the same dates issued for Ghanche, Kharmang and Ghizer.",
   "days": [
    "Fri 1",
    "Sat 2",
@@ -1013,6 +1022,7 @@
   [
    "Astore",
    [
+    "Wheel loader blade, fuel and maintenance parts handed over at the Astore Valley Road block site on 31 December.",
     "Fuel sent for clearance work on Astore Valley Road on 31 December. Snow chains fitted on machinery.",
     "12 mobile towers made functional again.",
     "Magistrates in the field to monitor clearance."
@@ -1032,12 +1042,14 @@
     "Clearance started from Ghuwari onwards on Siachen Road with GBDMA dozer.",
     "Clearance in progress from Haldi to Thagas on Mashabrum Road.",
     "Foreign tourist safely rescued from Hushe Valley by Rescue 1122, Police and the district administration.",
+    "Advisory for 2 to 4 January: avoid night travel, snow-bound areas and high pastures.",
     "Light snowfall started at Khaplu on 31 December."
    ]
   ],
   [
    "Ghizer",
    [
+    "GBDMA dozer cleared Nazbar road, Tehsil Yasin, on 31 December.",
     "3 tractor blades and 2 dozers deployed in Yasin.",
     "Minister for Education and DC Ghizer inspected the work in Yasin."
    ]
@@ -1065,12 +1077,14 @@
     "GBDMA wheel excavator clearing the avalanche at Ghundus Pari on the main Kargil road on 31 December.",
     "150 personnel deployed with machinery for snow clearance.",
     "Additional medicines sent by special ambulance to upper areas.",
+    "Advisory for 2 to 4 January: avoid night travel, snow-bound areas and high pastures.",
     "Electricity and mobile service restored in Kharmang Khas."
    ]
   ],
   [
    "Nagar",
    [
+    "1 MW generator set moving to Sumayar on 31 December, with GBDMA crane, flat body and tractor blade.",
     "All roads kept open by C&W and GBDMA teams.",
     "6 machines and about 150 road workers available."
    ]
@@ -1094,10 +1108,12 @@
  ],
  "advice": [
   "Avoid travel on Jaglot–Skardu Road until it is fully restored.",
+  "Snow chains are a must on Jaglot–Skardu Road even after it opens, because of black ice.",
   "Heavy vehicles should not travel to Hunza until the restriction is lifted.",
   "Do not travel at night or early in the morning.",
   "Do not stop near slide areas or try to cross debris.",
-  "Carry snow chains, warm clothes, food and water."
+  "Carry snow chains, warm clothes, food and water.",
+  "From 2 to 4 January, keep away from snow-bound areas, nallahs and high pastures."
  ],
  "contacts": [
   [
@@ -1425,8 +1441,8 @@
    "district": "Nagar",
    "name": "Sumayar",
    "status": "working",
-   "detail": "Generator set for District Nagar being moved to Sumayar.",
-   "asof": "30 Dec",
+   "detail": "1 MW generator set on the way to Sumayar. Convoy at Murtazabad at 3:42 PM, with a GBDMA tractor blade clearing the way.",
+   "asof": "31 Dec, 3:42 PM",
    "lat": 36.305,
    "lon": 74.655
   },
