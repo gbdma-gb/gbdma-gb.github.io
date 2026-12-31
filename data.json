@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:08:00+05:00",
+ "updated": "2026-12-31T22:45:00+05:00",
  "headline": "KKH is open. Jaglot–Skardu Road is open up to Roundu and blocked at Basho. Astore Valley Road is open up to Harcho. Gilgit–Shandur Road is open only for vehicles with snow chains.",
  "kpis": [
   [
@@ -80,14 +80,16 @@
   {
    "district": "Major highways",
    "name": "Gilgit–Shandur Road, Gilgit to Phander",
-   "status": "partial",
-   "detail": "Partly open, only for vehicles with snow chains. Slippery, with a risk of skidding for heavy vehicles. Machinery removing snow and spreading sand on icy stretches.",
-   "asof": "31 Dec, 9:05 PM",
+   "status": "open",
+   "detail": "Open up to Teru. Slippery at some places because of ice, and RADC is spreading sand. Drive with great care and use snow chains.",
+   "asof": "31 Dec, 10:34 PM",
    "line": "gsr",
    "over": [
     "Gilgit",
     "Ghizer"
-   ]
+   ],
+   "chg": "upd",
+   "was": "partial"
   },
   {
    "district": "Major highways",
@@ -205,12 +207,14 @@
   {
    "district": "Ghizer",
    "name": "Yasin main and link roads",
-   "status": "partial",
-   "detail": "Clearance of the main road and link roads continuing. About 57 km cleared in Yasin Valley. Roads may be slippery.",
-   "asof": "31 Dec, 9:05 PM",
+   "status": "open",
+   "detail": "Main road open up to Darkut, cleared by DDMA and C&W. Roads may be slippery.",
+   "asof": "31 Dec, 10:34 PM",
    "lat": 36.37,
    "lon": 73.33,
-   "line": "yasin"
+   "line": "yasin",
+   "chg": "upd",
+   "was": "partial"
   },
   {
    "district": "Ghizer",
@@ -261,12 +265,14 @@
   {
    "district": "Ghizer",
    "name": "Ishkoman road",
-   "status": "partial",
-   "detail": "Cleared up to Bilhanz Pari.",
-   "asof": "29 Dec",
+   "status": "open",
+   "detail": "Open from Chatorkhand to Ishkoman, cleared by DDMA and C&W.",
+   "asof": "31 Dec, 10:34 PM",
    "lat": 36.5,
    "lon": 73.87,
-   "line": "ishkoman"
+   "line": "ishkoman",
+   "chg": "upd",
+   "was": "partial"
   },
   {
    "district": "Ghizer",
@@ -287,6 +293,22 @@
    "lat": 36.19,
    "lon": 73.33,
    "line": "rowshan"
+  },
+  {
+   "district": "Ghizer",
+   "name": "Thoi road, Yasin",
+   "status": "open",
+   "detail": "Open for traffic, cleared by C&W and DDMA.",
+   "asof": "31 Dec, 10:34 PM",
+   "chg": "new"
+  },
+  {
+   "district": "Ghizer",
+   "name": "Bathrait road",
+   "status": "open",
+   "detail": "Open for traffic, cleared by DDMA and C&W.",
+   "asof": "31 Dec, 10:34 PM",
+   "chg": "new"
   },
   {
    "district": "Hunza",
@@ -1240,9 +1262,9 @@
   [
    "Ghizer",
    [
+    "Gilgit–Shandur Road is open up to Teru, and RADC is spreading sand on icy places.",
     "About 57 km cleared in Yasin Valley on 31 December: Sandi and Barkulti 20 km, Korkulti 22 km and Nazbar 15 km.",
     "4 of 6 Phander link roads cleared.",
-    "Machinery removing snow and spreading sand on icy stretches of the main road.",
     "3 tractor blades and 2 dozers deployed in Yasin.",
     "Minister for Education and DC Ghizer inspected the work in Yasin.",
     "Drive slowly, use snow chains and avoid unnecessary travel at night."
