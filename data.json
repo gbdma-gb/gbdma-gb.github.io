@@ -369,6 +369,10 @@
    "lat": 35.5,
    "lon": 74.08,
    "line": "khinner",
+   "km": [
+    13,
+    24
+   ],
    "chg": "upd"
   },
   {
@@ -381,6 +385,10 @@
    "lat": 35.3624,
    "lon": 74.0111,
    "line": "botogah",
+   "km": [
+    6,
+    25
+   ],
    "chg": "upd"
   },
   {
@@ -393,6 +401,10 @@
    "lat": 35.32,
    "lon": 74.04,
    "line": "thak",
+   "km": [
+    12,
+    20
+   ],
    "chg": "upd"
   },
   {
@@ -405,6 +417,10 @@
    "lat": 35.45,
    "lon": 73.84,
    "line": "thore",
+   "km": [
+    16,
+    28
+   ],
    "chg": "upd"
   },
   {
@@ -416,6 +432,10 @@
    "eta": "3 days from 31 Dec",
    "lat": 35.51,
    "lon": 73.93,
+   "km": [
+    13,
+    35
+   ],
    "chg": "upd"
   },
   {
@@ -439,6 +459,10 @@
    "lat": 35.662,
    "lon": 73.618,
    "line": "darel",
+   "km": [
+    28,
+    48
+   ],
    "chg": "upd"
   },
   {
@@ -451,6 +475,10 @@
    "lat": 35.638,
    "lon": 73.454,
    "line": "tangir",
+   "km": [
+    22,
+    40
+   ],
    "chg": "upd"
   },
   {
@@ -462,6 +490,10 @@
    "eta": "3 days from 31 Dec",
    "lat": 35.6,
    "lon": 73.75,
+   "km": [
+    5,
+    25
+   ],
    "chg": "upd"
   },
   {
@@ -473,6 +505,10 @@
    "eta": "4 days from 31 Dec",
    "lat": 35.72,
    "lon": 73.76,
+   "km": [
+    9,
+    15
+   ],
    "chg": "upd"
   },
   {
@@ -484,6 +520,10 @@
    "eta": "1 day from 31 Dec",
    "lat": 35.55,
    "lon": 74.42,
+   "km": [
+    8,
+    18
+   ],
    "chg": "upd"
   },
   {
@@ -496,6 +536,10 @@
    "lat": 35.36,
    "lon": 74.33,
    "line": "bunar",
+   "km": [
+    6,
+    18
+   ],
    "chg": "upd",
    "was": "partial"
   },
@@ -519,6 +563,10 @@
    "asof": "31 Dec, 6:00 PM",
    "lat": 35.378,
    "lon": 74.2264,
+   "km": [
+    6,
+    7
+   ],
    "chg": "new"
   },
   {
@@ -529,6 +577,10 @@
    "asof": "31 Dec, 6:00 PM",
    "lat": 35.4445,
    "lon": 73.9256,
+   "km": [
+    0,
+    4
+   ],
    "chg": "new"
   },
   {
@@ -539,6 +591,10 @@
    "asof": "31 Dec, 6:00 PM",
    "lat": 35.4409,
    "lon": 74.0191,
+   "km": [
+    0,
+    8
+   ],
    "chg": "new"
   },
   {
@@ -1646,5 +1702,53 @@
     ]
    }
   ]
- }
+ },
+ "warning": {
+  "title": "Rain and snow expected, 2 to 4 January",
+  "text": "From the night of Saturday 2 January to the afternoon of Monday 4 January, at intervals.",
+  "areas": "Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar",
+  "risk": "Slippery roads, road closures and landslides are possible.",
+  "advice": "Avoid unnecessary travel on these days, and keep away from nallahs, slide areas and high pastures.",
+  "source": "PMD, 31 December, 1:45 PM",
+  "start": "2027-01-02T18:00:00+05:00",
+  "end": "2027-01-04T17:00:00+05:00"
+ },
+ "shelters": [
+  {
+   "district": "Skardu",
+   "place": "Roundu, Dambudas and nearby",
+   "lat": 35.599,
+   "lon": 75.2235,
+   "kind": "Temporary shelters",
+   "detail": "9 places for stranded travellers, with stay, food and other essentials under the Assistant Commissioner Roundu.",
+   "names": [
+    "Dar-ul-Jabir Public School",
+    "Imambargah Dambudas",
+    "KCBL Guest House",
+    "Thowar Police Station",
+    "Tehsildar House",
+    "SDPO House"
+   ],
+   "more": "3 more places are arranged by the administration.",
+   "asof": "31 Dec"
+  },
+  {
+   "district": "Shigar",
+   "place": "Shigar",
+   "lat": 35.4226,
+   "lon": 75.7371,
+   "kind": "Shelter",
+   "detail": "Shelter for 20 people.",
+   "asof": "31 Dec"
+  },
+  {
+   "district": "Shigar",
+   "place": "Wazirpur",
+   "lat": 35.4587,
+   "lon": 75.6735,
+   "kind": "Free medical camp",
+   "detail": "Friday 1 January, 10:30 AM.",
+   "asof": "31 Dec"
+  }
+ ]
 }
