@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:12:00+05:00",
+ "updated": "2027-01-01T15:43:00+05:00",
  "headline": "KKH is blocked by landslides at Tatta Pani and at Chikas in Hunza. Avoid travel from Gilgit to Chilas and from Gilgit to Hunza. Jaglot–Skardu Road is blocked at Basho, avoid travel to Skardu. Astore Valley Road is closed at Khachik, open up to Harcho. Gilgit–Shandur Road is open up to Teru.",
  "kpis": [
   [
@@ -44,9 +44,7 @@
     "Chilas to Tangir",
     "Gilgit to Astore",
     "Gilgit to Skardu"
-   ],
-   "chg": "upd",
-   "was": "open"
+   ]
   },
   {
    "district": "Major highways",
@@ -67,9 +65,7 @@
    "free": [
     "Gilgit to Naltar"
    ],
-   "eta": "2 to 3 hours from 12:00 noon, 1 Jan",
-   "chg": "upd",
-   "was": "open"
+   "chg": "upd"
   },
   {
    "district": "Major highways",
@@ -889,8 +885,8 @@
    "lon": 74.5465,
    "approx": true,
    "detail": "KKH blocked by a landslide near PC Legacy Hotel.",
-   "response": "FWO machinery is clearing the slide, with blasting work. AC Aliabad and AD DDMA are at the site with FWO. Clearance is expected to take 2 to 3 hours from 12:00 noon.",
-   "chg": "new"
+   "response": "FWO machinery is clearing the slide, with blasting work. AC Aliabad and AD DDMA are at the site with FWO.",
+   "chg": "upd"
   },
   {
    "title": "Landslide on KKH at Tatta Pani",
@@ -903,8 +899,7 @@
    "lon": 74.5548,
    "approx": true,
    "detail": "KKH blocked by a landslide.",
-   "response": "FWO informed for early restoration.",
-   "chg": "new"
+   "response": "FWO informed for early restoration."
   },
   {
    "title": "Avalanche on Jaglot–Skardu Road",
@@ -1217,12 +1212,12 @@
     "cloud",
     "snow",
     "snow",
-    "cloud"
+    "snow"
    ],
    [
     "Skardu",
     -11,
-    "snow",
+    "cloud",
     "snow",
     "snow",
     "snow"
@@ -1265,7 +1260,7 @@
     "cloud",
     "snow",
     "snow",
-    "cloud"
+    "snow"
    ],
    [
     "Babusar",
@@ -1341,7 +1336,7 @@
    "Hunza",
    [
     "KKH blocked by a landslide at Chikas, near PC Legacy Hotel. FWO machinery is clearing the slide, with blasting work.",
-    "AC Aliabad and AD DDMA are at the site with FWO. Clearance is expected to take 2 to 3 hours from 12:00 noon.",
+    "AC Aliabad and AD DDMA are at the site with FWO.",
     "DC Hunza and AD GBDMA visited Sost and Chapursan on 31 December and checked FWO snow clearance from Gulmit to Sost.",
     "In Chapursan they visited Shehrsabz and Shitmerg villages and met the elders, Local Council and Disaster Committee.",
     "15 prefabricated shelters completed in Chapursan and families shifted.",
@@ -1996,6 +1991,5 @@
    "date": "31 Dec",
    "url": "https://www.facebook.com/reel/1154172990793195/"
   }
- ],
- "chg_weather": true
+ ]
 }
