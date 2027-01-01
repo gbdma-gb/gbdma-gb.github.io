@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T07:05:00+05:00",
- "headline": "KKH is open. Jaglot–Skardu Road is open up to Roundu and blocked at Basho. Astore Valley Road is open up to Harcho. Gilgit–Shandur Road is open up to Teru.",
+ "updated": "2027-01-01T08:21:00+05:00",
+ "headline": "KKH is open. Jaglot–Skardu Road is blocked at Basho, avoid travel to Skardu. Astore Valley Road is closed at Khachik, open up to Harcho. Gilgit–Shandur Road is open up to Teru.",
  "kpis": [
   [
    "3",
@@ -28,54 +28,57 @@
    "district": "Major highways",
    "name": "Karakoram Highway, Shatial to Gilgit",
    "status": "open",
-   "detail": "Open for all types of traffic.",
-   "asof": "31 Dec, 7:16 PM",
+   "detail": "Open for all types of traffic. Hazara Motorway is also open.",
+   "asof": "1 Jan, 8:00 AM",
    "line": "kkh_l",
    "over": [
     "Diamer",
     "Gilgit"
-   ]
+   ],
+   "chg": "upd"
   },
   {
    "district": "Major highways",
    "name": "Karakoram Highway, Gilgit to Khunjerab",
    "status": "open",
-   "detail": "Open from Khunjerab Top to Nasirabad, but slippery. FWO snow cutters working. Heavy vehicles are stopped in Hunza. Use snow chains.",
-   "asof": "31 Dec, 7:16 PM",
+   "detail": "Open, with snow and ice at various places in Hunza. Snow chains are needed at most places. Heavy vehicles are stopped in Hunza.",
+   "asof": "1 Jan, 8:00 AM",
    "line": "kkh_u",
    "over": [
     "Gilgit",
     "Nagar",
     "Hunza"
-   ]
+   ],
+   "chg": "upd"
   },
   {
    "district": "Major highways",
    "name": "Jaglot–Skardu Road, Juglot to Dambudas",
    "status": "open",
-   "detail": "Open up to Astak. One-way traffic from Astak to Dambudas. Avalanches may fall at several places, so avoid travel until the road is fully restored.",
-   "asof": "31 Dec, 7:16 PM",
+   "detail": "Open from Alam Bridge to Astak. One-way traffic from Astak to Dambudas. Avoid travel to Skardu at present.",
+   "asof": "1 Jan, 8:00 AM",
    "line": "jsr_open",
    "over": [
     "Gilgit",
     "Skardu"
-   ]
+   ],
+   "chg": "upd"
   },
   {
    "district": "Major highways",
    "name": "Jaglot–Skardu Road, Dambudas to Skardu",
    "status": "blocked",
-   "detail": "Blocked at Basho, with several machines clearing it. Dambudas to Basho is one-way and only with tyre chains. Basho to Kachura is icy and slippery.",
-   "asof": "31 Dec, 7:16 PM",
+   "detail": "Blocked at Basho, with machinery working. Dambudas to near Basho is one-way, very slippery and only with snow chains. Kachura is still to be cleared, with heavy ice.",
+   "asof": "1 Jan, 8:00 AM",
    "line": "jsr",
-   "eta": "24 to 36 hours from 30 Dec afternoon, weather permitting",
    "over": [
     "Skardu"
    ],
    "block": [
     75.358,
     35.469
-   ]
+   ],
+   "chg": "upd"
   },
   {
    "district": "Major highways",
@@ -92,9 +95,9 @@
   {
    "district": "Major highways",
    "name": "Astore Valley Road, Juglot to Astore",
-   "status": "partial",
-   "detail": "Opened up to Harcho. Work continuing at night in upper Harcho with 4 dozers and 3 excavators. 2 tractors and 1 dozer expected by 1 January. On the Astore side, work is continuing at Khachik avalanche, just before Khachik Hotel.",
-   "asof": "31 Dec, 7:38 PM",
+   "status": "blocked",
+   "detail": "Closed at Khachik because of snow. Open from Thalichi to Harcho. 4 dozers and 3 excavators deployed beyond Harcho.",
+   "asof": "1 Jan, 8:00 AM",
    "line": "avr",
    "over": [
     "Astore"
@@ -106,7 +109,9 @@
    "block_end": [
     74.853,
     35.372
-   ]
+   ],
+   "chg": "upd",
+   "was": "partial"
   },
   {
    "district": "Astore",
@@ -905,13 +910,14 @@
    "district": "Astore",
    "type": "Road closure",
    "status": "Responding",
-   "when": "31 Dec",
+   "when": "1 Jan",
    "place": "Astore Valley Road",
    "lat": 35.45,
    "lon": 74.77,
    "approx": true,
-   "detail": "Astore Valley Road opened up to Harcho.",
-   "response": "Work continuing at night beyond Harcho, with 4 dozers and 3 excavators. 12 mobile towers working again."
+   "detail": "Astore Valley Road is closed at Khachik because of snow. It is open up to Harcho.",
+   "response": "Work continuing at night beyond Harcho, with 4 dozers and 3 excavators. 12 mobile towers working again.",
+   "chg": "upd"
   },
   {
    "title": "Resident stranded in snow, now under care",
@@ -1158,7 +1164,7 @@
  "snow_note": "Depth reported up to 27 December. Bars show the upper figure of each range. On 31 December, Hunza reported 1 to 2 inches of new snow at Aliabad and 4 to 5 inches at Gulmit and upper areas.",
  "weather": {
   "issued": "PMD, 31 December, 5:30 PM",
-  "text": "Very cold and partly cloudy on Friday, 1 January. Rain and snow are expected at intervals from Saturday night, 2 January, to Monday afternoon, 4 January, in Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar. Slippery roads, road closures and landslides are possible. Advisories for the same dates issued for Ghanche, Kharmang, Ghizer and Diamer.",
+  "text": "Road weather at 8:00 AM, 1 January: clear on KKH up to Gilgit, partly cloudy on Jaglot–Skardu Road, sunny with fog at Dambudas. Cloudy with fog at Skardu, partly cloudy with fog in Astore and Hunza, and fog at Babusar. Very cold and partly cloudy on Friday, 1 January. Rain and snow are expected at intervals from Saturday night, 2 January, to Monday afternoon, 4 January, in Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar. Slippery roads, road closures and landslides are possible. Advisories for the same dates issued for Ghanche, Kharmang, Ghizer and Diamer.",
   "days": [
    "Fri 1",
    "Sat 2",
@@ -1236,7 +1242,7 @@
   [
    "Astore",
    [
-    "Astore Valley Road opened up to Harcho, with work continuing at night in upper Harcho.",
+    "Astore Valley Road is open from Thalichi to Harcho and blocked at Khachik because of snow.",
     "4 dozers and 3 excavators on the Gilgit side. 2 tractors and 1 dozer expected by 1 January.",
     "On the Astore side, work is continuing at Khachik avalanche, just before Khachik Hotel.",
     "Tractors and GBDMA excavator clearing Astore HQ area and mohalla roads.",
@@ -1349,7 +1355,8 @@
   ]
  ],
  "advice": [
-  "Avoid travel on Jaglot–Skardu Road until it is fully restored.",
+  "Avoid travel to Skardu at present. Jaglot–Skardu Road is blocked at Basho.",
+  "Do not start for Astore now. Astore Valley Road is closed at Khachik.",
   "Do not travel in Shigar between 5:00 PM and 10:00 AM. All traffic is banned in these hours.",
   "Snow chains are a must on Jaglot–Skardu Road even after it opens, because of black ice.",
   "Use snow chains on Gilgit–Shandur Road. Only vehicles with chains can pass.",
