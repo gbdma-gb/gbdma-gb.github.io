@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:20:00+05:00",
+ "updated": "2027-01-01T17:27:00+05:00",
  "headline": "KKH is blocked by landslides at Tatta Pani and at Chikas in Hunza. Avoid travel from Gilgit to Chilas and from Gilgit to Hunza. Jaglot–Skardu Road is blocked at Basho, avoid travel to Skardu. Astore Valley Road is closed at Khachik, open up to Harcho. Gilgit–Shandur Road is open up to Teru.",
  "kpis": [
   [
@@ -83,8 +83,8 @@
    "district": "Major highways",
    "name": "Jaglot–Skardu Road, Dambudas to Skardu",
    "status": "blocked",
-   "detail": "Blocked at Basho. 3 wheel loaders, 2 of C&W and 1 of GBDMA, are helping FWO to clear the road. Dambudas to near Basho is one-way, very slippery and only with snow chains. Kachura is still to be cleared, with heavy ice.",
-   "asof": "1 Jan, 5:19 PM",
+   "detail": "Blocked at Basho. Work is in progress, with the aim to open the road by early morning on 2 January. 3 wheel loaders, 2 of C&W and 1 of GBDMA, are helping FWO to clear the road. Dambudas to near Basho is one-way, very slippery and only with snow chains. Kachura is still to be cleared, with heavy ice.",
+   "asof": "1 Jan, 5:27 PM",
    "line": "jsr",
    "over": [
     "Skardu"
@@ -929,7 +929,7 @@
    "lon": 75.358,
    "approx": true,
    "detail": "Multiple avalanches near Basho, with debris on the road.",
-   "response": "FWO clearing the snow with heavy machinery. 3 wheel loaders, 2 of C&W and 1 of GBDMA, are helping FWO to clear the road. 9 places in Roundu declared temporary shelters for stranded travellers, with stay and food under the Assistant Commissioner.",
+   "response": "Work is in progress, with the aim to open the road by early morning on 2 January. FWO clearing the snow with heavy machinery. 3 wheel loaders, 2 of C&W and 1 of GBDMA, are helping FWO to clear the road. 9 places in Roundu declared temporary shelters for stranded travellers, with stay and food under the Assistant Commissioner.",
    "chg": "upd"
   },
   {
@@ -1403,7 +1403,7 @@
    "Skardu",
    [
     "Skardu Airport runway is fully cleared of snow. Flights cannot operate yet because of ice on the runway.",
-    "3 wheel loaders, 2 of C&W and 1 of GBDMA, are helping FWO on Jaglot–Skardu Road.",
+    "3 wheel loaders, 2 of C&W and 1 of GBDMA, are helping FWO on Jaglot–Skardu Road. Work is in progress, with the aim to open the road by early morning on 2 January.",
     "23 machines deployed in the district on 1 January: 5 GBDMA, 8 C&W, 7 private or hired and 3 of other departments. 1 C&W tractor blade is under repair.",
     "GBDMA machinery removed snow at 30 places on 31 December. These include the roads from Skardu to Mehdiabad, Thorgu Bridge and Humayun Bridge, Sadpara road, RHQ Hospital and Satellite Town.",
     "9 places in Roundu declared temporary shelters for stranded travellers, with stay and food under the Assistant Commissioner.",
