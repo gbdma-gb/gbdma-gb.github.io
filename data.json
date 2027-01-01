@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:43:00+05:00",
+ "updated": "2027-01-01T15:45:00+05:00",
  "headline": "KKH is blocked by landslides at Tatta Pani and at Chikas in Hunza. Avoid travel from Gilgit to Chilas and from Gilgit to Hunza. Jaglot–Skardu Road is blocked at Basho, avoid travel to Skardu. Astore Valley Road is closed at Khachik, open up to Harcho. Gilgit–Shandur Road is open up to Teru.",
  "kpis": [
   [
@@ -323,10 +323,11 @@
    "district": "Hunza",
    "name": "All district roads",
    "status": "open",
-   "detail": "No main road blocked and no village cut off. Karimabad and Altit link roads open. Heavy vehicles are stopped. Snow chains are compulsory on snowy roads.",
+   "detail": "Karimabad and Altit link roads open. Heavy vehicles are stopped. Snow chains are compulsory on snowy roads.",
    "asof": "31 Dec, 9:05 PM",
    "lat": 36.3,
-   "lon": 74.66
+   "lon": 74.66,
+   "chg": "upd"
   },
   {
    "district": "Hunza",
@@ -1361,7 +1362,7 @@
    "Nagar",
    [
     "1 MW generator set moving to Sumayar on 31 December, with GBDMA crane, flat body and tractor blade.",
-    "KKH and most link roads open. Hisper, Hoper and upper Nagar Khas roads only for 4x4 vehicles.",
+    "Most link roads open. Hisper, Hoper and upper Nagar Khas roads only for 4x4 vehicles.",
     "6 machines and about 150 road workers available."
    ]
   ],
