@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:21:00+05:00",
+ "updated": "2027-01-01T10:25:00+05:00",
  "headline": "KKH is open. Jaglot–Skardu Road is blocked at Basho, avoid travel to Skardu. Astore Valley Road is closed at Khachik, open up to Harcho. Gilgit–Shandur Road is open up to Teru.",
  "kpis": [
   [
@@ -463,8 +463,7 @@
    "km": [
     6,
     25
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -562,8 +561,7 @@
    "km": [
     5,
     25
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -606,9 +604,7 @@
    "km": [
     6,
     18
-   ],
-   "chg": "upd",
-   "was": "blocked"
+   ]
   },
   {
    "district": "Diamer",
@@ -1263,7 +1259,8 @@
     "Water supply complaint resolved.",
     "Internet and mobile network disturbed, restoration in process.",
     "Food and medical needs being assessed.",
-    "DDMA Diamer issued a rain and snow alert for 2 to 4 January. Landslides and falling stones are possible on KKH at Ghandalo, Tatta Pani and Lal Pari. Avoid unnecessary travel, and move to a safe place if you live in a danger area."
+    "DDMA Diamer issued a rain and snow alert for 2 to 4 January. Landslides and falling stones are possible on KKH at Ghandalo, Tatta Pani and Lal Pari. Avoid unnecessary travel, and move to a safe place if you live in a danger area.",
+    "Rescue 1122 responded to 19 emergencies from 19 to 27 December."
    ]
   ],
   [
@@ -1273,7 +1270,8 @@
     "Work in progress from Surmo towards Mashabrum, with soil spread on slippery parts.",
     "Foreign tourist safely rescued from Hushe Valley by Rescue 1122, Police and the district administration.",
     "Advisory for 2 to 4 January: avoid night travel, snow-bound areas and high pastures.",
-    "Light snowfall started at Khaplu on 31 December."
+    "Light snowfall started at Khaplu on 31 December.",
+    "Rescue 1122 responded to medical emergencies from snow-bound areas on 29 December."
    ]
   ],
   [
@@ -1292,7 +1290,8 @@
    [
     "Machinery being mobilized for Haramosh and Danyor B&R roads.",
     "All Juglot roads and about 16 km of Kargah road cleared.",
-    "Power restored to Hopy and Sinakar villages."
+    "Power restored to Hopy and Sinakar villages.",
+    "Rescue 1122 responded to 56 emergencies from 19 to 27 December, out of 166 in 9 districts of Gilgit-Baltistan."
    ]
   ],
   [
@@ -1350,7 +1349,8 @@
     "GBDMA machinery removed snow at 30 places on 31 December. These include the roads from Skardu to Mehdiabad, Thorgu Bridge and Humayun Bridge, Sadpara road, RHQ Hospital and Satellite Town.",
     "9 places in Roundu declared temporary shelters for stranded travellers, with stay and food under the Assistant Commissioner.",
     "Food packs distributed to stranded travellers on Jaglot–Skardu Road.",
-    "Free medical camp at Thorgu treated 65 patients on 29 December."
+    "Free medical camp at Thorgu treated 65 patients on 29 December.",
+    "Rescue 1122 responded to 38 emergencies from 19 to 27 December."
    ]
   ]
  ],
