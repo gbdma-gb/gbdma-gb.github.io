@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:27:00+05:00",
+ "updated": "2027-01-01T18:43:00+05:00",
  "headline": "KKH is blocked by landslides at Tatta Pani and at Chikas in Hunza. Avoid travel from Gilgit to Chilas and from Gilgit to Hunza. Jaglot–Skardu Road is blocked at Basho, avoid travel to Skardu. Astore Valley Road is closed at Khachik, open up to Harcho. Gilgit–Shandur Road is open up to Teru.",
  "kpis": [
   [
@@ -1215,8 +1215,8 @@
  ],
  "snow_note": "Depth reported up to 27 December. Bars show the upper figure of each range. On 31 December, Hunza reported 1 to 2 inches of new snow at Aliabad and 4 to 5 inches at Gulmit and upper areas.",
  "weather": {
-  "issued": "PMD, 1 January, 10:30 AM",
-  "text": "Sunny in Hunza at 11:53 AM, 1 January. Road weather at 8:00 AM, 1 January: clear on KKH up to Gilgit, partly cloudy on Jaglot–Skardu Road, sunny with fog at Dambudas. Cloudy with fog at Skardu, partly cloudy with fog in Astore and Hunza, and fog at Babusar. Very cold and partly cloudy on Friday, 1 January. Rain and snow are expected at intervals from Saturday night, 2 January, to Monday afternoon, 4 January, in Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar. Slippery roads, road closures and landslides are possible. Advisories for the same dates issued for Ghanche, Kharmang, Ghizer and Diamer.",
+  "issued": "PMD, 1 January, 5:30 PM",
+  "text": "Very cold and partly cloudy tonight, Friday 1 January. Very cold and cloudy with rain and snow on Saturday, 2 January. PMD warning: light to moderate rain and snow from Saturday evening, 2 January, to Sunday, 3 January, may cause slippery roads, road blockages and landslides. Rain and snow are expected at intervals up to Monday afternoon, 4 January. Advisories for the same dates issued for Ghanche, Kharmang, Ghizer and Diamer.",
   "days": [
    "Fri 1",
    "Sat 2",
@@ -1957,11 +1957,11 @@
  },
  "warning": {
   "title": "Rain and snow expected, 2 to 4 January",
-  "text": "From the night of Saturday 2 January to the afternoon of Monday 4 January, at intervals.",
+  "text": "From the evening of Saturday 2 January to the afternoon of Monday 4 January, at intervals.",
   "areas": "Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar",
   "risk": "Slippery roads, road closures and landslides are possible.",
   "advice": "Avoid unnecessary travel on these days, and keep away from nallahs, slide areas and high pastures.",
-  "source": "PMD, 31 December, 1:45 PM",
+  "source": "PMD, 31 December and 1 January",
   "start": "2027-01-02T18:00:00+05:00",
   "end": "2027-01-04T17:00:00+05:00"
  },
@@ -2020,5 +2020,6 @@
    "date": "31 Dec",
    "url": "https://www.facebook.com/reel/1154172990793195/"
   }
- ]
+ ],
+ "chg_weather": true
 }
