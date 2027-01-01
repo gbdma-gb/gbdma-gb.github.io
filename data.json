@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:58:00+05:00",
+ "updated": "2027-01-01T21:02:00+05:00",
  "headline": "KKH is blocked by landslides at Tatta Pani and at Chikas in Hunza. Avoid travel from Gilgit to Chilas and from Gilgit to Hunza. Jaglot–Skardu Road is blocked at Basho, avoid travel to Skardu. Astore Valley Road is open up to Khachik and blocked there by avalanches. Gilgit–Shandur Road is open up to Barsat.",
  "kpis": [
   [
@@ -110,15 +110,19 @@
    "district": "Major highways",
    "name": "Astore Valley Road, Juglot to Astore",
    "status": "blocked",
-   "detail": "Cleared and open up to Khachik. About 5 major avalanches have blocked 1.5 km of the road in the Khachik area. Clearance is in progress from both sides and will take considerable time. More avalanches are possible.",
+   "detail": "Cleared and open up to Khachik. About 5 major avalanches have blocked 1.5 km of the road in the Khachik area. They are 35 to 60 feet deep and 150 to 300 feet wide. Clearance is in progress from both sides and will take considerable time. More avalanches are possible.",
    "asof": "1 Jan, 8:57 PM",
    "line": "avr",
    "over": [
     "Astore"
    ],
    "block": [
-    74.853,
-    35.372
+    74.820571,
+    35.421537
+   ],
+   "block_end": [
+    74.828067,
+    35.411871
    ],
    "chg": "upd"
   },
@@ -955,11 +959,48 @@
    "status": "Responding",
    "when": "1 Jan",
    "place": "Khachik",
-   "lat": 35.372,
-   "lon": 74.853,
+   "lat": 35.4167,
+   "lon": 74.8265,
    "approx": true,
-   "detail": "About 5 major avalanches have blocked 1.5 km of the road in the Khachik area.",
+   "detail": "About 5 major avalanches have blocked 1.5 km of the road in the Khachik area. They are 35 to 60 feet deep and 150 to 300 feet wide.",
    "response": "Clearance is in progress from both sides and will take considerable time. More avalanches are possible.",
+   "sites": [
+    {
+     "n": 1,
+     "name": "Avalanche I, Khachik",
+     "detail": "Depth 60 feet, width 300 feet.",
+     "lat": 35.411871,
+     "lon": 74.828067
+    },
+    {
+     "n": 2,
+     "name": "Avalanche II, Khachik",
+     "detail": "Depth 40 feet, width 200 feet.",
+     "lat": 35.413199,
+     "lon": 74.827666
+    },
+    {
+     "n": 3,
+     "name": "Avalanche III, Khachik",
+     "detail": "Depth 35 feet, width 150 feet.",
+     "lat": 35.4184,
+     "lon": 74.8225
+    },
+    {
+     "n": 4,
+     "name": "Avalanche IV, Khachik",
+     "detail": "Depth 40 feet, width 150 feet.",
+     "lat": 35.419737,
+     "lon": 74.821773
+    },
+    {
+     "n": 5,
+     "name": "Avalanche V, Khachik",
+     "detail": "Depth 60 feet, width 250 feet.",
+     "lat": 35.421537,
+     "lon": 74.820571
+    }
+   ],
    "chg": "new"
   },
   {
@@ -1285,6 +1326,7 @@
   [
    "Astore",
    [
+    "Chief Minister Gilgit-Baltistan visited Astore. Wheat, medicines and food stock will be delivered at once, and oxygen cylinders and doctors are being sent for the hospital. Heavy machinery will be sent to open the other valley roads, and restoration of the mobile network has been discussed with SCO.",
     "Astore Valley Road cleared and open up to Khachik. About 5 major avalanches have blocked 1.5 km of the road in the Khachik area.",
     "4 dozers and 3 excavators on the Gilgit side. 2 tractors and 1 dozer expected by 1 January.",
     "Clearance is in progress from both sides and will take considerable time. More avalanches are possible.",
