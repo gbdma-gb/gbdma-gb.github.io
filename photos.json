@@ -1,5 +1,29 @@
 [
  {
+  "src": "diamer_1a",
+  "cap": "Tractor clearing snow, Niat Valley road, Diamer",
+  "date": "1 Jan",
+  "for": [
+   "Niat"
+  ]
+ },
+ {
+  "src": "diamer_1b",
+  "cap": "Wheel loader clearing snow, Darel Valley road, Diamer",
+  "date": "1 Jan",
+  "for": [
+   "Darel"
+  ]
+ },
+ {
+  "src": "diamer_1c",
+  "cap": "Wheel loader at work, Khanbari Valley road, Diamer",
+  "date": "1 Jan",
+  "for": [
+   "Khanbari"
+  ]
+ },
+ {
   "src": "shigar_31a",
   "cap": "Tractor clearing the road, Shigar",
   "date": "31 Dec",
