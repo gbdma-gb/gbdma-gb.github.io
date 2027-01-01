@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T10:44:00+05:00",
- "headline": "KKH is blocked at Tatta Pani by a landslide, avoid travel between Chilas and Gilgit. Jaglot–Skardu Road is blocked at Basho, avoid travel to Skardu. Astore Valley Road is closed at Khachik, open up to Harcho. Gilgit–Shandur Road is open up to Teru.",
+ "updated": "2027-01-01T12:12:00+05:00",
+ "headline": "KKH is blocked by landslides at Tatta Pani and at Chikas in Hunza. Avoid travel from Gilgit to Chilas and from Gilgit to Hunza. Jaglot–Skardu Road is blocked at Basho, avoid travel to Skardu. Astore Valley Road is closed at Khachik, open up to Harcho. Gilgit–Shandur Road is open up to Teru.",
  "kpis": [
   [
    "3",
@@ -51,16 +51,25 @@
   {
    "district": "Major highways",
    "name": "Karakoram Highway, Gilgit to Khunjerab",
-   "status": "open",
-   "detail": "Open, with snow and ice at various places in Hunza. Snow chains are needed at most places. Heavy vehicles are stopped in Hunza.",
-   "asof": "1 Jan, 8:00 AM",
+   "status": "blocked",
+   "detail": "Blocked by a landslide at Chikas, near PC Legacy Hotel. FWO machinery is clearing the slide, with blasting work. Heavy vehicles are stopped in Hunza, and snow chains are needed at most places.",
+   "asof": "1 Jan, 12:00 PM",
    "line": "kkh_u",
    "over": [
     "Gilgit",
     "Nagar",
     "Hunza"
    ],
-   "chg": "upd"
+   "block": [
+    74.5465,
+    36.2601
+   ],
+   "free": [
+    "Gilgit to Naltar"
+   ],
+   "eta": "2 to 3 hours from 12:00 noon, 1 Jan",
+   "chg": "upd",
+   "was": "open"
   },
   {
    "district": "Major highways",
@@ -72,8 +81,7 @@
    "over": [
     "Gilgit",
     "Skardu"
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Major highways",
@@ -88,8 +96,7 @@
    "block": [
     75.358,
     35.469
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Major highways",
@@ -120,9 +127,7 @@
    "block_end": [
     74.853,
     35.372
-   ],
-   "chg": "upd",
-   "was": "partial"
+   ]
   },
   {
    "district": "Astore",
@@ -874,6 +879,20 @@
  ],
  "incidents": [
   {
+   "title": "Landslide on KKH at Chikas",
+   "district": "Hunza",
+   "type": "Landslide",
+   "status": "Responding",
+   "when": "1 Jan",
+   "place": "Chikas",
+   "lat": 36.2601,
+   "lon": 74.5465,
+   "approx": true,
+   "detail": "KKH blocked by a landslide near PC Legacy Hotel.",
+   "response": "FWO machinery is clearing the slide, with blasting work. AC Aliabad and AD DDMA are at the site with FWO. Clearance is expected to take 2 to 3 hours from 12:00 noon.",
+   "chg": "new"
+  },
+  {
    "title": "Landslide on KKH at Tatta Pani",
    "district": "Diamer",
    "type": "Landslide",
@@ -937,8 +956,7 @@
    "lon": 74.77,
    "approx": true,
    "detail": "Astore Valley Road is closed at Khachik because of snow. It is open up to Harcho.",
-   "response": "Work continuing at night beyond Harcho, with 4 dozers and 3 excavators. 12 mobile towers working again.",
-   "chg": "upd"
+   "response": "Work continuing at night beyond Harcho, with 4 dozers and 3 excavators. 12 mobile towers working again."
   },
   {
    "title": "Resident stranded in snow, now under care",
@@ -1185,7 +1203,7 @@
  "snow_note": "Depth reported up to 27 December. Bars show the upper figure of each range. On 31 December, Hunza reported 1 to 2 inches of new snow at Aliabad and 4 to 5 inches at Gulmit and upper areas.",
  "weather": {
   "issued": "PMD, 1 January, 10:30 AM",
-  "text": "Road weather at 8:00 AM, 1 January: clear on KKH up to Gilgit, partly cloudy on Jaglot–Skardu Road, sunny with fog at Dambudas. Cloudy with fog at Skardu, partly cloudy with fog in Astore and Hunza, and fog at Babusar. Very cold and partly cloudy on Friday, 1 January. Rain and snow are expected at intervals from Saturday night, 2 January, to Monday afternoon, 4 January, in Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar. Slippery roads, road closures and landslides are possible. Advisories for the same dates issued for Ghanche, Kharmang, Ghizer and Diamer.",
+  "text": "Sunny in Hunza at 11:53 AM, 1 January. Road weather at 8:00 AM, 1 January: clear on KKH up to Gilgit, partly cloudy on Jaglot–Skardu Road, sunny with fog at Dambudas. Cloudy with fog at Skardu, partly cloudy with fog in Astore and Hunza, and fog at Babusar. Very cold and partly cloudy on Friday, 1 January. Rain and snow are expected at intervals from Saturday night, 2 January, to Monday afternoon, 4 January, in Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar. Slippery roads, road closures and landslides are possible. Advisories for the same dates issued for Ghanche, Kharmang, Ghizer and Diamer.",
   "days": [
    "Fri 1",
    "Sat 2",
@@ -1322,7 +1340,8 @@
   [
    "Hunza",
    [
-    "No main road blocked and no village cut off.",
+    "KKH blocked by a landslide at Chikas, near PC Legacy Hotel. FWO machinery is clearing the slide, with blasting work.",
+    "AC Aliabad and AD DDMA are at the site with FWO. Clearance is expected to take 2 to 3 hours from 12:00 noon.",
     "DC Hunza and AD GBDMA visited Sost and Chapursan on 31 December and checked FWO snow clearance from Gulmit to Sost.",
     "In Chapursan they visited Shehrsabz and Shitmerg villages and met the elders, Local Council and Disaster Committee.",
     "15 prefabricated shelters completed in Chapursan and families shifted.",
@@ -1381,6 +1400,7 @@
  ],
  "advice": [
   "Do not travel between Chilas and Gilgit now. KKH is blocked at Tatta Pani.",
+  "Do not start from Gilgit for Hunza now. KKH is blocked at Chikas, and blasting work is involved, so keep away from the site.",
   "Avoid travel to Skardu at present. Jaglot–Skardu Road is blocked at Basho.",
   "Do not start for Astore now. Astore Valley Road is closed at Khachik.",
   "Do not travel in Shigar between 5:00 PM and 10:00 AM. All traffic is banned in these hours.",
