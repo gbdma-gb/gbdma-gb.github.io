@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:14:00+05:00",
+ "updated": "2027-01-01T21:18:00+05:00",
  "headline": "KKH is blocked by landslides at Tatta Pani and at Chikas in Hunza. Avoid travel from Gilgit to Chilas and from Gilgit to Hunza. Jaglot–Skardu Road is blocked at Basho, avoid travel to Skardu. Astore Valley Road is open up to Khachik and blocked there by avalanches. Gilgit–Shandur Road is open up to Barsat.",
  "kpis": [
   [
@@ -1463,6 +1463,7 @@
   "Do not travel at night or early in the morning.",
   "Do not stop near slide areas or try to cross debris.",
   "Carry snow chains, warm clothes, food and water.",
+  "Check the road status on Helpline 130 before you travel.",
   "From 2 to 4 January, keep away from snow-bound areas, nallahs and high pastures."
  ],
  "contacts": [
@@ -1911,6 +1912,12 @@
     [
      "1122"
     ]
+   ],
+   [
+    "Road status before travel, NHMP helpline",
+    [
+     "130"
+    ]
    ]
   ],
   "divisions": [
@@ -1994,7 +2001,7 @@
  "warning": {
   "title": "Rain and snow expected, 2 to 4 January",
   "text": "From the evening of Saturday 2 January to the afternoon of Monday 4 January, at intervals.",
-  "areas": "Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar",
+  "areas": "Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche, Shigar and Kharmang",
   "risk": "Slippery roads, road closures and landslides are possible.",
   "advice": "Avoid unnecessary travel on these days, and keep away from nallahs, slide areas and high pastures.",
   "source": "PMD, 31 December and 1 January",
