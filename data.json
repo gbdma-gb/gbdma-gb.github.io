@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:17:00+05:00",
+ "updated": "2027-01-01T17:20:00+05:00",
  "headline": "KKH is blocked by landslides at Tatta Pani and at Chikas in Hunza. Avoid travel from Gilgit to Chilas and from Gilgit to Hunza. Jaglot–Skardu Road is blocked at Basho, avoid travel to Skardu. Astore Valley Road is closed at Khachik, open up to Harcho. Gilgit–Shandur Road is open up to Teru.",
  "kpis": [
   [
@@ -50,8 +50,8 @@
    "district": "Major highways",
    "name": "Karakoram Highway, Gilgit to Khunjerab",
    "status": "blocked",
-   "detail": "Blocked by a landslide at Chikas, near PC Legacy Hotel. FWO machinery is clearing the slide, with blasting work. Heavy vehicles are stopped in Hunza, and snow chains are needed at most places.",
-   "asof": "1 Jan, 12:00 PM",
+   "detail": "Blocked by a landslide at Chikas, Murtazabad, near PC Legacy Hotel. First phase of blasting completed, and 3 machines are clearing from the Murtazabad side: 2 FWO and 1 GBDMA excavator. Traffic is stopped at the Aliabad exit point and at Nasirabad until clearance is complete. Heavy vehicles are stopped in Hunza, and snow chains are needed at most places.",
+   "asof": "1 Jan, 5:19 PM",
    "line": "kkh_u",
    "over": [
     "Gilgit",
@@ -83,8 +83,8 @@
    "district": "Major highways",
    "name": "Jaglot–Skardu Road, Dambudas to Skardu",
    "status": "blocked",
-   "detail": "Blocked at Basho, with machinery working. Dambudas to near Basho is one-way, very slippery and only with snow chains. Kachura is still to be cleared, with heavy ice.",
-   "asof": "1 Jan, 8:00 AM",
+   "detail": "Blocked at Basho. 3 wheel loaders, 2 of C&W and 1 of GBDMA, are helping FWO to clear the road. Dambudas to near Basho is one-way, very slippery and only with snow chains. Kachura is still to be cleared, with heavy ice.",
+   "asof": "1 Jan, 5:19 PM",
    "line": "jsr",
    "over": [
     "Skardu"
@@ -92,7 +92,8 @@
    "block": [
     75.358,
     35.469
-   ]
+   ],
+   "chg": "upd"
   },
   {
    "district": "Major highways",
@@ -838,10 +839,12 @@
   {
    "district": "Ghanche",
    "name": "Siachen Road, Ghuwari to Khaplu",
-   "status": "working",
-   "detail": "Work started from Ghuwari onwards. GBDMA dozer engaged.",
-   "asof": "31 Dec, 12:14 PM",
-   "line": "siachen2"
+   "status": "open",
+   "detail": "Main Siachen Road cleared for traffic from Chorbat to Chumdu Bridge by GBDMA wheel dozer. Ghanche is connected with Skardu again.",
+   "asof": "1 Jan, 3:42 PM",
+   "line": "siachen2",
+   "chg": "upd",
+   "was": "working"
   },
   {
    "district": "Ghanche",
@@ -894,12 +897,12 @@
    "type": "Landslide",
    "status": "Responding",
    "when": "1 Jan",
-   "place": "Chikas",
+   "place": "Chikas, Murtazabad",
    "lat": 36.2601,
    "lon": 74.5465,
    "approx": true,
-   "detail": "KKH blocked by a landslide near PC Legacy Hotel.",
-   "response": "FWO machinery is clearing the slide, with blasting work. AC Aliabad and AD DDMA are at the site with FWO.",
+   "detail": "KKH blocked by a landslide near PC Legacy Hotel. The slide is about 200 feet long and 12 to 15 feet high.",
+   "response": "First phase of blasting completed, and 3 machines are clearing from the Murtazabad side: 2 FWO and 1 GBDMA excavator. Traffic is stopped at the Aliabad exit point and at Nasirabad until clearance is complete.",
    "chg": "upd"
   },
   {
@@ -926,7 +929,8 @@
    "lon": 75.358,
    "approx": true,
    "detail": "Multiple avalanches near Basho, with debris on the road.",
-   "response": "FWO clearing the snow with heavy machinery. 9 places in Roundu declared temporary shelters for stranded travellers, with stay and food under the Assistant Commissioner."
+   "response": "FWO clearing the snow with heavy machinery. 3 wheel loaders, 2 of C&W and 1 of GBDMA, are helping FWO to clear the road. 9 places in Roundu declared temporary shelters for stranded travellers, with stay and food under the Assistant Commissioner.",
+   "chg": "upd"
   },
   {
    "title": "Slide on Jaglot–Skardu Road",
@@ -1318,7 +1322,7 @@
   [
    "Ghanche",
    [
-    "Clearance started from Ghuwari onwards on Siachen Road with GBDMA dozer.",
+    "Main Siachen Road cleared for traffic from Chorbat to Chumdu Bridge by GBDMA wheel dozer. Ghanche is connected with Skardu again.",
     "Work in progress from Surmo towards Mashabrum, with soil spread on slippery parts.",
     "Foreign tourist safely rescued from Hushe Valley by Rescue 1122, Police and the district administration.",
     "Advisory for 2 to 4 January: avoid night travel, snow-bound areas and high pastures.",
@@ -1349,8 +1353,8 @@
   [
    "Hunza",
    [
-    "KKH blocked by a landslide at Chikas, near PC Legacy Hotel. FWO machinery is clearing the slide, with blasting work.",
-    "AC Aliabad and AD DDMA are at the site with FWO.",
+    "KKH blocked by a landslide at Chikas, Murtazabad. The slide is about 200 feet long and 12 to 15 feet high.",
+    "First phase of blasting completed, and 3 machines are clearing from the Murtazabad side: 2 FWO and 1 GBDMA excavator. Traffic is stopped at the Aliabad exit point and at Nasirabad until clearance is complete.",
     "Chapursan Valley road blocked by a landslide near Charjasing. Heavy machinery will be deployed after assessment.",
     "DC Hunza and AD GBDMA visited Sost and Chapursan on 31 December and checked FWO snow clearance from Gulmit to Sost.",
     "In Chapursan they visited Shehrsabz and Shitmerg villages and met the elders, Local Council and Disaster Committee.",
@@ -1399,7 +1403,8 @@
    "Skardu",
    [
     "Skardu Airport runway is fully cleared of snow. Flights cannot operate yet because of ice on the runway.",
-    "21 machines working in the district on 31 December: 5 GBDMA, 9 C&W and 7 private and others.",
+    "3 wheel loaders, 2 of C&W and 1 of GBDMA, are helping FWO to clear the road.",
+    "23 machines deployed in the district on 1 January: 5 GBDMA, 8 C&W, 7 private or hired and 3 of other departments. 1 C&W tractor blade is under repair.",
     "GBDMA machinery removed snow at 30 places on 31 December. These include the roads from Skardu to Mehdiabad, Thorgu Bridge and Humayun Bridge, Sadpara road, RHQ Hospital and Satellite Town.",
     "9 places in Roundu declared temporary shelters for stranded travellers, with stay and food under the Assistant Commissioner.",
     "Food packs distributed to stranded travellers on Jaglot–Skardu Road.",
@@ -1603,15 +1608,22 @@
   },
   {
    "district": "Skardu",
-   "total": 21,
-   "basis": "engaged on the work",
-   "asof": "31 Dec",
+   "total": 23,
+   "basis": "deployed, including 1 under repair",
+   "asof": "1 Jan",
    "sites": [
     {
      "place": "Skardu city and nearby areas",
      "n": 13,
-     "kind": "5 GBDMA machines, with C&W, hired and other machines",
+     "kind": "4 GBDMA, 3 C&W, 3 private and 3 of other departments",
      "road": "Skardu city, bazaar and link roads"
+    },
+    {
+     "place": "Jaglot–Skardu Road",
+     "n": 3,
+     "kind": "Wheel loaders, 2 C&W and 1 GBDMA",
+     "lat": 35.455,
+     "lon": 75.395
     },
     {
      "place": "Skardu Airport",
@@ -1635,13 +1647,14 @@
      "lon": 75.2
     },
     {
-     "place": "Kachura and Shagarthang",
-     "n": 2,
-     "kind": "C&W truck and 1 heavy machine",
+     "place": "Kachura",
+     "n": 1,
+     "kind": "C&W flat body transport truck",
      "lat": 35.439,
      "lon": 75.45
     }
-   ]
+   ],
+   "chg": "upd"
   },
   {
    "district": "Shigar",
