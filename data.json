@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:45:00+05:00",
+ "updated": "2027-01-01T17:17:00+05:00",
  "headline": "KKH is blocked by landslides at Tatta Pani and at Chikas in Hunza. Avoid travel from Gilgit to Chilas and from Gilgit to Hunza. Jaglot–Skardu Road is blocked at Basho, avoid travel to Skardu. Astore Valley Road is closed at Khachik, open up to Harcho. Gilgit–Shandur Road is open up to Teru.",
  "kpis": [
   [
@@ -332,12 +332,14 @@
   {
    "district": "Hunza",
    "name": "Chapursan Valley road",
-   "status": "open",
-   "detail": "Open. GBDMA 4x4 tractor blade deployed for snow clearance.",
-   "asof": "1 Jan, 12:31 AM",
+   "status": "blocked",
+   "detail": "Blocked by a landslide near Charjasing. Heavy machinery will be deployed after assessment.",
+   "asof": "1 Jan, 5:16 PM",
    "lat": 36.83,
    "lon": 74.55,
-   "line": "chapursan"
+   "line": "chapursan",
+   "chg": "upd",
+   "was": "open"
   },
   {
    "district": "Hunza",
@@ -876,6 +878,17 @@
  ],
  "incidents": [
   {
+   "title": "Landslide on Chapursan Valley road",
+   "district": "Hunza",
+   "type": "Landslide",
+   "status": "Reported",
+   "when": "1 Jan",
+   "place": "Near Charjasing",
+   "detail": "Blocked by a landslide near Charjasing. Reported by Chairman LSO.",
+   "response": "Heavy machinery will be deployed after assessment.",
+   "chg": "new"
+  },
+  {
    "title": "Landslide on KKH at Chikas",
    "district": "Hunza",
    "type": "Landslide",
@@ -1338,6 +1351,7 @@
    [
     "KKH blocked by a landslide at Chikas, near PC Legacy Hotel. FWO machinery is clearing the slide, with blasting work.",
     "AC Aliabad and AD DDMA are at the site with FWO.",
+    "Chapursan Valley road blocked by a landslide near Charjasing. Heavy machinery will be deployed after assessment.",
     "DC Hunza and AD GBDMA visited Sost and Chapursan on 31 December and checked FWO snow clearance from Gulmit to Sost.",
     "In Chapursan they visited Shehrsabz and Shitmerg villages and met the elders, Local Council and Disaster Committee.",
     "15 prefabricated shelters completed in Chapursan and families shifted.",
@@ -1397,6 +1411,7 @@
  "advice": [
   "Do not travel between Chilas and Gilgit now. KKH is blocked at Tatta Pani.",
   "Do not start from Gilgit for Hunza now. KKH is blocked at Chikas, and blasting work is involved, so keep away from the site.",
+  "Do not travel to Chapursan now. The valley road is blocked near Charjasing.",
   "Avoid travel to Skardu at present. Jaglot–Skardu Road is blocked at Basho.",
   "Do not start for Astore now. Astore Valley Road is closed at Khachik.",
   "Do not travel in Shigar between 5:00 PM and 10:00 AM. All traffic is banned in these hours.",
