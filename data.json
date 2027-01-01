@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:41:00+05:00",
+ "updated": "2027-01-01T10:44:00+05:00",
  "headline": "KKH is blocked at Tatta Pani by a landslide, avoid travel between Chilas and Gilgit. Jaglot–Skardu Road is blocked at Basho, avoid travel to Skardu. Astore Valley Road is closed at Khachik, open up to Harcho. Gilgit–Shandur Road is open up to Teru.",
  "kpis": [
   [
@@ -1184,7 +1184,7 @@
  ],
  "snow_note": "Depth reported up to 27 December. Bars show the upper figure of each range. On 31 December, Hunza reported 1 to 2 inches of new snow at Aliabad and 4 to 5 inches at Gulmit and upper areas.",
  "weather": {
-  "issued": "PMD, 31 December, 5:30 PM",
+  "issued": "PMD, 1 January, 10:30 AM",
   "text": "Road weather at 8:00 AM, 1 January: clear on KKH up to Gilgit, partly cloudy on Jaglot–Skardu Road, sunny with fog at Dambudas. Cloudy with fog at Skardu, partly cloudy with fog in Astore and Hunza, and fog at Babusar. Very cold and partly cloudy on Friday, 1 January. Rain and snow are expected at intervals from Saturday night, 2 January, to Monday afternoon, 4 January, in Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar. Slippery roads, road closures and landslides are possible. Advisories for the same dates issued for Ghanche, Kharmang, Ghizer and Diamer.",
   "days": [
    "Fri 1",
@@ -1195,38 +1195,22 @@
   "rows": [
    [
     "Gilgit",
-    -5,
+    -4,
     "cloud",
     "snow",
     "snow",
-    "snow"
+    "cloud"
    ],
    [
     "Skardu",
-    -15,
-    "cloud",
+    -11,
+    "snow",
     "snow",
     "snow",
     "snow"
    ],
    [
     "Astore",
-    -14,
-    "cloud",
-    "snow",
-    "snow",
-    "snow"
-   ],
-   [
-    "Hunza",
-    -7,
-    "cloud",
-    "snow",
-    "snow",
-    "snow"
-   ],
-   [
-    "Gupis",
     -12,
     "cloud",
     "snow",
@@ -1234,12 +1218,28 @@
     "snow"
    ],
    [
-    "Chilas",
-    -1,
+    "Hunza",
+    -8,
     "cloud",
     "snow",
     "snow",
-    "snow"
+    "cloud"
+   ],
+   [
+    "Gupis",
+    -15,
+    "cloud",
+    "snow",
+    "snow",
+    "cloud"
+   ],
+   [
+    "Chilas",
+    -2,
+    "cloud",
+    "snow",
+    "snow",
+    "cloud"
    ],
    [
     "Bunji",
@@ -1247,7 +1247,7 @@
     "cloud",
     "snow",
     "snow",
-    "snow"
+    "cloud"
    ],
    [
     "Babusar",
