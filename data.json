@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T10:25:00+05:00",
- "headline": "KKH is open. Jaglot–Skardu Road is blocked at Basho, avoid travel to Skardu. Astore Valley Road is closed at Khachik, open up to Harcho. Gilgit–Shandur Road is open up to Teru.",
+ "updated": "2027-01-01T10:41:00+05:00",
+ "headline": "KKH is blocked at Tatta Pani by a landslide, avoid travel between Chilas and Gilgit. Jaglot–Skardu Road is blocked at Basho, avoid travel to Skardu. Astore Valley Road is closed at Khachik, open up to Harcho. Gilgit–Shandur Road is open up to Teru.",
  "kpis": [
   [
    "3",
@@ -27,15 +27,26 @@
   {
    "district": "Major highways",
    "name": "Karakoram Highway, Shatial to Gilgit",
-   "status": "open",
-   "detail": "Open for all types of traffic. Hazara Motorway is also open.",
-   "asof": "1 Jan, 8:00 AM",
+   "status": "blocked",
+   "detail": "Blocked at Tatta Pani by a landslide. FWO informed for early restoration.",
+   "asof": "1 Jan, 10:40 AM",
    "line": "kkh_l",
    "over": [
     "Diamer",
     "Gilgit"
    ],
-   "chg": "upd"
+   "block": [
+    74.5548,
+    35.4783
+   ],
+   "free": [
+    "Chilas to Darel",
+    "Chilas to Tangir",
+    "Gilgit to Astore",
+    "Gilgit to Skardu"
+   ],
+   "chg": "upd",
+   "was": "open"
   },
   {
    "district": "Major highways",
@@ -863,6 +874,20 @@
  ],
  "incidents": [
   {
+   "title": "Landslide on KKH at Tatta Pani",
+   "district": "Diamer",
+   "type": "Landslide",
+   "status": "Responding",
+   "when": "1 Jan",
+   "place": "Tatta Pani",
+   "lat": 35.4783,
+   "lon": 74.5548,
+   "approx": true,
+   "detail": "KKH blocked by a landslide.",
+   "response": "FWO informed for early restoration.",
+   "chg": "new"
+  },
+  {
    "title": "Avalanche on Jaglot–Skardu Road",
    "district": "Skardu",
    "type": "Avalanche",
@@ -1251,7 +1276,7 @@
   [
    "Diamer",
    [
-    "KKH completely open in the district.",
+    "KKH blocked at Tatta Pani by a landslide. FWO informed for early restoration.",
     "14 valley roads partly open and 2 blocked.",
     "14 machines of the district working on 31 December, 2 of them on Astore Valley Road.",
     "7 of 10 electricity complaints resolved, 3 under process.",
@@ -1355,6 +1380,7 @@
   ]
  ],
  "advice": [
+  "Do not travel between Chilas and Gilgit now. KKH is blocked at Tatta Pani.",
   "Avoid travel to Skardu at present. Jaglot–Skardu Road is blocked at Basho.",
   "Do not start for Astore now. Astore Valley Road is closed at Khachik.",
   "Do not travel in Shigar between 5:00 PM and 10:00 AM. All traffic is banned in these hours.",
