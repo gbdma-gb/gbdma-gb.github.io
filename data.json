@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T11:26:00+05:00",
- "headline": "KKH is blocked at Tatta Pani, avoid travel from Gilgit to Chilas. KKH to Hunza is open. Astore Valley Road is open for 4x4 vehicles only. Jaglot–Skardu Road is open from Gilgit to Skardu only, for the full day, with snow chains. Gilgit–Shandur Road is open up to Barsat.",
+ "updated": "2027-01-02T11:50:00+05:00",
+ "headline": "KKH is blocked near Pari Bangla and at Tatta Pani. Do not travel from Gilgit towards Juglot, Skardu, Astore or Chilas now. KKH to Hunza is open. Astore Valley Road is open for 4x4 vehicles only. Jaglot–Skardu Road is open towards Skardu only, with snow chains. Gilgit–Shandur Road is open up to Barsat.",
  "kpis": [
   [
    "4",
@@ -28,8 +28,8 @@
    "district": "Major highways",
    "name": "Karakoram Highway, Shatial to Gilgit",
    "status": "blocked",
-   "detail": "Blocked at Tatta Pani by a landslide. Machinery is clearing the road, and blasting is about to be carried out. Loose material keeps sliding down from above as it is cleared. Likely to open between 2:30 and 4:30 PM on 2 January, if no more material falls.",
-   "asof": "2 Jan, 10:26 AM",
+   "detail": "Blocked by landslides at Tatta Pani and near Pari Bangla. At Tatta Pani, clearance work is in progress. Likely to open for light vehicles only, between 12:30 and 1:00 PM on 2 January. Near Pari Bangla, a fresh landslide was reported at 11:39 AM on 2 January.",
+   "asof": "2 Jan, 11:39 AM",
    "line": "kkh_l",
    "over": [
     "Diamer",
@@ -41,9 +41,11 @@
    ],
    "free": [
     "Chilas to Darel",
-    "Chilas to Tangir",
-    "Gilgit to Astore",
-    "Gilgit to Skardu"
+    "Chilas to Tangir"
+   ],
+   "block2": [
+    74.5506,
+    35.8216
    ],
    "chg": "upd"
   },
@@ -52,7 +54,7 @@
    "name": "Karakoram Highway, Gilgit to Khunjerab",
    "status": "open",
    "detail": "Opened at Nasirabad after the slide at Chikas was cleared. There is heavy traffic at Nasirabad, and the Assistant Commissioner is at the site to regulate it. Hard snow was reported on the road from Chanus to Nasirabad bridge on the evening of 1 January. Snow chains are needed at most places.",
-   "asof": "2 Jan, 12:08 AM",
+   "asof": "2 Jan, 11:39 AM",
    "line": "kkh_u",
    "over": [
     "Gilgit",
@@ -66,8 +68,8 @@
    "district": "Major highways",
    "name": "Jaglot–Skardu Road, Juglot to Dambudas",
    "status": "open",
-   "detail": "Open. On 2 January, traffic is allowed only from Gilgit to Skardu. Travel from Skardu to Gilgit is not allowed. Snow chains are mandatory for every vehicle. Open for the full day on 2 January. The road is icy.",
-   "asof": "2 Jan, 11:02 AM",
+   "detail": "Open. On 2 January, traffic is allowed only from Gilgit to Skardu. Travel from Skardu to Gilgit is not allowed. Snow chains are mandatory for every vehicle. Open for the full day on 2 January. The road is icy. From Gilgit, KKH is closed near Pari Bangla.",
+   "asof": "2 Jan, 11:39 AM",
    "line": "jsr_open",
    "over": [
     "Gilgit",
@@ -87,8 +89,8 @@
    "district": "Major highways",
    "name": "Jaglot–Skardu Road, Dambudas to Skardu",
    "status": "open",
-   "detail": "FWO has cleared the avalanches at Basho and the road is open up to Skardu. On 2 January, traffic is allowed only from Gilgit to Skardu. Travel from Skardu to Gilgit is not allowed. Snow chains are mandatory for every vehicle. Open for the full day on 2 January. The road is icy. Priority entry from Dambudas to Skardu is for stranded people, food, fuel, essential and relief supplies, and passenger transport.",
-   "asof": "2 Jan, 11:02 AM",
+   "detail": "FWO has cleared the avalanches at Basho and the road is open up to Skardu. On 2 January, traffic is allowed only from Gilgit to Skardu. Travel from Skardu to Gilgit is not allowed. Snow chains are mandatory for every vehicle. Open for the full day on 2 January. The road is icy. Priority entry from Dambudas to Skardu is for stranded people, food, fuel, essential and relief supplies, and passenger transport. From Gilgit, KKH is closed near Pari Bangla.",
+   "asof": "2 Jan, 11:39 AM",
    "line": "jsr",
    "over": [
     "Skardu"
@@ -933,6 +935,20 @@
  ],
  "incidents": [
   {
+   "title": "Fresh landslide on KKH near Pari Bangla",
+   "district": "Gilgit",
+   "type": "Landslide",
+   "status": "Reported",
+   "when": "2 Jan",
+   "place": "Pari Bangla",
+   "lat": 35.8216,
+   "lon": 74.5506,
+   "approx": true,
+   "detail": "KKH blocked near Pari Bangla by a fresh landslide.",
+   "response": "Reported by FWO at 11:39 AM on 2 January.",
+   "chg": "new"
+  },
+  {
    "title": "Rock fall, 1 life lost",
    "district": "Diamer",
    "type": "Landslide",
@@ -996,7 +1012,7 @@
    "lon": 74.5548,
    "approx": true,
    "detail": "KKH blocked by a landslide.",
-   "response": "Machinery is clearing the road, and blasting is about to be carried out. Loose material keeps sliding down from above as it is cleared. Likely to open between 2:30 and 4:30 PM on 2 January, if no more material falls.",
+   "response": "Clearance work is in progress with excavators. Likely to open for light vehicles only, between 12:30 and 1:00 PM on 2 January.",
    "chg": "upd"
   },
   {
@@ -1333,8 +1349,8 @@
  ],
  "snow_note": "Depth reported up to 27 December. Bars show the upper figure of each range. On 31 December, Hunza reported 1 to 2 inches of new snow at Aliabad and 4 to 5 inches at Gulmit and upper areas.",
  "weather": {
-  "issued": "PMD, 1 January, 5:30 PM",
-  "text": "Very cold and cloudy with rain and snow on Saturday, 2 January. PMD warning: light to moderate rain and snow from Saturday evening, 2 January, to Sunday, 3 January, may cause slippery roads, road blockages and landslides. Rain and snow are expected at intervals up to Monday afternoon, 4 January. Advisories for the same dates issued for Ghanche, Kharmang, Ghizer and Diamer.",
+  "issued": "PMD, 2 January, 10:30 AM",
+  "text": "Very cold and cloudy with rain and snow on Saturday 2 and Sunday 3 January. PMD warning: light to moderate rain and snow from Saturday evening, 2 January, to Sunday, 3 January, may cause slippery roads, road blockages and landslides. Rain and snow are expected at intervals up to Monday afternoon, 4 January. Advisories for the same dates issued for Ghanche, Kharmang, Ghizer and Diamer.",
   "days": [
    "Sat 2",
    "Sun 3",
@@ -1417,7 +1433,7 @@
   [
    "Diamer",
    [
-    "KKH blocked at Tatta Pani by a landslide. Machinery is clearing the road, and blasting is about to be carried out. Likely to open between 2:30 and 4:30 PM on 2 January, if no more material falls.",
+    "KKH blocked at Tatta Pani by a landslide. Clearance work is in progress with excavators. Likely to open for light vehicles only, between 12:30 and 1:00 PM on 2 January.",
     "1 female died after being hit by a rock fall at Gais Bala.",
     "Gini road fully open, 12 valley roads partly open and 3 blocked.",
     "13 machines deployed on the valley roads on 1 January.",
@@ -1456,6 +1472,7 @@
   [
    "Gilgit",
    [
+    "KKH blocked near Pari Bangla by a fresh landslide.",
     "DDMA Gilgit issued a rain and snow alert for 2 to 4 January. People of Naltar, Gasho, Pahote, Kargah, Bagrote, Haramosh, Bargo, Sharot, Jaglot Goro and Napura Basin should stay away from places with a risk of landslides or falling stones.",
     "Machinery being mobilized for Haramosh and Danyor B&R roads.",
     "All Juglot roads and about 16 km of Kargah road cleared.",
@@ -1530,10 +1547,11 @@
   ]
  ],
  "advice": [
-  "Do not travel between Chilas and Gilgit now. KKH is blocked at Tatta Pani, and blasting work is involved, so keep away from the site.",
+  "Do not travel between Chilas and Gilgit now. KKH is blocked near Pari Bangla and at Tatta Pani. Keep away from both slide sites.",
+  "KKH is blocked near Pari Bangla by a fresh landslide. Do not travel from Gilgit towards Juglot, Skardu, Astore or Chilas now.",
   "KKH to Hunza is open. Expect heavy traffic at Nasirabad, and use snow chains.",
   "Do not travel to Chapursan now. The valley road is blocked near Charjasing.",
-  "Jaglot–Skardu Road is open for the full day on 2 January, only from Gilgit to Skardu.",
+  "Jaglot–Skardu Road is open for the full day on 2 January, only towards Skardu. KKH near Pari Bangla is closed, so start from Gilgit only after it opens.",
   "Do not start from Skardu for Gilgit on 2 January. Traffic in this direction is not allowed.",
   "Only 4x4 vehicles can travel to Astore. Do not stop in the Khachik area, as more avalanches are possible.",
   "Do not travel beyond Thandoro in Shigar. All traffic is banned in Shigar between 5:00 PM and 10:00 AM.",
@@ -2147,8 +2165,13 @@
  "top": [
   [
    "blocked",
+   "KKH, Pari Bangla",
+   "Closed by a fresh landslide. Do not travel from Gilgit towards Juglot, Skardu, Astore or Chilas now."
+  ],
+  [
+   "blocked",
    "KKH, Tatta Pani",
-   "Closed by a landslide. Likely to open between 2:30 and 4:30 PM on 2 January, if no more material falls."
+   "Closed by a landslide. Likely to open for light vehicles only, between 12:30 and 1:00 PM on 2 January."
   ],
   [
    "blocked",
@@ -2158,7 +2181,7 @@
   [
    "working",
    "Jaglot–Skardu Road",
-   "Open from Gilgit to Skardu only, for the full day, with snow chains."
+   "Open towards Skardu only, with snow chains. From Gilgit, KKH is closed near Pari Bangla."
   ],
   [
    "working",
@@ -2240,7 +2263,8 @@
    "by": "Frontier Works Organization (FWO)",
    "when": "For 2 January",
    "points": [
-    "Jaglot–Skardu Road is open for the full day on 2 January, only from Gilgit to Skardu.",
+    "Jaglot–Skardu Road is open for the full day on 2 January, only towards Skardu.",
+    "KKH near Pari Bangla is closed, so start from Gilgit only after it opens.",
     "Travel from Skardu to Gilgit is not allowed.",
     "Snow chains are mandatory for every vehicle.",
     "Drive slowly, keep a long gap and avoid hard braking."
@@ -2285,5 +2309,6 @@
   "Do not use coal, wood stoves, gas heaters or generators in closed rooms. The gas can kill.",
   "Get medical help at once for strong shivering, numbness, confusion or unusual drowsiness in the cold.",
   "Keep food, drinking water, medicines, fuel, torches and batteries at home for possible road closures."
- ]
+ ],
+ "chg_weather": true
 }
