@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T10:53:00+05:00",
- "headline": "KKH is blocked at Tatta Pani, avoid travel from Gilgit to Chilas. KKH to Hunza is open. Astore Valley Road is open for 4x4 vehicles only. Jaglot–Skardu Road is open from Gilgit to Skardu only, with snow chains and in the announced timings. Gilgit–Shandur Road is open up to Barsat.",
+ "updated": "2027-01-02T11:02:00+05:00",
+ "headline": "KKH is blocked at Tatta Pani, avoid travel from Gilgit to Chilas. KKH to Hunza is open. Astore Valley Road is open for 4x4 vehicles only. Jaglot–Skardu Road is open from Gilgit to Skardu only, for the full day, with snow chains. Gilgit–Shandur Road is open up to Barsat.",
  "kpis": [
   [
    "3",
@@ -66,8 +66,8 @@
    "district": "Major highways",
    "name": "Jaglot–Skardu Road, Juglot to Dambudas",
    "status": "open",
-   "detail": "Open. On 2 January, traffic is allowed only from Gilgit to Skardu. Travel from Skardu to Gilgit is not allowed. Snow chains are mandatory for every vehicle. Travel only in the announced timings. The road is icy.",
-   "asof": "2 Jan, 12:26 AM",
+   "detail": "Open. On 2 January, traffic is allowed only from Gilgit to Skardu. Travel from Skardu to Gilgit is not allowed. Snow chains are mandatory for every vehicle. Open for the full day on 2 January. The road is icy.",
+   "asof": "2 Jan, 11:02 AM",
    "line": "jsr_open",
    "over": [
     "Gilgit",
@@ -80,14 +80,15 @@
    "shut": [
     "Skardu to Gilgit"
    ],
-   "cond": "Snow chains are mandatory for every vehicle. Travel only in the announced timings."
+   "cond": "Snow chains are mandatory for every vehicle. Open for the full day on 2 January.",
+   "chg": "upd"
   },
   {
    "district": "Major highways",
    "name": "Jaglot–Skardu Road, Dambudas to Skardu",
    "status": "open",
-   "detail": "FWO has cleared the avalanches at Basho and the road is open up to Skardu. On 2 January, traffic is allowed only from Gilgit to Skardu. Travel from Skardu to Gilgit is not allowed. Snow chains are mandatory for every vehicle. Travel only in the announced timings. The road is icy. Priority entry from Dambudas to Skardu is for stranded people, food, fuel, essential and relief supplies, and passenger transport.",
-   "asof": "2 Jan, 12:26 AM",
+   "detail": "FWO has cleared the avalanches at Basho and the road is open up to Skardu. On 2 January, traffic is allowed only from Gilgit to Skardu. Travel from Skardu to Gilgit is not allowed. Snow chains are mandatory for every vehicle. Open for the full day on 2 January. The road is icy. Priority entry from Dambudas to Skardu is for stranded people, food, fuel, essential and relief supplies, and passenger transport.",
+   "asof": "2 Jan, 11:02 AM",
    "line": "jsr",
    "over": [
     "Skardu"
@@ -99,7 +100,7 @@
    "shut": [
     "Skardu to Gilgit"
    ],
-   "cond": "Snow chains are mandatory for every vehicle. Travel only in the announced timings.",
+   "cond": "Snow chains are mandatory for every vehicle. Open for the full day on 2 January.",
    "chg": "upd"
   },
   {
@@ -1517,7 +1518,7 @@
   "Do not travel between Chilas and Gilgit now. KKH is blocked at Tatta Pani, and blasting work is involved, so keep away from the site.",
   "KKH to Hunza is open. Expect heavy traffic at Nasirabad, and use snow chains.",
   "Do not travel to Chapursan now. The valley road is blocked near Charjasing.",
-  "Do not leave home for Skardu before the travel timings are announced. Jaglot–Skardu Road is open only from Gilgit to Skardu on 2 January.",
+  "Jaglot–Skardu Road is open for the full day on 2 January, only from Gilgit to Skardu.",
   "Do not start from Skardu for Gilgit on 2 January. Traffic in this direction is not allowed.",
   "Only 4x4 vehicles can travel to Astore. Do not stop in the Khachik area, as more avalanches are possible.",
   "Do not travel beyond Thandoro in Shigar. All traffic is banned in Shigar between 5:00 PM and 10:00 AM.",
@@ -2145,7 +2146,7 @@
   [
    "working",
    "Jaglot–Skardu Road",
-   "Open from Gilgit to Skardu only, with snow chains and in the announced timings."
+   "Open from Gilgit to Skardu only, for the full day, with snow chains."
   ],
   [
    "working",
