@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:42:00+05:00",
+ "updated": "2027-01-02T10:53:00+05:00",
  "headline": "KKH is blocked at Tatta Pani, avoid travel from Gilgit to Chilas. KKH to Hunza is open. Astore Valley Road is open for 4x4 vehicles only. Jaglot–Skardu Road is open from Gilgit to Skardu only, with snow chains and in the announced timings. Gilgit–Shandur Road is open up to Barsat.",
  "kpis": [
   [
@@ -1440,6 +1440,7 @@
   [
    "Gilgit",
    [
+    "DDMA Gilgit issued a rain and snow alert for 2 to 4 January. People of Naltar, Gasho, Pahote, Kargah, Bagrote, Haramosh, Bargo, Sharot, Jaglot Goro and Napura Basin should stay away from places with a risk of landslides or falling stones.",
     "Machinery being mobilized for Haramosh and Danyor B&R roads.",
     "All Juglot roads and about 16 km of Kargah road cleared.",
     "Power restored to Hopy and Sinakar villages.",
@@ -1527,6 +1528,10 @@
   "Do not stop near slide areas or try to cross debris.",
   "Carry snow chains, warm clothes, food and water.",
   "Check the road status on Helpline 130 before you travel.",
+  "If you are stranded in snow, stay inside the vehicle and keep the exhaust pipe clear of snow. Run the heater only for short periods, with a window slightly open.",
+  "Do not use coal, wood stoves, gas heaters or generators in closed rooms. The gas can kill.",
+  "Get medical help at once for strong shivering, numbness, confusion or unusual drowsiness in the cold.",
+  "Keep food, drinking water, medicines, fuel, torches and batteries at home for possible road closures.",
   "From 2 to 4 January, keep away from snow-bound areas, nallahs and high pastures."
  ],
  "contacts": [
@@ -1967,6 +1972,18 @@
     ]
    ],
    [
+    "Alpha control room, AC office Gilgit",
+    [
+     "05811-920724"
+    ]
+   ],
+   [
+    "GBDMA, District Gilgit",
+    [
+     "05811-930346"
+    ]
+   ],
+   [
     "Rescue, all districts",
     [
      "1122"
@@ -2063,7 +2080,7 @@
   "areas": "Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche, Shigar and Kharmang",
   "risk": "Slippery roads, road closures and landslides are possible.",
   "advice": "Avoid unnecessary travel on these days, and keep away from nallahs, slide areas and high pastures.",
-  "source": "PMD, 31 December and 1 January",
+  "source": "PMD and NDMA, 31 December and 1 January",
   "start": "2027-01-02T18:00:00+05:00",
   "end": "2027-01-04T17:00:00+05:00"
  },

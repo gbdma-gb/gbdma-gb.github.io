@@ -32,6 +32,14 @@
   ]
  },
  {
+  "src": "chikas_1d",
+  "cap": "Wheel loader clearing the slide on KKH at Chikas, Hunza",
+  "date": "1 Jan",
+  "for": [
+   "Karakoram Highway, Gilgit"
+  ]
+ },
+ {
   "src": "basho_1a",
   "cap": "Two excavators clearing the avalanche at Basho, Skardu",
   "date": "1 Jan",
@@ -45,6 +53,38 @@
   "date": "1 Jan",
   "for": [
    "Jaglot–Skardu Road, Dambudas"
+  ]
+ },
+ {
+  "src": "basho_1c",
+  "cap": "Wheel loader beside the snow wall at Basho, Skardu",
+  "date": "1 Jan",
+  "for": [
+   "Jaglot–Skardu Road, Dambudas"
+  ]
+ },
+ {
+  "src": "basho_1d",
+  "cap": "Cleared road between snow walls, Jaglot–Skardu Road",
+  "date": "1 Jan",
+  "for": [
+   "Jaglot–Skardu Road, Dambudas"
+  ]
+ },
+ {
+  "src": "basho_1e",
+  "cap": "Wheel dozer and excavator at work, Jaglot–Skardu Road",
+  "date": "1 Jan",
+  "for": [
+   "Jaglot–Skardu Road, Dambudas"
+  ]
+ },
+ {
+  "src": "siachen_1a",
+  "cap": "Main Siachen Road after clearance, Ghanche",
+  "date": "1 Jan",
+  "for": [
+   "Siachen Road, Ghuwari"
   ]
  },
  {
