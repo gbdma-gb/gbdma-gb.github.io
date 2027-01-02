@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T12:08:00+05:00",
- "headline": "KKH is blocked near Pari Bangla by a fresh landslide. Do not travel from Gilgit towards Juglot, Skardu, Astore or Chilas now. KKH is open at Tatta Pani for one-way traffic only. KKH to Hunza is open. Astore Valley Road is open for 4x4 vehicles only. Jaglot–Skardu Road is open towards Skardu only, with snow chains. Gilgit–Shandur Road is open up to Barsat.",
+ "updated": "2027-01-02T12:12:00+05:00",
+ "headline": "KKH is blocked near Pari Bangla by a fresh landslide. Do not travel from Gilgit towards Juglot, Skardu, Astore or Chilas now. KKH is open at Tatta Pani for light vehicles only, one way at a time. KKH to Hunza is open. Astore Valley Road is open for 4x4 vehicles only. Jaglot–Skardu Road is open towards Skardu only, with snow chains. Gilgit–Shandur Road is open up to Barsat.",
  "kpis": [
   [
    "4",
@@ -28,8 +28,8 @@
    "district": "Major highways",
    "name": "Karakoram Highway, Shatial to Gilgit",
    "status": "blocked",
-   "detail": "Blocked near Pari Bangla by a fresh landslide, reported at 11:39 AM on 2 January. At Tatta Pani, the landslide has been cleared for one-way traffic only. Traffic is being managed at the site.",
-   "asof": "2 Jan, 12:05 PM",
+   "detail": "Blocked near Pari Bangla by a fresh landslide, reported at 11:39 AM on 2 January. At Tatta Pani, the landslide has been cleared for light vehicles only, one way at a time. Traffic is being managed at the site.",
+   "asof": "2 Jan, 12:10 PM",
    "line": "kkh_l",
    "over": [
     "Diamer",
@@ -51,7 +51,7 @@
      74.5548,
      35.4751
     ],
-    "m": "KKH is open at Tatta Pani for one-way traffic only."
+    "m": "KKH is open at Tatta Pani for light vehicles only, one way at a time."
    },
    "chg": "upd"
   },
@@ -1018,7 +1018,7 @@
    "lon": 74.5548,
    "approx": true,
    "detail": "KKH blocked by a landslide.",
-   "response": "Landslide cleared for one-way traffic only. Traffic is being managed at the site.",
+   "response": "Landslide cleared for light vehicles only, one way at a time. Traffic is being managed at the site.",
    "chg": "upd"
   },
   {
@@ -1439,7 +1439,7 @@
   [
    "Diamer",
    [
-    "KKH at Tatta Pani cleared for one-way traffic only on 2 January. Traffic is being managed at the site.",
+    "KKH at Tatta Pani opened for light vehicles only, one way at a time, on 2 January. Traffic is being managed at the site.",
     "1 female died after being hit by a rock fall at Gais Bala.",
     "Gini road fully open, 12 valley roads partly open and 3 blocked.",
     "13 machines deployed on the valley roads on 1 January.",
@@ -1554,7 +1554,8 @@
  ],
  "advice": [
   "KKH is blocked near Pari Bangla by a fresh landslide. Do not travel from Gilgit towards Juglot, Skardu, Astore or Chilas now.",
-  "KKH is open at Tatta Pani for one-way traffic only. Wait for your turn at the site and follow the traffic staff. Do not stop in the slide area.",
+  "KKH is open at Tatta Pani for light vehicles only, one way at a time. Wait for your turn at the site and follow the traffic staff. Do not stop in the slide area.",
+  "Heavy vehicles should not travel to Tatta Pani until the road is opened for them.",
   "KKH to Hunza is open. Expect heavy traffic at Nasirabad, and use snow chains.",
   "Do not travel to Chapursan now. The valley road is blocked near Charjasing.",
   "Jaglot–Skardu Road is open for the full day on 2 January, only towards Skardu. KKH near Pari Bangla is closed, so start from Gilgit only after it opens.",
@@ -2182,7 +2183,7 @@
   [
    "working",
    "KKH, Tatta Pani",
-   "Open for one-way traffic only. Traffic is being managed at the site."
+   "Open for light vehicles only, one way at a time. Traffic is being managed at the site."
   ],
   [
    "working",
