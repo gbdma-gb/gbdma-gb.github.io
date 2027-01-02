@@ -1262,7 +1262,6 @@
   "issued": "PMD, 1 January, 5:30 PM",
   "text": "Very cold and cloudy with rain and snow on Saturday, 2 January. PMD warning: light to moderate rain and snow from Saturday evening, 2 January, to Sunday, 3 January, may cause slippery roads, road blockages and landslides. Rain and snow are expected at intervals up to Monday afternoon, 4 January. Advisories for the same dates issued for Ghanche, Kharmang, Ghizer and Diamer.",
   "days": [
-   "Fri 1",
    "Sat 2",
    "Sun 3",
    "Mon 4"
@@ -1271,7 +1270,6 @@
    [
     "Gilgit",
     -4,
-    "cloud",
     "snow",
     "snow",
     "snow"
@@ -1279,7 +1277,6 @@
    [
     "Skardu",
     -11,
-    "cloud",
     "snow",
     "snow",
     "snow"
@@ -1287,7 +1284,6 @@
    [
     "Astore",
     -12,
-    "cloud",
     "snow",
     "snow",
     "snow"
@@ -1295,7 +1291,6 @@
    [
     "Hunza",
     -8,
-    "cloud",
     "snow",
     "snow",
     "cloud"
@@ -1303,7 +1298,6 @@
    [
     "Gupis",
     -15,
-    "cloud",
     "snow",
     "snow",
     "cloud"
@@ -1311,7 +1305,6 @@
    [
     "Chilas",
     -2,
-    "cloud",
     "snow",
     "snow",
     "cloud"
@@ -1319,7 +1312,6 @@
    [
     "Bunji",
     -2,
-    "cloud",
     "snow",
     "snow",
     "snow"
@@ -1327,7 +1319,6 @@
    [
     "Babusar",
     -14,
-    "cloud",
     "snow",
     "snow",
     "snow"
@@ -1441,7 +1432,6 @@
     "Light snowfall in the district, with Braldu and Basha valleys most affected.",
     "4 of 6 power stations fully restored for now, 2 partly restored.",
     "Free medical camp at Alchori served 340 people on 31 December.",
-    "Next free medical camp at Wazirpur on 1 January, 10:30 AM.",
     "Rescue 1122 safely rescued one person near Babe Shigar and recovered a stranded truck.",
     "Water supply working and fuel available."
    ]
@@ -2054,15 +2044,6 @@
    "lon": 75.7371,
    "kind": "Shelter",
    "detail": "Shelter for 20 people.",
-   "asof": "31 Dec"
-  },
-  {
-   "district": "Shigar",
-   "place": "Wazirpur",
-   "lat": 35.4587,
-   "lon": 75.6735,
-   "kind": "Free medical camp",
-   "detail": "Friday 1 January, 10:30 AM.",
    "asof": "31 Dec"
   }
  ],
