@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:12:00+05:00",
+ "updated": "2027-01-02T12:20:00+05:00",
  "headline": "KKH is blocked near Pari Bangla by a fresh landslide. Do not travel from Gilgit towards Juglot, Skardu, Astore or Chilas now. KKH is open at Tatta Pani for light vehicles only, one way at a time. KKH to Hunza is open. Astore Valley Road is open for 4x4 vehicles only. Jaglot–Skardu Road is open towards Skardu only, with snow chains. Gilgit–Shandur Road is open up to Barsat.",
  "kpis": [
   [
@@ -28,8 +28,8 @@
    "district": "Major highways",
    "name": "Karakoram Highway, Shatial to Gilgit",
    "status": "blocked",
-   "detail": "Blocked near Pari Bangla by a fresh landslide, reported at 11:39 AM on 2 January. At Tatta Pani, the landslide has been cleared for light vehicles only, one way at a time. Traffic is being managed at the site.",
-   "asof": "2 Jan, 12:10 PM",
+   "detail": "Blocked near Pari Bangla by a landslide, for traffic from both sides. In an emergency, travellers can use the old road across the river, from Alam Bridge to Danyor through Chamogarh, Jalalabad and Oshikhandass, about 33 km. Confirm the condition of this road before you start. At Tatta Pani, the landslide has been cleared for light vehicles only, one way at a time. Traffic is being managed at the site.",
+   "asof": "2 Jan, 12:15 PM",
    "line": "kkh_l",
    "over": [
     "Diamer",
@@ -59,8 +59,8 @@
    "district": "Major highways",
    "name": "Karakoram Highway, Gilgit to Khunjerab",
    "status": "open",
-   "detail": "Opened at Nasirabad after the slide at Chikas was cleared. There is heavy traffic at Nasirabad, and the Assistant Commissioner is at the site to regulate it. Hard snow was reported on the road from Chanus to Nasirabad bridge on the evening of 1 January. Snow chains are needed at most places.",
-   "asof": "2 Jan, 11:39 AM",
+   "detail": "Open from Nasirabad to Khunjerab, as confirmed by DC Hunza at 11:54 AM on 2 January. There is heavy traffic at Nasirabad, and the Assistant Commissioner is at the site to regulate it. Snow chains are needed at most places.",
+   "asof": "2 Jan, 11:54 AM",
    "line": "kkh_u",
    "over": [
     "Gilgit",
@@ -333,6 +333,16 @@
    "status": "open",
    "detail": "Open for traffic, cleared by DDMA and C&W.",
    "asof": "31 Dec, 10:34 PM"
+  },
+  {
+   "district": "Ghizer",
+   "name": "Bilhanz road",
+   "status": "working",
+   "detail": "Blocked by a snow avalanche. GBDMA wheel excavator was sent early in the morning of 2 January to clear the road.",
+   "asof": "2 Jan, 12:15 PM",
+   "lat": 36.532,
+   "lon": 74.004,
+   "chg": "new"
   },
   {
    "district": "Hunza",
@@ -950,8 +960,22 @@
    "lat": 35.8216,
    "lon": 74.5506,
    "approx": true,
-   "detail": "KKH blocked near Pari Bangla by a fresh landslide.",
-   "response": "Reported by FWO at 11:39 AM on 2 January.",
+   "detail": "KKH blocked near Pari Bangla by a landslide, for traffic from both sides. Large rocks are lying on the road.",
+   "response": "In an emergency, travellers can use the old road across the river, from Alam Bridge to Danyor through Chamogarh, Jalalabad and Oshikhandass, about 33 km. Confirm the condition of this road before you start.",
+   "chg": "new"
+  },
+  {
+   "title": "Snow avalanche on the road at Bilhanz",
+   "district": "Ghizer",
+   "type": "Avalanche",
+   "status": "Responding",
+   "when": "2 Jan",
+   "place": "Bilhanz",
+   "lat": 36.532,
+   "lon": 74.004,
+   "approx": true,
+   "detail": "Road blocked by a snow avalanche at Bilhanz.",
+   "response": "GBDMA wheel excavator was sent early in the morning of 2 January to clear the road.",
    "chg": "new"
   },
   {
@@ -1466,6 +1490,7 @@
   [
    "Ghizer",
    [
+    "GBDMA wheel excavator sent to Bilhanz on 2 January to clear the road blocked by a snow avalanche.",
     "Gilgit–Shandur Road is open up to Barsat, and RADC is spreading sand on icy places.",
     "Tehsildar Phander visited Barsat and Teru on 1 January. NLC contractor has cleared the snow and traffic is normal. Medicines, medical staff and food stocks are available, and there is no emergency.",
     "All main and link roads of Tehsil Yasin cleared on 1 January. Nazbar road was completed by GBDMA tractor blade and Thoi road by C&W dozer.",
@@ -1478,7 +1503,7 @@
   [
    "Gilgit",
    [
-    "KKH blocked near Pari Bangla by a fresh landslide.",
+    "KKH blocked near Pari Bangla by a landslide, for traffic from both sides.",
     "DDMA Gilgit issued a rain and snow alert for 2 to 4 January. People of Naltar, Gasho, Pahote, Kargah, Bagrote, Haramosh, Bargo, Sharot, Jaglot Goro and Napura Basin should stay away from places with a risk of landslides or falling stones.",
     "Machinery being mobilized for Haramosh and Danyor B&R roads.",
     "All Juglot roads and about 16 km of Kargah road cleared.",
@@ -1554,6 +1579,7 @@
  ],
  "advice": [
   "KKH is blocked near Pari Bangla by a fresh landslide. Do not travel from Gilgit towards Juglot, Skardu, Astore or Chilas now.",
+  "In an emergency, travellers can use the old road across the river, from Alam Bridge to Danyor through Chamogarh, Jalalabad and Oshikhandass, about 33 km. Confirm the condition of this road before you start.",
   "KKH is open at Tatta Pani for light vehicles only, one way at a time. Wait for your turn at the site and follow the traffic staff. Do not stop in the slide area.",
   "Heavy vehicles should not travel to Tatta Pani until the road is opened for them.",
   "KKH to Hunza is open. Expect heavy traffic at Nasirabad, and use snow chains.",
@@ -2173,7 +2199,7 @@
   [
    "blocked",
    "KKH, Pari Bangla",
-   "Closed by a fresh landslide. Do not travel from Gilgit towards Juglot, Skardu, Astore or Chilas now."
+   "Closed by a landslide for traffic from both sides. In an emergency, travellers can use the old road across the river, from Alam Bridge to Danyor through Chamogarh, Jalalabad and Oshikhandass, about 33 km. Confirm the condition of this road before you start."
   ],
   [
    "blocked",
@@ -2266,6 +2292,17 @@
   },
   {
    "k": "travel",
+   "title": "Emergency road while KKH is closed near Pari Bangla",
+   "by": "Frontier Works Organization (FWO)",
+   "when": "Until KKH opens",
+   "points": [
+    "KKH blocked near Pari Bangla by a landslide, for traffic from both sides.",
+    "In an emergency, travellers can use the old road across the river, from Alam Bridge to Danyor through Chamogarh, Jalalabad and Oshikhandass, about 33 km.",
+    "Confirm the condition of this road before you start."
+   ]
+  },
+  {
+   "k": "travel",
    "title": "Jaglot–Skardu Road travel advisory",
    "by": "Frontier Works Organization (FWO)",
    "when": "For 2 January",
@@ -2316,6 +2353,186 @@
   "Do not use coal, wood stoves, gas heaters or generators in closed rooms. The gas can kill.",
   "Get medical help at once for strong shivering, numbness, confusion or unusual drowsiness in the cold.",
   "Keep food, drinking water, medicines, fuel, torches and batteries at home for possible road closures."
+ ],
+ "alt": [
+  {
+   "name": "Old road, Alam Bridge to Danyor",
+   "text": "For emergency use only. In an emergency, travellers can use the old road across the river, from Alam Bridge to Danyor through Chamogarh, Jalalabad and Oshikhandass, about 33 km. Confirm the condition of this road before you start.",
+   "line": [
+    [
+     74.5994,
+     35.7665
+    ],
+    [
+     74.5902,
+     35.772
+    ],
+    [
+     74.5871,
+     35.7731
+    ],
+    [
+     74.5803,
+     35.7723
+    ],
+    [
+     74.577,
+     35.7754
+    ],
+    [
+     74.5762,
+     35.7907
+    ],
+    [
+     74.5795,
+     35.7964
+    ],
+    [
+     74.5815,
+     35.797
+    ],
+    [
+     74.5804,
+     35.8001
+    ],
+    [
+     74.5743,
+     35.807
+    ],
+    [
+     74.5699,
+     35.8205
+    ],
+    [
+     74.5648,
+     35.8256
+    ],
+    [
+     74.5588,
+     35.828
+    ],
+    [
+     74.5573,
+     35.8287
+    ],
+    [
+     74.5446,
+     35.8344
+    ],
+    [
+     74.5401,
+     35.8413
+    ],
+    [
+     74.5428,
+     35.8436
+    ],
+    [
+     74.5363,
+     35.846
+    ],
+    [
+     74.5338,
+     35.849
+    ],
+    [
+     74.5303,
+     35.8584
+    ],
+    [
+     74.526,
+     35.8633
+    ],
+    [
+     74.5204,
+     35.8687
+    ],
+    [
+     74.4992,
+     35.8788
+    ],
+    [
+     74.4977,
+     35.8805
+    ],
+    [
+     74.492,
+     35.8874
+    ],
+    [
+     74.4871,
+     35.887
+    ],
+    [
+     74.4848,
+     35.8879
+    ],
+    [
+     74.4843,
+     35.8921
+    ],
+    [
+     74.4898,
+     35.9014
+    ],
+    [
+     74.485,
+     35.8969
+    ],
+    [
+     74.4708,
+     35.8886
+    ],
+    [
+     74.4643,
+     35.8855
+    ],
+    [
+     74.4583,
+     35.887
+    ],
+    [
+     74.4511,
+     35.8925
+    ],
+    [
+     74.4436,
+     35.8963
+    ],
+    [
+     74.441,
+     35.8964
+    ],
+    [
+     74.439,
+     35.8944
+    ],
+    [
+     74.4323,
+     35.8959
+    ],
+    [
+     74.429,
+     35.8953
+    ],
+    [
+     74.4153,
+     35.8991
+    ],
+    [
+     74.3995,
+     35.9099
+    ],
+    [
+     74.393,
+     35.9164
+    ],
+    [
+     74.3878,
+     35.9183
+    ]
+   ]
+  }
  ],
  "chg_weather": true
 }
