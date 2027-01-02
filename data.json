@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:28:00+05:00",
+ "updated": "2027-01-02T10:42:00+05:00",
  "headline": "KKH is blocked at Tatta Pani, avoid travel from Gilgit to Chilas. KKH to Hunza is open. Astore Valley Road is open for 4x4 vehicles only. Jaglot–Skardu Road is open from Gilgit to Skardu only, with snow chains and in the announced timings. Gilgit–Shandur Road is open up to Barsat.",
  "kpis": [
   [
@@ -28,8 +28,8 @@
    "district": "Major highways",
    "name": "Karakoram Highway, Shatial to Gilgit",
    "status": "blocked",
-   "detail": "Blocked at Tatta Pani by a landslide. Slide clearance work is in progress at the site. All necessary efforts are being made to restore traffic at the earliest.",
-   "asof": "2 Jan, 10:22 AM",
+   "detail": "Blocked at Tatta Pani by a landslide. Machinery is clearing the road, and blasting is about to be carried out. Loose material keeps sliding down from above as it is cleared. Likely to open between 2:30 and 4:30 PM on 2 January, if no more material falls.",
+   "asof": "2 Jan, 10:26 AM",
    "line": "kkh_l",
    "over": [
     "Diamer",
@@ -981,7 +981,7 @@
    "lon": 74.5548,
    "approx": true,
    "detail": "KKH blocked by a landslide.",
-   "response": "Slide clearance work is in progress at the site. All necessary efforts are being made to restore traffic at the earliest.",
+   "response": "Machinery is clearing the road, and blasting is about to be carried out. Loose material keeps sliding down from above as it is cleared. Likely to open between 2:30 and 4:30 PM on 2 January, if no more material falls.",
    "chg": "upd"
   },
   {
@@ -1389,6 +1389,7 @@
    "Astore",
    [
     "Chief Minister Gilgit-Baltistan visited Astore. Wheat, medicines and food stock will be delivered at once, and oxygen cylinders and doctors are being sent for the hospital. Heavy machinery will be sent to open the other valley roads, and restoration of the mobile network has been discussed with SCO.",
+    "Emergency declared in District Astore for one month from 28 December, for snow clearance, restoration of electricity and drinking water, life-saving medicines and relief items.",
     "Astore Valley Road reopened for 4x4 vehicles on the morning of 2 January, after GBDMA and other teams worked through the night at Khachik.",
     "4 dozers and 3 excavators on the Gilgit side. 2 tractors and 1 dozer expected by 1 January.",
     "Tractors and GBDMA excavator clearing Astore HQ area and mohalla roads.",
@@ -1401,7 +1402,7 @@
   [
    "Diamer",
    [
-    "KKH blocked at Tatta Pani by a landslide. Slide clearance work is in progress at the site.",
+    "KKH blocked at Tatta Pani by a landslide. Machinery is clearing the road, and blasting is about to be carried out. Likely to open between 2:30 and 4:30 PM on 2 January, if no more material falls.",
     "Gini road fully open, 12 valley roads partly open and 3 blocked.",
     "13 machines deployed on the valley roads on 1 January.",
     "7 of 10 electricity complaints resolved, 3 under process.",
@@ -1512,7 +1513,7 @@
   ]
  ],
  "advice": [
-  "Do not travel between Chilas and Gilgit now. KKH is blocked at Tatta Pani.",
+  "Do not travel between Chilas and Gilgit now. KKH is blocked at Tatta Pani, and blasting work is involved, so keep away from the site.",
   "KKH to Hunza is open. Expect heavy traffic at Nasirabad, and use snow chains.",
   "Do not travel to Chapursan now. The valley road is blocked near Charjasing.",
   "Do not leave home for Skardu before the travel timings are announced. Jaglot–Skardu Road is open only from Gilgit to Skardu on 2 January.",
@@ -2117,7 +2118,7 @@
   [
    "blocked",
    "KKH, Tatta Pani",
-   "Closed by a landslide. Avoid travel from Gilgit to Chilas."
+   "Closed by a landslide. Likely to open between 2:30 and 4:30 PM on 2 January, if no more material falls."
   ],
   [
    "blocked",
