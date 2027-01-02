@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T12:41:00+05:00",
- "headline": "KKH is open near Pari Bangla for one way traffic, after heavy boulders fell on the road. KKH is open at Tatta Pani for light vehicles only, one way at a time. KKH to Hunza is open. Astore Valley Road is open for 4x4 vehicles only. Jaglot–Skardu Road is open towards Skardu only, with snow chains. Gilgit–Shandur Road is open up to Barsat.",
+ "updated": "2027-01-02T18:47:00+05:00",
+ "headline": "KKH is open near Pari Bangla, after the boulders on the road were cleared for traffic. KKH is open at Tatta Pani for light vehicles only, one way at a time. KKH to Hunza is open. Astore Valley Road is open for 4x4 vehicles only. Jaglot–Skardu Road is open towards Skardu only, with snow chains. Gilgit–Shandur Road is open up to Barsat.",
  "kpis": [
   [
    "4",
@@ -28,8 +28,8 @@
    "district": "Major highways",
    "name": "Karakoram Highway, Shatial to Gilgit",
    "status": "working",
-   "detail": "Open near Pari Bangla for one way traffic, after heavy boulders fell on the road. At Tatta Pani, the landslide has been cleared for light vehicles only, one way at a time. Traffic is being managed at the site.",
-   "asof": "2 Jan, 12:39 PM",
+   "detail": "Open near Pari Bangla since the afternoon of 2 January. At Tatta Pani, the landslide has been cleared for light vehicles only, one way at a time. Traffic is being managed at the site.",
+   "asof": "2 Jan, 1:09 PM",
    "line": "kkh_l",
    "over": [
     "Diamer",
@@ -39,45 +39,34 @@
     "Chilas to Darel",
     "Chilas to Tangir"
    ],
-   "slow": [
-    {
-     "at": [
-      74.5548,
-      35.4751
-     ],
-     "m": "KKH is open at Tatta Pani for light vehicles only, one way at a time."
-    },
-    {
-     "at": [
-      74.5506,
-      35.8216
-     ],
-     "m": "KKH is open near Pari Bangla for one way traffic, after heavy boulders fell on the road."
-    }
-   ],
-   "chg": "upd",
-   "was": "blocked"
+   "slow": {
+    "at": [
+     74.5548,
+     35.4751
+    ],
+    "m": "KKH is open at Tatta Pani for light vehicles only, one way at a time."
+   },
+   "chg": "upd"
   },
   {
    "district": "Major highways",
    "name": "Karakoram Highway, Gilgit to Khunjerab",
    "status": "open",
-   "detail": "Open from Nasirabad to Khunjerab, as confirmed by DC Hunza at 11:54 AM on 2 January. There is heavy traffic at Nasirabad, and the Assistant Commissioner is at the site to regulate it. Snow chains are needed at most places.",
-   "asof": "2 Jan, 11:54 AM",
+   "detail": "Open in the whole of Hunza, as reported by AD GBDMA Hunza at 4:08 PM on 2 January. Light snowfall has started, so use snow chains.",
+   "asof": "2 Jan, 4:08 PM",
    "line": "kkh_u",
    "over": [
     "Gilgit",
     "Nagar",
     "Hunza"
    ],
-   "chg": "upd",
-   "was": "blocked"
+   "chg": "upd"
   },
   {
    "district": "Major highways",
    "name": "Jaglot–Skardu Road, Juglot to Dambudas",
    "status": "open",
-   "detail": "Open. On 2 January, traffic is allowed only from Gilgit to Skardu. Travel from Skardu to Gilgit is not allowed. Snow chains are mandatory for every vehicle. Open for the full day on 2 January. The road is icy. KKH near Pari Bangla is open for one way traffic, so allow extra time.",
+   "detail": "Open. On 2 January, traffic is allowed only from Gilgit to Skardu. Travel from Skardu to Gilgit is not allowed. Snow chains are mandatory for every vehicle. Open for the full day on 2 January. The road is icy.",
    "asof": "2 Jan, 11:39 AM",
    "line": "jsr_open",
    "over": [
@@ -98,7 +87,7 @@
    "district": "Major highways",
    "name": "Jaglot–Skardu Road, Dambudas to Skardu",
    "status": "open",
-   "detail": "FWO has cleared the avalanches at Basho and the road is open up to Skardu. On 2 January, traffic is allowed only from Gilgit to Skardu. Travel from Skardu to Gilgit is not allowed. Snow chains are mandatory for every vehicle. Open for the full day on 2 January. The road is icy. Priority entry from Dambudas to Skardu is for stranded people, food, fuel, essential and relief supplies, and passenger transport. KKH near Pari Bangla is open for one way traffic, so allow extra time.",
+   "detail": "FWO has cleared the avalanches at Basho and the road is open up to Skardu. On 2 January, traffic is allowed only from Gilgit to Skardu. Travel from Skardu to Gilgit is not allowed. Snow chains are mandatory for every vehicle. Open for the full day on 2 January. The road is icy. Priority entry from Dambudas to Skardu is for stranded people, food, fuel, essential and relief supplies, and passenger transport.",
    "asof": "2 Jan, 11:39 AM",
    "line": "jsr",
    "over": [
@@ -136,9 +125,7 @@
    "over": [
     "Astore"
    ],
-   "cond": "Only 4x4 vehicles can travel.",
-   "chg": "upd",
-   "was": "blocked"
+   "cond": "Only 4x4 vehicles can travel."
   },
   {
    "district": "Astore",
@@ -190,11 +177,12 @@
    "district": "Gilgit",
    "name": "Kargah road",
    "status": "open",
-   "detail": "About 16 km completely cleared.",
-   "asof": "31 Dec, 9:05 PM",
+   "detail": "About 16 km completely cleared. Snow clearance continued on 2 January, monitored on site by the Secretary C&W.",
+   "asof": "2 Jan, 2:32 PM",
    "lat": 35.92,
    "lon": 74.22,
-   "line": "kargah"
+   "line": "kargah",
+   "chg": "upd"
   },
   {
    "district": "Gilgit",
@@ -209,11 +197,12 @@
    "district": "Gilgit",
    "name": "Naltar road",
    "status": "working",
-   "detail": "Machinery mobilized.",
-   "asof": "30 Dec",
+   "detail": "Snow clearance is in progress.",
+   "asof": "2 Jan, 2:34 PM",
    "lat": 36.16,
    "lon": 74.18,
-   "line": "naltar"
+   "line": "naltar",
+   "chg": "upd"
   },
   {
    "district": "Gilgit",
@@ -242,8 +231,7 @@
    "asof": "1 Jan, 10:11 PM",
    "lat": 36.37,
    "lon": 73.33,
-   "line": "yasin",
-   "chg": "upd"
+   "line": "yasin"
   },
   {
    "district": "Ghizer",
@@ -262,8 +250,7 @@
    "detail": "Snow clearance completed by GBDMA tractor blade.",
    "asof": "1 Jan, 10:11 PM",
    "lat": 36.36,
-   "lon": 73.27,
-   "chg": "upd"
+   "lon": 73.27
   },
   {
    "district": "Ghizer",
@@ -327,8 +314,7 @@
    "name": "Thoi road, Yasin",
    "status": "open",
    "detail": "Snow clearance completed by C&W dozer.",
-   "asof": "1 Jan, 10:11 PM",
-   "chg": "upd"
+   "asof": "1 Jan, 10:11 PM"
   },
   {
    "district": "Ghizer",
@@ -344,8 +330,7 @@
    "detail": "Blocked by a snow avalanche. GBDMA wheel excavator was sent early in the morning of 2 January to clear the road.",
    "asof": "2 Jan, 12:15 PM",
    "lat": 36.532,
-   "lon": 74.004,
-   "chg": "new"
+   "lon": 74.004
   },
   {
    "district": "Hunza",
@@ -359,12 +344,14 @@
   {
    "district": "Hunza",
    "name": "Chapursan Valley road",
-   "status": "blocked",
-   "detail": "Blocked by a landslide near Charjasing. Heavy machinery will be deployed after assessment.",
-   "asof": "1 Jan, 5:16 PM",
+   "status": "open",
+   "detail": "Open for traffic. Landslide debris at km 6 cleared by C&W 4x4 tractor blade on the morning of 2 January.",
+   "asof": "2 Jan, 4:08 PM",
    "lat": 36.83,
    "lon": 74.55,
-   "line": "chapursan"
+   "line": "chapursan",
+   "chg": "upd",
+   "was": "blocked"
   },
   {
    "district": "Hunza",
@@ -390,8 +377,8 @@
    "district": "Nagar",
    "name": "Hisper Valley road",
    "status": "blocked",
-   "detail": "Blocked by a landslide at BLTP portion. C&W tractor blade will start clearance on the morning of 2 January.",
-   "asof": "1 Jan, 8:57 PM",
+   "detail": "Blocked by a landslide at BLTP portion. Heavy boulders have to be blasted. Tractor blade and blasting material were moved to the site on the morning of 2 January.",
+   "asof": "2 Jan, 5:00 PM",
    "lat": 36.172,
    "lon": 74.994,
    "line": "hisper",
@@ -400,49 +387,56 @@
   {
    "district": "Nagar",
    "name": "Hoper Valley road",
-   "status": "partial",
-   "detail": "Open only for 4x4 vehicles.",
-   "asof": "31 Dec, 9:05 PM",
+   "status": "open",
+   "detail": "Open for traffic.",
+   "asof": "2 Jan, 5:00 PM",
    "lat": 36.222,
    "lon": 74.78,
-   "line": "hoper"
+   "line": "hoper",
+   "chg": "upd",
+   "was": "partial"
   },
   {
    "district": "Nagar",
    "name": "Miacher Valley road",
-   "status": "working",
-   "detail": "C&W machinery working on the road.",
-   "asof": "31 Dec, 9:05 PM",
+   "status": "open",
+   "detail": "Open for traffic.",
+   "asof": "2 Jan, 5:00 PM",
    "lat": 36.247,
    "lon": 74.57,
-   "line": "miacher"
+   "line": "miacher",
+   "chg": "upd",
+   "was": "working"
   },
   {
    "district": "Nagar",
    "name": "Nagar Khas road",
-   "status": "partial",
-   "detail": "Upper Nagar Khas road is open only for 4x4 vehicles.",
-   "asof": "31 Dec, 9:05 PM",
+   "status": "open",
+   "detail": "Open for traffic. Blockade cleared by B&R tractor blade.",
+   "asof": "2 Jan, 5:00 PM",
    "lat": 36.262,
    "lon": 74.74,
-   "line": "nagark"
+   "line": "nagark",
+   "chg": "upd",
+   "was": "partial"
   },
   {
    "district": "Nagar",
    "name": "Pissan Valley road",
    "status": "open",
-   "detail": "Open for traffic.",
-   "asof": "30 Dec, 7:24 PM",
+   "detail": "Pissan and Minapin road is open. Soil is being spread on snow-covered patches.",
+   "asof": "2 Jan, 5:00 PM",
    "lat": 36.25,
    "lon": 74.518,
-   "line": "pissan"
+   "line": "pissan",
+   "chg": "upd"
   },
   {
    "district": "Nagar",
    "name": "Chaprote Valley road",
    "status": "open",
    "detail": "Open for traffic.",
-   "asof": "30 Dec, 7:24 PM",
+   "asof": "2 Jan, 5:00 PM",
    "lat": 36.27,
    "lon": 74.266,
    "line": "chaprote"
@@ -451,18 +445,19 @@
    "district": "Nagar",
    "name": "Bar Valley road",
    "status": "open",
-   "detail": "Open for traffic.",
-   "asof": "30 Dec, 7:24 PM",
+   "detail": "Open for traffic. Debris cleared by GBDMA tractor on the morning of 2 January.",
+   "asof": "2 Jan, 5:00 PM",
    "lat": 36.386,
    "lon": 74.282,
-   "line": "bar"
+   "line": "bar",
+   "chg": "upd"
   },
   {
    "district": "Nagar",
    "name": "Dadimal Valley road",
    "status": "open",
-   "detail": "Lower Dadimal, Gamadaas and Tishot link roads cleared by GBDMA tractor bucket and connected with Shahrah-e-Nagar.",
-   "asof": "1 Jan, 10:09 PM",
+   "detail": "Open for traffic.",
+   "asof": "2 Jan, 5:00 PM",
    "lat": 36.253,
    "lon": 74.586,
    "chg": "upd"
@@ -472,7 +467,7 @@
    "name": "Fekher Valley road",
    "status": "open",
    "detail": "Open for traffic.",
-   "asof": "30 Dec, 7:24 PM",
+   "asof": "2 Jan, 5:00 PM",
    "lat": 36.268,
    "lon": 74.612,
    "line": "fekher"
@@ -490,8 +485,7 @@
    "km": [
     15,
     24
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -506,8 +500,7 @@
    "km": [
     15,
     25
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -522,8 +515,7 @@
    "km": [
     12,
     20
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -538,8 +530,7 @@
    "km": [
     25,
     28
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -553,8 +544,7 @@
    "km": [
     17,
     35
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -564,8 +554,7 @@
    "asof": "1 Jan, 5:30 PM",
    "eta": "3 days from 1 Jan",
    "lat": 35.43,
-   "lon": 74.21,
-   "chg": "upd"
+   "lon": 74.21
   },
   {
    "district": "Diamer",
@@ -580,8 +569,7 @@
    "km": [
     28,
     48
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -596,8 +584,7 @@
    "km": [
     30,
     40
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -611,8 +598,7 @@
    "km": [
     12,
     25
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -626,8 +612,7 @@
    "km": [
     10,
     15
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -641,8 +626,7 @@
    "km": [
     12,
     18
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -657,9 +641,7 @@
    "km": [
     7,
     18
-   ],
-   "chg": "upd",
-   "was": "partial"
+   ]
   },
   {
    "district": "Diamer",
@@ -674,8 +656,7 @@
    "km": [
     2,
     12
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Diamer",
@@ -688,9 +669,7 @@
    "km": [
     7,
     7
-   ],
-   "chg": "upd",
-   "was": "partial"
+   ]
   },
   {
    "district": "Diamer",
@@ -832,9 +811,7 @@
    "block": [
     75.535,
     35.654
-   ],
-   "chg": "upd",
-   "was": "open"
+   ]
   },
   {
    "district": "Shigar",
@@ -844,8 +821,7 @@
    "asof": "2 Jan, 12:00 AM",
    "lat": 35.6819,
    "lon": 75.8179,
-   "line": "askole",
-   "chg": "upd"
+   "line": "askole"
   },
   {
    "district": "Shigar",
@@ -861,9 +837,7 @@
    "status": "partial",
    "detail": "Open up to Chutran and Basha Valley section. Restoration is in progress from there to Arandu.",
    "asof": "2 Jan, 12:00 AM",
-   "line": "basha",
-   "chg": "upd",
-   "was": "blocked"
+   "line": "basha"
   },
   {
    "district": "Shigar",
@@ -897,8 +871,7 @@
    "status": "open",
    "detail": "Open from Chumdu RCC Bridge to Khaplu. The road is snowy and slippery, and mud is being spread.",
    "asof": "1 Jan, 9:48 PM",
-   "line": "siachen2",
-   "chg": "upd"
+   "line": "siachen2"
   },
   {
    "district": "Ghanche",
@@ -906,8 +879,7 @@
    "status": "open",
    "detail": "Open from Khaplu up to Dumsum.",
    "asof": "1 Jan, 9:48 PM",
-   "line": "mash1",
-   "chg": "upd"
+   "line": "mash1"
   },
   {
    "district": "Ghanche",
@@ -915,41 +887,39 @@
    "status": "partial",
    "detail": "Open up to Dumsum. Restoration is in progress towards Hushe.",
    "asof": "1 Jan, 9:48 PM",
-   "line": "mash2",
-   "chg": "upd",
-   "was": "working"
+   "line": "mash2"
   },
   {
    "district": "Ghanche",
    "name": "Khaplu to Frano",
    "status": "open",
    "asof": "1 Jan, 9:48 PM",
-   "detail": "Open up to Frano, the last village. Mud is being spread on slippery parts.",
-   "chg": "new"
+   "detail": "Open up to Frano, the last village. Mud is being spread on slippery parts."
   },
   {
    "district": "Ghanche",
    "name": "Thalay, Kondus and Saltoro valley roads",
    "status": "working",
    "asof": "1 Jan, 9:48 PM",
-   "detail": "Restoration in progress. Thagas to Kondus is being cleared for the third day by GBDMA and C&W.",
-   "chg": "new"
+   "detail": "Restoration in progress. Thagas to Kondus is being cleared for the third day by GBDMA and C&W."
   },
   {
    "district": "Kharmang",
    "name": "Mehdiabad to Kharmang Khas",
    "status": "open",
-   "detail": "Both avalanches, at Bong Bong Pari and Kharmang Khas, cleared by GBDMA machinery. Road restored for traffic.",
-   "asof": "1 Jan, 12:20 AM",
-   "line": "khm1"
+   "detail": "Main Kargil road is open up to Chamar Bridge. GBDMA wheel excavator is widening the road from Mehdiabad check post towards Gahori for two-way traffic.",
+   "asof": "2 Jan, 3:15 PM",
+   "line": "khm1",
+   "chg": "upd"
   },
   {
    "district": "Kharmang",
    "name": "Beyond Kharmang Khas",
    "status": "partial",
-   "detail": "Main Kargil road restored from Mehdiabad to Baghicha. About 400 feet of debris cleared at Kharmang Khas. Clearance beyond Baghicha planned for 1 January. Avoid unnecessary travel.",
-   "asof": "31 Dec, 6:43 PM",
-   "line": "khm2"
+   "detail": "Main Kargil road is open up to Chamar Bridge. Work is in progress up to Gangani with a wheel dozer hired by C&W.",
+   "asof": "2 Jan, 3:15 PM",
+   "line": "khm2",
+   "chg": "upd"
   }
  ],
  "incidents": [
@@ -957,15 +927,16 @@
    "title": "Fresh landslide on KKH near Pari Bangla",
    "district": "Gilgit",
    "type": "Landslide",
-   "status": "Responding",
+   "status": "Closed",
    "when": "2 Jan",
    "place": "Pari Bangla",
    "lat": 35.8216,
    "lon": 74.5506,
    "approx": true,
    "detail": "Heavy boulders fell on KKH near Pari Bangla.",
-   "response": "The road is open for one way traffic.",
-   "chg": "new"
+   "response": "Open for traffic since the afternoon of 2 January. Some boulders are still on the side of the road.",
+   "chg": "upd",
+   "was": "Responding"
   },
   {
    "title": "Snow avalanche on the road at Bilhanz",
@@ -978,8 +949,7 @@
    "lon": 74.004,
    "approx": true,
    "detail": "Road blocked by a snow avalanche at Bilhanz.",
-   "response": "GBDMA wheel excavator was sent early in the morning of 2 January to clear the road.",
-   "chg": "new"
+   "response": "GBDMA wheel excavator was sent early in the morning of 2 January to clear the road."
   },
   {
    "title": "Rock fall, 1 life lost",
@@ -992,8 +962,7 @@
    "lon": 74.21,
    "approx": true,
    "detail": "1 female died after being hit by a rock fall at Gais Bala.",
-   "response": "Reported by the District Control Room Diamer on 1 January.",
-   "chg": "new"
+   "response": "Reported by the District Control Room Diamer on 1 January."
   },
   {
    "title": "Landslide between Thandoro and Haiderabad",
@@ -1006,18 +975,19 @@
    "lon": 75.535,
    "approx": true,
    "detail": "Two slides blocked the road between 6:00 and 7:00 PM on 1 January.",
-   "response": "Clearance to start on the morning of 2 January.",
-   "chg": "new"
+   "response": "Clearance to start on the morning of 2 January."
   },
   {
    "title": "Landslide on Chapursan Valley road",
    "district": "Hunza",
    "type": "Landslide",
-   "status": "Reported",
+   "status": "Closed",
    "when": "1 Jan",
    "place": "Near Charjasing",
-   "detail": "Blocked by a landslide near Charjasing. Reported by Chairman LSO.",
-   "response": "Heavy machinery will be deployed after assessment."
+   "detail": "Blocked by about 70 feet of debris, 6 to 7 feet high.",
+   "response": "Landslide debris at km 6 cleared by C&W 4x4 tractor blade on the morning of 2 January.",
+   "chg": "upd",
+   "was": "Reported"
   },
   {
    "title": "Landslide on KKH at Chikas",
@@ -1030,9 +1000,7 @@
    "lon": 74.5465,
    "approx": true,
    "detail": "KKH blocked by a landslide near PC Legacy Hotel. The slide is about 200 feet long and 12 to 15 feet high.",
-   "response": "Boulders blasted and debris cleared by FWO and GBDMA machinery. Road opened around midnight on 1 January.",
-   "chg": "upd",
-   "was": "Responding"
+   "response": "Boulders blasted and debris cleared by FWO and GBDMA machinery. Road opened around midnight on 1 January."
   },
   {
    "title": "Landslide on KKH at Tatta Pani",
@@ -1045,8 +1013,7 @@
    "lon": 74.5548,
    "approx": true,
    "detail": "KKH blocked by a landslide.",
-   "response": "Landslide cleared for light vehicles only, one way at a time. Traffic is being managed at the site.",
-   "chg": "upd"
+   "response": "Landslide cleared for light vehicles only, one way at a time. Traffic is being managed at the site."
   },
   {
    "title": "Avalanche on Jaglot–Skardu Road",
@@ -1135,8 +1102,7 @@
      "lat": 35.421537,
      "lon": 74.820571
     }
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "title": "Resident stranded in snow, now under care",
@@ -1380,7 +1346,7 @@
    "4 to 5 in"
   ]
  ],
- "snow_note": "Depth reported up to 27 December. Bars show the upper figure of each range. On 31 December, Hunza reported 1 to 2 inches of new snow at Aliabad and 4 to 5 inches at Gulmit and upper areas.",
+ "snow_note": "Depth reported up to 27 December. Bars show the upper figure of each range. On 31 December, Hunza reported 1 to 2 inches of new snow at Aliabad and 4 to 5 inches at Gulmit and upper areas. Snowfall started on the afternoon of 2 January. It is heavy in Skardu, and light in Hunza, Kharmang and upper Nagar.",
  "weather": {
   "issued": "PMD, 2 January, 5:30 PM",
   "text": "Very cold and cloudy with rain and snow at intervals on Saturday night, 2 January, and Sunday, 3 January. Moderate to heavy snowfall is likely at some places. PMD warning: light to moderate rain and snow from tonight, 2 January, to 4 January may cause slippery roads, road blockages and landslides. Advisories for the same dates issued for Ghanche, Kharmang, Ghizer and Diamer.",
@@ -1452,6 +1418,7 @@
   [
    "Astore",
    [
+    "GBDMA Headquarters sent 1,000 litres of diesel, 2 batteries and 60 litres of hydraulic oil for the heavy machinery in Astore on 2 January.",
     "Chief Minister Gilgit-Baltistan visited Astore. Wheat, medicines and food stock will be delivered at once, and oxygen cylinders and doctors are being sent for the hospital. Heavy machinery will be sent to open the other valley roads, and restoration of the mobile network has been discussed with SCO.",
     "Emergency declared in District Astore for one month from 28 December, for snow clearance, restoration of electricity and drinking water, life-saving medicines and relief items.",
     "Astore Valley Road reopened for 4x4 vehicles on the morning of 2 January, after GBDMA and other teams worked through the night at Khachik.",
@@ -1482,6 +1449,7 @@
   [
    "Ghanche",
    [
+    "GBDMA Headquarters sent a wheel loader blade for Ghanche on 2 January.",
     "Khaplu to Chumdu RCC Bridge, Khaplu to Frano and Khaplu to Dumsum are open. Mud is being spread on slippery parts.",
     "Hushe, Thalay, Kondus and Saltoro roads under restoration. Thagas to Kondus is being cleared for the third day by GBDMA and C&W.",
     "Foreign tourist safely rescued from Hushe Valley by Rescue 1122, Police and the district administration.",
@@ -1506,7 +1474,8 @@
   [
    "Gilgit",
    [
-    "Heavy boulders fell on KKH near Pari Bangla. The road is open for one way traffic.",
+    "Heavy boulders fell on KKH near Pari Bangla. Open for traffic since the afternoon of 2 January.",
+    "Snow clearance in progress on Kargah and Naltar roads on 2 January, monitored on site by the Secretary C&W.",
     "DDMA Gilgit issued a rain and snow alert for 2 to 4 January. People of Naltar, Gasho, Pahote, Kargah, Bagrote, Haramosh, Bargo, Sharot, Jaglot Goro and Napura Basin should stay away from places with a risk of landslides or falling stones.",
     "Machinery being mobilized for Haramosh and Danyor B&R roads.",
     "All Juglot roads and about 16 km of Kargah road cleared.",
@@ -1517,9 +1486,9 @@
   [
    "Hunza",
    [
+    "KKH is open in Hunza. Light snowfall has started, so use snow chains.",
+    "Chapursan Valley road is open. Landslide debris at km 6 cleared by C&W 4x4 tractor blade on the morning of 2 January.",
     "KKH opened at Nasirabad around midnight on 1 January, after the slide at Chikas was cleared.",
-    "Assistant Commissioner Aliabad is at the site to regulate the heavy traffic.",
-    "Chapursan Valley road blocked by a landslide near Charjasing. Heavy machinery will be deployed after assessment.",
     "DC Hunza and AD GBDMA visited Sost and Chapursan on 31 December and checked FWO snow clearance from Gulmit to Sost.",
     "In Chapursan they visited Shehrsabz and Shitmerg villages and met the elders, Local Council and Disaster Committee.",
     "15 prefabricated shelters completed in Chapursan and families shifted.",
@@ -1532,6 +1501,10 @@
   [
    "Kharmang",
    [
+    "Main Kargil road is open up to Chamar Bridge. Work is in progress up to Gangani with a wheel dozer hired by C&W.",
+    "GBDMA wheel excavator is widening the road from Mehdiabad check post towards Gahori for two-way traffic.",
+    "GBDMA Headquarters moved a wheel loader with a blade to Kharmang on 2 January.",
+    "Light snowfall continues.",
     "Both avalanches on the main Kargil road cleared and the road restored for traffic.",
     "GBDMA tractor bucket working at Ahmedabad on the main Kargil road for the last 4 days.",
     "150 personnel deployed with machinery for snow clearance.",
@@ -1543,10 +1516,13 @@
   [
    "Nagar",
    [
+    "All main valley roads of Nagar are open, except Hisper.",
+    "Hisper Valley road is blocked at BLTP portion. Heavy boulders have to be blasted. Tractor blade and blasting material were moved to the site on the morning of 2 January.",
+    "GBDMA tractor cleared Bar Valley road, and B&R tractor blade cleared Nagar Khas, on 2 January.",
+    "Soil is being spread on snow-covered patches at Pissan and Minapin and on KKH, and a tractor trolley was sent to Fekher for the same work.",
+    "Generator set installed at Sumayar Power House with GBDMA crane.",
+    "Snowfall has started in the upper areas of the district.",
     "GBDMA tractor bucket cleared the link roads of Gamadaas, Tishot and Lower Dadimal on 1 January and connected them with Shahrah-e-Nagar.",
-    "1 MW generator set moving to Sumayar on 31 December, with GBDMA crane, flat body and tractor blade.",
-    "Hisper Valley road is blocked at BLTP portion. C&W tractor blade will start clearance on the morning of 2 January.",
-    "Most link roads open. Hoper and upper Nagar Khas roads only for 4x4 vehicles.",
     "6 machines and about 150 road workers available."
    ]
   ],
@@ -1568,6 +1544,8 @@
   [
    "Skardu",
    [
+    "Heavy snowfall started in Skardu on the afternoon of 2 January.",
+    "GBDMA Headquarters sent a wheel loader blade for Skardu, and relief items for Baltistan Division, on 2 January.",
     "Skardu Airport runway is fully cleared of snow. Flights cannot operate yet because of ice on the runway.",
     "Priority entry from Dambudas to Skardu is for stranded people, food, fuel, essential and relief supplies, and passenger transport.",
     "FWO has cleared the avalanches at Basho, and Jaglot–Skardu Road is open up to Skardu. 3 wheel loaders, 2 of C&W and 1 of GBDMA, were deployed to help FWO.",
@@ -1581,13 +1559,13 @@
   ]
  ],
  "advice": [
-  "KKH is open near Pari Bangla for one way traffic, after heavy boulders fell on the road. Drive slowly, wait for your turn and do not stop in the slide area.",
-  "In an emergency, travellers can use the old road across the river, from Alam Bridge to Danyor through Chamogarh, Jalalabad and Oshikhandass, about 33 km. Confirm the condition of this road before you start.",
+  "Snowfall started on the afternoon of 2 January. It is heavy in Skardu, and light in Hunza, Kharmang and upper Nagar. Avoid travel tonight unless it is urgent.",
+  "KKH is open near Pari Bangla, after the boulders on the road were cleared for traffic. Drive slowly and do not stop in the slide area.",
   "KKH is open at Tatta Pani for light vehicles only, one way at a time. Wait for your turn at the site and follow the traffic staff. Do not stop in the slide area.",
   "Heavy vehicles should not travel to Tatta Pani until the road is opened for them.",
-  "KKH to Hunza is open. Expect heavy traffic at Nasirabad, and use snow chains.",
-  "Do not travel to Chapursan now. The valley road is blocked near Charjasing.",
-  "Jaglot–Skardu Road is open for the full day on 2 January, only towards Skardu. KKH near Pari Bangla is open for one way traffic, so allow extra time.",
+  "KKH to Hunza is open. Light snowfall has started, so use snow chains.",
+  "Jaglot–Skardu Road is open for the full day on 2 January, only towards Skardu.",
+  "Do not travel to Hisper now. The valley road is blocked by a landslide.",
   "Do not start from Skardu for Gilgit on 2 January. Traffic in this direction is not allowed.",
   "Only 4x4 vehicles can travel to Astore. Do not stop in the Khachik area, as more avalanches are possible.",
   "Do not travel beyond Thandoro in Shigar. All traffic is banned in Shigar between 5:00 PM and 10:00 AM.",
@@ -1738,8 +1716,7 @@
      "kind": "C&W tractor",
      "road": "Bunar Valley road"
     }
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Astore",
@@ -1835,8 +1812,7 @@
      "n": 5,
      "kind": "3 DDMA, 1 C&W and 1 hired machine"
     }
-   ],
-   "chg": "upd"
+   ]
   },
   {
    "district": "Ghanche",
@@ -2205,9 +2181,9 @@
    "Closed by a landslide between Thandoro and Haiderabad."
   ],
   [
-   "working",
-   "KKH, Pari Bangla",
-   "Heavy boulders fell on the road. Open for one way traffic."
+   "blocked",
+   "Hisper Valley road",
+   "Closed by a landslide. Blasting is needed to clear it."
   ],
   [
    "working",
@@ -2217,7 +2193,7 @@
   [
    "working",
    "Jaglot–Skardu Road",
-   "Open towards Skardu only, with snow chains. KKH near Pari Bangla is open for one way traffic, so allow extra time."
+   "Open towards Skardu only, with snow chains."
   ],
   [
    "working",
@@ -2226,8 +2202,13 @@
   ],
   [
    "open",
+   "KKH, Pari Bangla",
+   "Open for traffic since the afternoon of 2 January. Drive slowly and do not stop in the slide area."
+  ],
+  [
+   "open",
    "KKH, Gilgit to Hunza",
-   "Open. Heavy traffic at Nasirabad."
+   "Open. Light snowfall has started, so use snow chains."
   ],
   [
    "open",
@@ -2296,24 +2277,11 @@
   },
   {
    "k": "travel",
-   "title": "KKH near Pari Bangla and the old road for emergencies",
-   "by": "Frontier Works Organization (FWO)",
-   "when": "Until KKH is fully open",
-   "points": [
-    "KKH is open near Pari Bangla for one way traffic, after heavy boulders fell on the road.",
-    "Drive slowly, wait for your turn and do not stop in the slide area.",
-    "In an emergency, travellers can use the old road across the river, from Alam Bridge to Danyor through Chamogarh, Jalalabad and Oshikhandass, about 33 km.",
-    "Confirm the condition of this road before you start."
-   ]
-  },
-  {
-   "k": "travel",
    "title": "Jaglot–Skardu Road travel advisory",
    "by": "Frontier Works Organization (FWO)",
    "when": "For 2 January",
    "points": [
     "Jaglot–Skardu Road is open for the full day on 2 January, only towards Skardu.",
-    "KKH near Pari Bangla is open for one way traffic, so allow extra time.",
     "Travel from Skardu to Gilgit is not allowed.",
     "Snow chains are mandatory for every vehicle.",
     "Drive slowly, keep a long gap and avoid hard braking."
@@ -2359,185 +2327,5 @@
   "Get medical help at once for strong shivering, numbness, confusion or unusual drowsiness in the cold.",
   "Keep food, drinking water, medicines, fuel, torches and batteries at home for possible road closures."
  ],
- "alt": [
-  {
-   "name": "Old road, Alam Bridge to Danyor",
-   "text": "For emergency use only. In an emergency, travellers can use the old road across the river, from Alam Bridge to Danyor through Chamogarh, Jalalabad and Oshikhandass, about 33 km. Confirm the condition of this road before you start.",
-   "line": [
-    [
-     74.5994,
-     35.7665
-    ],
-    [
-     74.5902,
-     35.772
-    ],
-    [
-     74.5871,
-     35.7731
-    ],
-    [
-     74.5803,
-     35.7723
-    ],
-    [
-     74.577,
-     35.7754
-    ],
-    [
-     74.5762,
-     35.7907
-    ],
-    [
-     74.5795,
-     35.7964
-    ],
-    [
-     74.5815,
-     35.797
-    ],
-    [
-     74.5804,
-     35.8001
-    ],
-    [
-     74.5743,
-     35.807
-    ],
-    [
-     74.5699,
-     35.8205
-    ],
-    [
-     74.5648,
-     35.8256
-    ],
-    [
-     74.5588,
-     35.828
-    ],
-    [
-     74.5573,
-     35.8287
-    ],
-    [
-     74.5446,
-     35.8344
-    ],
-    [
-     74.5401,
-     35.8413
-    ],
-    [
-     74.5428,
-     35.8436
-    ],
-    [
-     74.5363,
-     35.846
-    ],
-    [
-     74.5338,
-     35.849
-    ],
-    [
-     74.5303,
-     35.8584
-    ],
-    [
-     74.526,
-     35.8633
-    ],
-    [
-     74.5204,
-     35.8687
-    ],
-    [
-     74.4992,
-     35.8788
-    ],
-    [
-     74.4977,
-     35.8805
-    ],
-    [
-     74.492,
-     35.8874
-    ],
-    [
-     74.4871,
-     35.887
-    ],
-    [
-     74.4848,
-     35.8879
-    ],
-    [
-     74.4843,
-     35.8921
-    ],
-    [
-     74.4898,
-     35.9014
-    ],
-    [
-     74.485,
-     35.8969
-    ],
-    [
-     74.4708,
-     35.8886
-    ],
-    [
-     74.4643,
-     35.8855
-    ],
-    [
-     74.4583,
-     35.887
-    ],
-    [
-     74.4511,
-     35.8925
-    ],
-    [
-     74.4436,
-     35.8963
-    ],
-    [
-     74.441,
-     35.8964
-    ],
-    [
-     74.439,
-     35.8944
-    ],
-    [
-     74.4323,
-     35.8959
-    ],
-    [
-     74.429,
-     35.8953
-    ],
-    [
-     74.4153,
-     35.8991
-    ],
-    [
-     74.3995,
-     35.9099
-    ],
-    [
-     74.393,
-     35.9164
-    ],
-    [
-     74.3878,
-     35.9183
-    ]
-   ]
-  }
- ],
- "chg_weather": true
+ "alt": []
 }

@@ -1,5 +1,38 @@
 [
  {
+  "src": "pari_2b",
+  "cap": "KKH open for traffic near Pari Bangla, Gilgit",
+  "date": "2 Jan",
+  "for": [
+   "Karakoram Highway, Shatial",
+   "Pari Bangla"
+  ]
+ },
+ {
+  "src": "khm_2a",
+  "cap": "GBDMA excavator clearing the main road in Kharmang",
+  "date": "2 Jan",
+  "for": [
+   "Mehdiabad to Kharmang Khas"
+  ]
+ },
+ {
+  "src": "ngr_2a",
+  "cap": "Tractor at work on the snow-covered road, Nagar",
+  "date": "2 Jan",
+  "for": [
+   "Pissan Valley road"
+  ]
+ },
+ {
+  "src": "hq_2a",
+  "cap": "Snow clearing blade being sent by GBDMA Headquarters, Gilgit",
+  "date": "2 Jan",
+  "for": [
+   "Skardu city"
+  ]
+ },
+ {
   "src": "pari_2a",
   "cap": "Rocks on KKH near Pari Bangla, Gilgit",
   "date": "2 Jan",
