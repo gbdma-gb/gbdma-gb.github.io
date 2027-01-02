@@ -1530,9 +1530,6 @@
   "Carry snow chains, warm clothes, food and water.",
   "Check the road status on Helpline 130 before you travel.",
   "If you are stranded in snow, stay inside the vehicle and keep the exhaust pipe clear of snow. Run the heater only for short periods, with a window slightly open.",
-  "Do not use coal, wood stoves, gas heaters or generators in closed rooms. The gas can kill.",
-  "Get medical help at once for strong shivering, numbness, confusion or unusual drowsiness in the cold.",
-  "Keep food, drinking water, medicines, fuel, torches and batteries at home for possible road closures.",
   "From 2 to 4 January, keep away from snow-bound areas, nallahs and high pastures."
  ],
  "contacts": [
@@ -2163,5 +2160,115 @@
    "Gilgit–Shandur Road",
    "Open up to Barsat."
   ]
+ ],
+ "advisories": [
+  {
+   "k": "weather",
+   "title": "Rain and snow expected, 2 to 4 January",
+   "by": "Pakistan Meteorological Department",
+   "when": "For 2 to 4 January",
+   "points": [
+    "From the evening of Saturday 2 January to the afternoon of Monday 4 January, at intervals.",
+    "Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche, Shigar and Kharmang.",
+    "Slippery roads, road closures and landslides are possible."
+   ],
+   "end": "2027-01-04T17:00:00+05:00"
+  },
+  {
+   "k": "weather",
+   "title": "Advice for the cold and snow spell",
+   "by": "NDMA",
+   "when": "For 2 to 4 January",
+   "points": [
+    "Avoid unnecessary movement in heavy snow, mainly in mountain and high areas.",
+    "Day temperature may fall by 5 to 7 °C in most parts of the country, with cold winds.",
+    "Wear warm clothes in layers, with gloves, cap and waterproof shoes.",
+    "Keep away from steep snow-covered slopes and avalanche areas."
+   ],
+   "end": "2027-01-04T17:00:00+05:00"
+  },
+  {
+   "k": "weather",
+   "title": "Rain and snow alert",
+   "by": "DDMA Gilgit",
+   "when": "For 2 to 4 January",
+   "points": [
+    "People of Naltar, Gasho, Pahote, Kargah, Bagrote, Haramosh, Bargo, Sharot, Jaglot Goro and Napura Basin should stay away from places with a risk of landslides or falling stones.",
+    "Use tyre chains on snowy and slippery roads."
+   ],
+   "end": "2027-01-04T17:00:00+05:00"
+  },
+  {
+   "k": "weather",
+   "title": "Rain and snow alert",
+   "by": "DDMA Diamer",
+   "when": "For 2 to 4 January",
+   "points": [
+    "Landslides and falling stones are possible on KKH at Ghandalo, Tatta Pani and Lal Pari.",
+    "Avoid unnecessary travel, and move to a safe place if you live in a danger area."
+   ],
+   "end": "2027-01-04T17:00:00+05:00"
+  },
+  {
+   "k": "weather",
+   "title": "Rain and snow alert",
+   "by": "DDMA Ghanche and DDMA Kharmang",
+   "when": "For 2 to 4 January",
+   "points": [
+    "Avoid night travel, snow-bound areas and high pastures."
+   ],
+   "end": "2027-01-04T17:00:00+05:00"
+  },
+  {
+   "k": "travel",
+   "title": "Jaglot–Skardu Road travel advisory",
+   "by": "Frontier Works Organization (FWO)",
+   "when": "For 2 January",
+   "points": [
+    "Jaglot–Skardu Road is open for the full day on 2 January, only from Gilgit to Skardu.",
+    "Travel from Skardu to Gilgit is not allowed.",
+    "Snow chains are mandatory for every vehicle.",
+    "Drive slowly, keep a long gap and avoid hard braking."
+   ],
+   "end": "2027-01-02T23:59:00+05:00"
+  },
+  {
+   "k": "travel",
+   "title": "Traffic ban in Shigar",
+   "by": "District Administration Shigar",
+   "when": "Every day",
+   "points": [
+    "All traffic is banned in Shigar between 5:00 PM and 10:00 AM."
+   ]
+  },
+  {
+   "k": "travel",
+   "title": "Heavy vehicles stopped in Hunza",
+   "by": "District Administration Hunza",
+   "when": "Until the restriction is lifted",
+   "points": [
+    "Heavy vehicles should not travel to Hunza until the restriction is lifted.",
+    "Snow chains are compulsory on snowy roads."
+   ]
+  },
+  {
+   "k": "travel",
+   "title": "Advice for travellers and tourists",
+   "by": "NDMA",
+   "when": "For 2 to 4 January",
+   "points": [
+    "Check tyres, brakes, battery, heater and lights before you travel.",
+    "Do not overtake on snow-covered roads.",
+    "Do not park under slopes or cliffs where snow or rocks may fall.",
+    "Confirm your hotel booking and heating before you start.",
+    "Do not go on glaciers, frozen lakes or snow-covered slopes."
+   ],
+   "end": "2027-01-04T17:00:00+05:00"
+  }
+ ],
+ "safety": [
+  "Do not use coal, wood stoves, gas heaters or generators in closed rooms. The gas can kill.",
+  "Get medical help at once for strong shivering, numbness, confusion or unusual drowsiness in the cold.",
+  "Keep food, drinking water, medicines, fuel, torches and batteries at home for possible road closures."
  ]
 }
