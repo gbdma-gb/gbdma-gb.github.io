@@ -1382,8 +1382,8 @@
  ],
  "snow_note": "Depth reported up to 27 December. Bars show the upper figure of each range. On 31 December, Hunza reported 1 to 2 inches of new snow at Aliabad and 4 to 5 inches at Gulmit and upper areas.",
  "weather": {
-  "issued": "PMD, 2 January, 10:30 AM",
-  "text": "Very cold and cloudy with rain and snow on Saturday 2 and Sunday 3 January. PMD warning: light to moderate rain and snow from Saturday evening, 2 January, to Sunday, 3 January, may cause slippery roads, road blockages and landslides. Rain and snow are expected at intervals up to Monday afternoon, 4 January. Advisories for the same dates issued for Ghanche, Kharmang, Ghizer and Diamer.",
+  "issued": "PMD, 2 January, 5:30 PM",
+  "text": "Very cold and cloudy with rain and snow at intervals on Saturday night, 2 January, and Sunday, 3 January. Moderate to heavy snowfall is likely at some places. PMD warning: light to moderate rain and snow from tonight, 2 January, to 4 January may cause slippery roads, road blockages and landslides. Advisories for the same dates issued for Ghanche, Kharmang, Ghizer and Diamer.",
   "days": [
    "Sat 2",
    "Sun 3",
@@ -1416,11 +1416,11 @@
     -8,
     "snow",
     "snow",
-    "cloud"
+    "snow"
    ],
    [
     "Gupis",
-    -15,
+    -12,
     "snow",
     "snow",
     "cloud"
@@ -1441,7 +1441,7 @@
    ],
    [
     "Babusar",
-    -14,
+    -12,
     "snow",
     "snow",
     "snow"
@@ -2145,9 +2145,9 @@
   "title": "Rain and snow expected, 2 to 4 January",
   "text": "From the evening of Saturday 2 January to the afternoon of Monday 4 January, at intervals.",
   "areas": "Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche, Shigar and Kharmang",
-  "risk": "Slippery roads, road closures and landslides are possible.",
+  "risk": "Moderate to heavy snowfall is likely at some places. Slippery roads, road closures and landslides are possible.",
   "advice": "Avoid unnecessary travel on these days, and keep away from nallahs, slide areas and high pastures.",
-  "source": "PMD and NDMA, 31 December and 1 January",
+  "source": "PMD and NDMA, 31 December to 2 January",
   "start": "2027-01-02T18:00:00+05:00",
   "end": "2027-01-04T17:00:00+05:00"
  },
@@ -2244,6 +2244,7 @@
    "points": [
     "From the evening of Saturday 2 January to the afternoon of Monday 4 January, at intervals.",
     "Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar.",
+    "Moderate to heavy snowfall is likely at some places.",
     "Slippery roads, road closures and landslides are possible."
    ],
    "end": "2027-01-04T17:00:00+05:00"
