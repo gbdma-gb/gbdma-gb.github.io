@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T18:47:00+05:00",
- "headline": "KKH is open near Pari Bangla, after the boulders on the road were cleared for traffic. KKH is open at Tatta Pani for light vehicles only, one way at a time. KKH to Hunza is open. Astore Valley Road is open for 4x4 vehicles only. Jaglot–Skardu Road is open towards Skardu only, with snow chains. Gilgit–Shandur Road is open up to Barsat.",
+ "updated": "2027-01-02T18:58:00+05:00",
+ "headline": "KKH is open near Pari Bangla, after the boulders on the road were cleared for traffic. KKH is open at Tatta Pani for light and medium vehicles only, one way at a time. KKH to Hunza is open. Astore Valley Road is open for 4x4 vehicles only. Jaglot–Skardu Road is open towards Skardu only, with snow chains. Gilgit–Shandur Road is open up to Barsat.",
  "kpis": [
   [
    "4",
@@ -27,9 +27,9 @@
   {
    "district": "Major highways",
    "name": "Karakoram Highway, Shatial to Gilgit",
-   "status": "working",
-   "detail": "Open near Pari Bangla since the afternoon of 2 January. At Tatta Pani, the landslide has been cleared for light vehicles only, one way at a time. Traffic is being managed at the site.",
-   "asof": "2 Jan, 1:09 PM",
+   "status": "open",
+   "detail": "Open near Pari Bangla since the afternoon of 2 January. At Tatta Pani, the landslide has been cleared for light and medium vehicles only, one way at a time. Traffic is being managed at the site.",
+   "asof": "2 Jan, 6:57 PM",
    "line": "kkh_l",
    "over": [
     "Diamer",
@@ -44,9 +44,12 @@
      74.5548,
      35.4751
     ],
-    "m": "KKH is open at Tatta Pani for light vehicles only, one way at a time."
+    "m": "KKH is open at Tatta Pani for light and medium vehicles only, one way at a time."
    },
-   "chg": "upd"
+   "lab": "Open for light and medium vehicles",
+   "cond": "Only light and medium vehicles can travel.",
+   "chg": "upd",
+   "was": "working"
   },
   {
    "district": "Major highways",
@@ -1013,7 +1016,8 @@
    "lon": 74.5548,
    "approx": true,
    "detail": "KKH blocked by a landslide.",
-   "response": "Landslide cleared for light vehicles only, one way at a time. Traffic is being managed at the site."
+   "response": "Landslide cleared for light and medium vehicles only, one way at a time. Traffic is being managed at the site.",
+   "chg": "upd"
   },
   {
    "title": "Avalanche on Jaglot–Skardu Road",
@@ -1433,7 +1437,7 @@
   [
    "Diamer",
    [
-    "KKH at Tatta Pani opened for light vehicles only, one way at a time, on 2 January. Traffic is being managed at the site.",
+    "KKH at Tatta Pani opened for light and medium vehicles only, one way at a time, on 2 January. Traffic is being managed at the site.",
     "1 female died after being hit by a rock fall at Gais Bala.",
     "Gini road fully open, 12 valley roads partly open and 3 blocked.",
     "13 machines deployed on the valley roads on 1 January.",
@@ -1561,7 +1565,7 @@
  "advice": [
   "Snowfall started on the afternoon of 2 January. It is heavy in Skardu, and light in Hunza, Kharmang and upper Nagar. Avoid travel tonight unless it is urgent.",
   "KKH is open near Pari Bangla, after the boulders on the road were cleared for traffic. Drive slowly and do not stop in the slide area.",
-  "KKH is open at Tatta Pani for light vehicles only, one way at a time. Wait for your turn at the site and follow the traffic staff. Do not stop in the slide area.",
+  "KKH is open at Tatta Pani for light and medium vehicles only, one way at a time. Wait for your turn at the site and follow the traffic staff. Do not stop in the slide area.",
   "Heavy vehicles should not travel to Tatta Pani until the road is opened for them.",
   "KKH to Hunza is open. Light snowfall has started, so use snow chains.",
   "Jaglot–Skardu Road is open for the full day on 2 January, only towards Skardu.",
@@ -2187,11 +2191,6 @@
   ],
   [
    "working",
-   "KKH, Tatta Pani",
-   "Open for light vehicles only, one way at a time. Traffic is being managed at the site."
-  ],
-  [
-   "working",
    "Jaglot–Skardu Road",
    "Open towards Skardu only, with snow chains."
   ],
@@ -2199,6 +2198,11 @@
    "working",
    "Astore Valley Road",
    "Open for 4x4 vehicles only."
+  ],
+  [
+   "open",
+   "KKH, Tatta Pani",
+   "Open for light and medium vehicles only, one way at a time. Traffic is being managed at the site."
   ],
   [
    "open",
