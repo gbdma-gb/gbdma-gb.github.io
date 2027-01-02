@@ -37,7 +37,7 @@
    ],
    "block": [
     74.5548,
-    35.4783
+    35.4751
    ],
    "free": [
     "Chilas to Darel",
@@ -992,7 +992,7 @@
    "status": "Responding",
    "when": "1 Jan",
    "place": "Tatta Pani",
-   "lat": 35.4783,
+   "lat": 35.4751,
    "lon": 74.5548,
    "approx": true,
    "detail": "KKH blocked by a landslide.",
